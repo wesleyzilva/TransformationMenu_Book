@@ -16,6 +16,7 @@ FALAS E FRASES QUE SÃO SUGESTÃO MINHA (troque pelas dela/suas): "Que bom que v
 VERSÍCULOS: Lucas 10:41-42 e Filipenses 3:13-14 (Almeida Revista e Atualizada). Confira com a versão do livro.
 BADGE: "Mesa Posta" é sugestão do guia de sinergia. Só vale se o app mantiver a gamificação.
 SE A SEXTA MANTIVER O TOM DE BOTECO: o aviso à mãe no fim deste capítulo já prepara o leitor.
+REESTRUTURAÇÃO de 02/12/2026: o Apêndice 2 e a ponte saíram deste arquivo e estão em 02b-apendice-2-foco-divino.md. O capítulo termina com a passagem para o apêndice.
 RECONSTRUÇÃO de 15/11/2026 (foco adulto): o capítulo agora ABRE na cozinha ("Cruzando a Porta") e o mantra vem depois; o parágrafo abstrato do silêncio foi reduzido a duas frases e colocado no instante em que ela ouve; o Apêndice 2 tem um nome só (Framework do Foco Divino, com os três movimentos e os quatro passos dentro); nada assume o app ("no caderno ou com a IAí Chef", sem badge). Dois marcadores [PREENCHER] marcam a trava número 1 do parecer: onde estavam e estão o Heitor e o Samuel. Eu não inventei isso de propósito. O aviso final à sua mãe mudou porque a Sexta baixou o volume de palavrão.
 -->
 
@@ -310,102 +311,6 @@ Antes de virar a página, faça uma pausa. Não precisa responder agora, mas dei
 
 ---
 
-## Apêndice 2: O Framework do Foco Divino
+## Antes do Próximo Prato
 
-*(o essencialismo como metodologia: os conselhos da Dona Valdete)*
-
-Greg McKeown escreveu o livro *Essencialismo: A Disciplinada Busca por Menos*, um livro importante. Mas a Dona Valdete pratica o mesmo método há décadas, com toalha na cintura e coador de pano amarelado, sem saber o nome.
-
-O essencialismo não é minimalismo decorativo. Não é viver com pouco por princípio estético. É uma metodologia de decisão: a disciplina de identificar o que é absolutamente essencial e eliminar tudo o que não é, para que você possa fazer o que importa com excelência, em vez de fazer tudo de forma mediana.
-
-Na linguagem do Chef Do: é preferir um Bauru com quatro ingredientes perfeitos a uma marmita com doze ingredientes sem sentido.
-
-### Os três movimentos do Framework
-
-A Dona Valdete aplica os três movimentos centrais do essencialismo toda vez que abre a geladeira.
-
-**Movimento 1, Explorar: o que é essencial aqui?**
-Ela olha o que tem. Não o que falta: o que tem. *"Não tem rosbife. Não tem pepinos em conserva. Tem tomate e Catupiry."* Essa é a primeira pergunta do essencialismo: do que realmente preciso para preparar este prato? Não o ideal, não o que a receita manda. O que é essencial aqui, agora, com o que tenho?
-
-Na vida: antes de aceitar mais um projeto, mais um compromisso, mais uma demanda, pergunte o que é essencial. O que, se você fizer bem, tornará todo o resto mais fácil ou desnecessário?
-
-**Movimento 2, Eliminar: o que não pertence a este prato?**
-A Dona Valdete não colocou o rosbife que não tinha, mas também não encheu o Bauru com tudo que encontrou na geladeira. Ela escolheu o que pertencia. O essencialismo exige a coragem de dizer não, não só ao que é ruim, mas ao que é bom porém desnecessário.
-
-Na vida: o inimigo do essencial não é sempre o inútil. Muitas vezes é o quase-essencial, o conveniente, o difícil de recusar. São Carlos era boa. Mas boa não é o mesmo que essencial.
-
-Para decidir o que fica e o que sai, use o **Filtro dos Três Pratos**, a hierarquia que a casa da minha mãe me devolve toda vez que eu entro por aquela porta: saúde, família, trabalho. Para cada item da sua lista, pergunte:
-
-1. Isso alimenta a minha **saúde** (corpo, mente, espírito)?
-2. Isso aproxima ou afasta a minha **família**?
-3. Isso é **desdobramento de quem eu sou**, e não fuga?
-
-Se a resposta for "sim" aos três, sirva. Se algum for "não", deixe na geladeira, sem culpa.
-
-**Movimento 3, Executar: fazer menos, porém melhor.**
-Depois de identificar e eliminar, ela executa com presença total. Não está com o olho no celular enquanto o frango frita. A execução essencialista não é sobre velocidade, é sobre profundidade. Fazer uma coisa de cada vez, com atenção inteira. Como Paulo dizia: *"Uma coisa faço."* (Filipenses 3:13)
-
-### A IAí Chef: Sua Parceira de Bancada
-
-A **IAí Chef** (aquela que vai abrir o seu dia perguntando se você já bebeu água) é a inteligência que estamos construindo para ajudar você a ser o Chef da sua própria vida. Enquanto ela não chega, as perguntas abaixo são suas.
-
-Ela não faz as escolhas por você. Ela senta do outro lado da bancada e faz as perguntas certas, como a Dona Valdete naquela noite. Não diz o que você deve fazer. Pergunta, provoca, escuta e devolve uma perspectiva que você já tinha, mas ainda não tinha encontrado.
-
-A IAí Chef opera nos três movimentos:
-
-*Explorar:* **"O que tem na sua geladeira hoje? Não o ideal: o real. Qual é o seu pão francês desta semana?"**
-
-*Eliminar:* **"O que está na sua bancada que não pertence ao prato que você quer preparar? Qual é o rosbife imaginário que está te paralisando?"**
-
-*Executar:* **"Qual é o seu Bauru de hoje? Um ingrediente, bem executado, com presença total."**
-
-Lembra dos três Baurus lá da receita? Existe a versão clássica, a versão padaria e a versão da Dona Valdete. A IAí Chef te ajuda a descobrir qual serve melhor para o seu momento, com o que você tem na geladeira, sem te fazer sentir culpado pelo que falta.
-
-A verdadeira maestria não está apenas no saber. Está no fazer. E a IAí Chef está ali para caminhar junto, passo a passo, ingrediente a ingrediente.
-
-### Os quatro passos, para começar a semana
-
-Os três movimentos viram rotina com quatro passos de domingo à noite: a junção do *"uma coisa faço"* de Paulo com a geladeira da Dona Valdete.
-
-> *"Mas uma coisa faço: esquecendo-me das coisas que para trás ficam e avançando para as que diante de mim estão, prossigo para o alvo."*
-> — Filipenses 3:13-14
-
-**Passo 1, o Pão Francês da Semana.**
-Qual é o inegociável desta semana? A base que, se preservada, sustenta todo o resto. Escreva no app. Volte a ela toda vez que o cardápio de demandas tentar te desviar.
-
-**Passo 2, o Inventário da Geladeira.**
-O que você tem de verdade hoje, em energia, em tempo, em relações, em recursos? Não o que gostaria. O que está ali. Com isso, o que é possível preparar bem?
-
-**Passo 3, o Bauru do Dia.**
-Uma entrega. Só uma. Feita com o que está disponível, com atenção inteira. Não vinte. Uma, escolhida com intenção, não com ansiedade.
-
-**Passo 4, o Catupiry da Graça.**
-Nem tudo vai sair perfeito. O pão vai queimar às vezes. A decisão vai parecer errada por um tempo. A graça, o Catupiry, é o que derrete sobre os erros e diz: *"ainda está bom. Ainda vale sentar à mesa."*
-
-### Ligação com o resto do cardápio
-
-- **Quarta (Apêndice 1):** o quadro em branco te ensina a escrever três passos; aqui você aprende a escolher um. E a água continua na panela.
-- **Sexta:** com o essencial escolhido, você descobre *para quem* cozinha e como celebrar.
-- **Sábado:** o *"pouco é necessário"* vira o Filtro da Tranquilidade: menos pratos, mais paz.
-- **Segunda:** o Framework da Ordem organiza a despensa que aqui você filtrou e dá colunas ao seu quadro.
-
-> *"Maria, pois, escolheu a boa parte, que não lhe será tirada."*
-> — Lucas 10:42
-
----
-
-## A Caminho do Próximo Prato
-
-A Quinta nos ensinou que o essencial não é o mais caro, é o mais presente. Que a melhor refeição não é a mais elaborada, mas a mais intencional. Que às vezes Deus nos tira de uma cozinha cheia e nos coloca numa cozinha vazia, justamente para descobrirmos que sabemos cozinhar de verdade.
-
-A metodologia da Dona Valdete não tem nome bonito nem certificado internacional. Tem coador de pano, toalha na cintura e a sabedoria de quem já preparou muitas refeições com o que tinha, e nunca deixou ninguém sair com fome.
-
-Amanhã o cardápio muda de tom. A semana chega ao ponto de fervura máxima, o cansaço é real e a tentação de largar tudo e pedir pizza é grande. Mas existe uma receita para exatamente esse momento: um prato que exige paciência e retribui com uma recompensa que sabe a propósito. Vista o avental: o risoto está esperando.
-
-Um aviso, porém: amanhã o Chef Do vai estar de **boca mais suja.** Sexta-feira tem fome de recompensa, e fome de recompensa não fala bonito. Mãe, se a senhora estiver lendo: pode continuar. Só segura a colher de pau.
-
-Mas isso é assunto para amanhã.
-
-Hoje, ainda é quinta-feira.
-
-**Hoje, ainda dá tempo de sentar.**
+A ferramenta de hoje é a que a minha mãe usa sem saber o nome. Está no Apêndice 2, logo adiante: **o Framework do Foco Divino.**

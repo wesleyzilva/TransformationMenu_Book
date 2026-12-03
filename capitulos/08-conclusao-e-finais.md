@@ -7,6 +7,8 @@ O Sumário prometia Conclusão, Mantra Final, Sobre o Autor e listas; nada disso
 - A Lista de Provérbios reúne os versículos e ditados já usados; "panela quente a gente pega pelo cabo" e "a primeira panqueca sempre sai feia" são falas que eu escrevi para a Dona Valdete e para o Domingo; só ficam se forem de verdade.
 - A Lista de Livros cobre os autores citados no texto; confira edições.
 - O "Mantra Final" usa as três frases soltas do fim do seu rascunho original.
+REESTRUTURAÇÃO de 02/12/2026: entrou "O Caminho", entre "Ainda na Ponte" e o Mantra: junta as sete pedras dos apêndices (imagem de Josué 4:6-7) e traz a mensagem final que você pediu: a justificação está na escolha do caminho (parábola dos dois filhos, Mateus 21:28-31), o arrependimento é mudar de direção e voltar (metanoia; o filho pródigo, Lucas 15; Provérbios 24:16), e "o mal vem sozinho, o bem você busca" (Mateus 6:34, Amós 5:14, Romanos 12:21). Fecha com Tiago 1:22 (praticantes, não só ouvintes) e com a frase do pai da parábola ("vai hoje trabalhar na vinha").
+CUIDADO TEOLÓGICO: "justificar pelo caminho" pode soar a justificação pelas obras para leitor de igreja (Romanos 3:28). Por isso o texto diz, com todas as letras, que é a fé que justifica e que "a fé é o convite, o caminho é a resposta". Peça ao seu pastor (ou às tias) para ler esta seção antes de publicar. Os versículos novos estão em paráfrase ou em citação curta; confira todos na versão do livro. Nenhuma frase foi posta na boca de Jesus além das que estão na Bíblia.
 -->
 
 # Conclusão
@@ -34,10 +36,91 @@ Não é para correr. É para não parar. Um passo de cada vez, em fogo baixo, co
 
 Eu vou continuar atravessando. Quando chegar do outro lado, ou quando descobrir que o outro lado era este aqui, eu te conto. Até lá, a gente se encontra na Quarta. Sempre tem uma Quarta.
 
+Antes de ir, porém, preciso empilhar umas pedras. Você as viu pelo caminho.
+
 Obrigado por sentar à minha mesa.
 
 **O Chef Do**
 *(ainda na ponte, ainda cozinhando)*
+
+# O Caminho
+## As Sete Pedras
+
+Quando o povo de Israel atravessou o Jordão a pé enxuto, Josué mandou doze homens voltarem ao meio do rio e tirarem de lá doze pedras. Empilharam as pedras na margem, do lado de cá. E o motivo está escrito: para que, quando os filhos perguntassem *"que significam estas pedras?"*, alguém contasse a travessia.
+
+Este livro é uma travessia menor: uma semana, sete pratos, uma ponte. E, no fim de cada apêndice, eu deixei uma pedra. Você talvez tenha passado por elas sem parar, e tudo bem. Agora elas estão aqui, empilhadas do lado de cá:
+
+> **Bebe água. Começa com o que tem.**
+> **Pouco é necessário.**
+> **Como para o Senhor.**
+> **Paz antes do prato.**
+> **De novo, só que melhor.**
+> **O mal vem sozinho. O bem, você busca.**
+> **Sozinho vai rápido. Junto vai longe.**
+
+Lidas assim, uma embaixo da outra, elas não são sete lições. São um caminho. E é sobre caminho que eu quero te falar antes de apagar o fogo.
+
+---
+
+## A Oitava Pedra
+
+Eu não sou teólogo. Sou cozinheiro. Mas tem uma história que Jesus contou e que eu nunca consegui tirar da cabeça, porque ela não fala de receita. Fala de caminho.
+
+Um pai tinha dois filhos. Chegou no primeiro e disse: *"Filho, vai hoje trabalhar na vinha."* O filho respondeu que não ia. Depois, arrependido, foi. O pai chegou no segundo e disse a mesma coisa. Esse respondeu "sim, senhor", e não foi. E Jesus perguntou a quem estava ouvindo: *"Qual dos dois fez a vontade do pai?"*
+
+Repara no que Jesus **não** perguntou. Não perguntou qual dos dois falou melhor. Não perguntou qual tinha a receita mais bonita, o plano mais arrumado, a resposta mais educada. Perguntou qual **foi.** O que pôs o primeiro filho do lado certo não foi a palavra: foi o caminho que ele escolheu andar, depois de ter escolhido errado.
+
+E aqui está a parte que me consola todo dia: **ele escolheu errado primeiro.** Disse "não vou". O que o salvou não foi nunca ter errado. Foi ter voltado.
+
+Eu sei o que o pastor vai dizer, e ele tem razão: ninguém se justifica pelo que faz; é a fé que justifica. Mas repara: a fé do primeiro filho apareceu nas pernas. Ninguém anda sem ter sido chamado, e ninguém é chamado para ficar parado. **A fé é o convite. O caminho é a resposta.** E o que te justifica diante do pai, no fim daquela história, não é o prato que você prometeu. É a vinha em que você está quando ele chega.
+
+---
+
+## Mudar de Direção
+
+É isso que a Bíblia chama de arrependimento, e a palavra ficou pesada demais de tanto ser usada em sermão. Lá na Quarta eu adiantei: a palavra grega é *metanoia*, mudança de mente, virar a cabeça e, com ela, os pés. Na cozinha ela é simples. É provar o molho, perceber que errou a mão e corrigir. Não é jogar a panela fora. Não é desistir do almoço. É voltar ao fogão.
+
+O filho pródigo, quando caiu em si no meio dos porcos, não fez um plano de cinco anos. Fez uma frase: vou voltar para a casa do meu pai. E o pai, diz a história, **correu.** Não esperou o discurso de desculpas chegar inteiro. Correu no meio do caminho.
+
+Jesus também falou de duas portas e dois caminhos: um largo, cheio de gente, fácil de entrar; e um apertado, que poucos acham. A vida inteira eu li isso como ameaça. Hoje leio como mapa: o caminho que vale é o que pede escolha. O largo você entra sem decidir, arrastado pela maré, igual à segunda-feira. O apertado você escolhe. Todo dia. Com o que tem na geladeira. E tem uma coisa que ninguém te conta sobre o caminho apertado: ele não é apertado porque é difícil. É apertado porque é um só. *Pouco é necessário.*
+
+O profeta Jeremias deixou a instrução mais prática que eu conheço para quem está perdido: parar na beira da estrada, olhar, perguntar pelas veredas antigas qual é o bom caminho, e andar por ele. *"E achareis descanso para a vossa alma."* Pare. Olhe. Pergunte. Ande. Descanse. São os passos da minha mãe na frente da geladeira. São as sete pedras.
+
+---
+
+## O Mal Vem Sozinho
+
+Agora a parte que eu queria que estivesse escrita na porta de toda cozinha.
+
+**O mal vem sozinho.** Você não precisa buscar. Ele chega de graça, todo dia, sem convite: a mensagem às 17h48, o "eu só acho que" na mesa, o pão que esfria, a conta que vence, a briga que ninguém começou. Jesus foi direto sobre isso, e você leu na Segunda: *basta a cada dia o seu próprio mal.* Ele não disse "se vier". Disse "o seu próprio". Cada dia tem o dele. Vem com o dia, igual ao sol.
+
+**O bem, não. O bem você tem que ir buscar.** Não vem com o dia; vem com a escolha. O profeta Amós disse em quatro palavras o que este livro levou sete capítulos para dizer: *"Buscai o bem e não o mal, para que vivais."* Buscai: verbo de quem levanta e vai. Ninguém acorda com a marmita feita, com a mesa em paz, com a lasanha no ponto, com a brigada montada. Tudo isso foi buscado por alguém, na véspera, no domingo à noite, com a faca na mão.
+
+É por isso que este é um livro de receitas. Receita é o jeito mais honesto de buscar o bem: você não espera ele aparecer, você vai lá e faz. E, se queimar, faz de novo. Paulo disse do jeito dele: *"Não te deixes vencer do mal, mas vence o mal com o bem."* Vence com o bem. Não com o discurso, não com a razão, não com o plano. Com o bem feito, servido e repartido.
+
+---
+
+## A Volta
+
+Então, se você me pergunta o que justifica um cozinheiro, eu te respondo com a única autoridade que tenho, a de quem já errou o sal em tudo o que fez: não é o prato. É o caminho. E não é nem o caminho reto. É a disposição de voltar para ele toda vez que sai.
+
+*"Sete vezes cairá o justo e se levantará."* Sete vezes. Uma por dia da semana, se você quiser fazer a conta. O justo não é quem não cai. É quem levanta. É o filho que disse não e depois foi. É o pródigo que caiu em si. É você, hoje, se tiver saído do caminho em qualquer coisa: no trabalho, na casa, na fé, na mesa.
+
+A oitava pedra é essa, e eu não a inventei. Só copiei de quem sabe:
+
+> **Saiu do caminho? Volta. O caminho é a volta.**
+
+Não é para ter vergonha de voltar. É para ter pressa. O pai está correndo.
+
+---
+
+## Para Ouvir e Fazer
+
+Uma última coisa, porque este livro começou com dois ouvidos e uma boca. Tiago, o irmão de Jesus, que me emprestou aquela frase no Apêndice 1, escreveu outra logo depois dela: *"Tornai-vos, pois, praticantes da palavra e não somente ouvintes."* Ouvir é a massa da lasanha: necessária, e a mais fácil. Fazer é o resto das camadas.
+
+Você leu sete receitas. Agora você sabe. E saber, nesta cozinha, nunca foi o ponto. A maestria não está no saber. Está no fazer.
+
+Filho, vai hoje trabalhar na vinha.
 
 ---
 
@@ -50,7 +133,7 @@ Obrigado por sentar à minha mesa.
 
 > **Coração ensinável.**
 
-Três frases que eu escrevi num caderno, sem saber que eram o fim do livro. Leia uma por dia, se quiser. Ou leia as três de uma vez numa quarta-feira, antes de acender o fogo.
+Três frases que eu escrevi num caderno, sem saber que eram o fim do livro. Elas cabem depois das pedras porque são a mesma coisa dita de dentro: a constância é o caminho; o papel é a volta; o coração ensinável é quem aceita o "de novo". Leia uma por dia, se quiser. Ou leia as três de uma vez numa quarta-feira, antes de acender o fogo.
 
 Um coração ensinável não é um coração que sabe. É um coração que aceita o "de novo".
 
@@ -97,6 +180,15 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - **2 Timóteo 2:15** e **Provérbios 3:5** (Domingo): obreiro que não tem de que se envergonhar; confia no Senhor de todo o coração.
 - **1 Coríntios 14:40** e **Mateus 6:34** (Segunda): tudo com decência e ordem; basta a cada dia o seu próprio mal.
 - **Eclesiastes 4:9-10** e **Provérbios 27:17** (Terça): melhor é serem dois do que um; o ferro com o ferro se afia.
+- **Josué 4:6-7** (Conclusão): que significam estas pedras?
+- **Mateus 21:28-31** (Conclusão): os dois filhos; qual dos dois fez a vontade do pai?
+- **Lucas 15:11-32** (Conclusão): o filho que voltou e o pai que correu.
+- **Mateus 7:13-14** (Conclusão): a porta estreita e o caminho apertado.
+- **Jeremias 6:16** (Conclusão): perguntai pelas veredas antigas, qual é o bom caminho; e achareis descanso para a vossa alma.
+- **Amós 5:14** (Conclusão): buscai o bem e não o mal, para que vivais.
+- **Romanos 12:21** (Conclusão): vence o mal com o bem.
+- **Provérbios 24:16** (Conclusão): sete vezes cairá o justo e se levantará.
+- **Tiago 1:22** (Conclusão): praticantes da palavra, e não somente ouvintes.
 
 *Versão: Almeida Revista e Atualizada [CONFIRMAR; Mateus 6:34 está em outra redação].*
 
@@ -114,6 +206,9 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - Melhor prevenir do que remediar (Segunda).
 - Quem decide hoje o que vai comer amanhã é livre (Segunda).
 - Sozinho você vai rápido; acompanhado, você vai longe (Terça).
+- Comida parada estraga (Quarta, Dona Valdete). [CONFIRMAR: é dela?]
+- O mal vem sozinho; o bem, você busca (Sábado, Segunda e Conclusão).
+- Saiu do caminho? Volta. O caminho é a volta (Conclusão).
 
 ### Pensadores citados
 
@@ -136,7 +231,6 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - **David J. Anderson**, *Kanban: mudança evolucionária de sucesso para seu negócio de tecnologia*. A cozinha em movimento do Apêndice 6.
 - **W. Edwards Deming**, *Saia da Crise*. O PDCA por trás das camadas do Domingo.
 - **Masaaki Imai**, *Kaizen: a estratégia para o sucesso competitivo*. O "de novo, só que melhor" com sobrenome japonês.
-- **John Doerr**, *Avalie o que Importa*. Os OKRs que a Introdução menciona.
 - **A Bíblia**, na tradução que você tiver em casa. Está em todos os capítulos, depois da cena.
 
 ---

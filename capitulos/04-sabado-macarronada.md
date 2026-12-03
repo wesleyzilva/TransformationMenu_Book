@@ -14,6 +14,7 @@ O QUE FOI INVENTADO POR MIM (confira e troque pelo real):
 VEM DO SEU MATERIAL OU DO ROTEIRO DO REPOSITÓRIO: a macarronada como prato, os ingredientes simbólicos, o Filtro da Tranquilidade, o Provérbios 17:1, a Dona Valdete como "pano quente", a Mimi Bela e a Bolacha, o Airbnb, os dois endereços.
 FIOS COSTURADOS: a louça espera (Quinta), pouco é necessário (Quinta), a água que dá liga (Apêndice 1), o "mexido à la Cozinheiro da Vida" (Quarta), a Daiana crítica e sommelier (dedicatória).
 VERSÍCULOS: Provérbios 17:1 e 15:1 (Almeida Revista e Atualizada). Confira com a versão do livro.
+REESTRUTURAÇÃO de 02/12/2026: o Apêndice 4 e a ponte saíram deste arquivo e estão em 04b-apendice-4-lar-tranquilo.md. Em "Por Que Funcionou" entrou o primeiro eco do fio "o mal chega sozinho; a paz, alguém serve", que o Apêndice 6 e a Conclusão retomam. O capítulo termina com a passagem para o apêndice.
 RECONSTRUÇÃO de 15/11/2026: o seu pai entrou no almoço (uma linha, para preparar o Domingo); a seção do app virou "no caderno ou com a IAí Chef", sem badge.
 -->
 
@@ -150,6 +151,8 @@ Fiquei dias pensando nisso. Minha mãe não ganhou a discussão. Ela **desligou*
 **Ela manteve o prato no centro.** A mesa existe para a comida e para as pessoas, e nessa ordem de calor. Quem lembra a mesa do seu propósito lembra todo mundo de que há algo mais importante ali do que a razão de cada um.
 
 Lembra do Epicteto, lá da Quarta? *"Você não é afetado pelas coisas, mas pela opinião que tem sobre elas."* O "eu só acho que" do meu tio não era o incêndio. O incêndio era o que cada um de nós *achava* que viria a seguir. Minha mãe não apagou o meu tio. Mudou a previsão.
+
+E entendi outra coisa, que vale para toda mesa: **o mal chega sozinho.** O "eu só acho que" não precisa de convite; vem com o almoço, igual mosca. A paz, não. A paz alguém tem que servir. Naquele dia, foi a minha mãe.
 
 A Bíblia tem uma frase velha e curta que explica isso melhor do que eu:
 
@@ -314,60 +317,6 @@ Depois do almoço, uma pergunta só: *"Como estava o clima da mesa?"*
 
 ---
 
-## Apêndice 4: A Ferramenta do Lar Tranquilo
+## Antes do Próximo Prato
 
-*(o Filtro da Tranquilidade e a Regra do Queijo Ralado)*
-
-A macarronada nos remete à mesa cheia, à família reunida, ao barulho de conversa e garfada. É uma das melhores coisas da vida. Mas, sejamos sinceros: às vezes a pressão para criar o **banquete perfeito** é tão grande que o ingrediente principal fica de fora: **a tranquilidade.**
-
-A gente se estressa com o ponto do molho, com a louça, com a toalha, e quando finalmente senta, o clima já azedou.
-
-A sabedoria ancestral da cozinha tem um conselho para isso:
-
-> *"Melhor é um bocado seco e, com ele, a tranquilidade, do que a casa farta de carnes e com contendas."*
-> — Provérbios 17:1
-
-### Ferramenta 1: o Filtro da Tranquilidade
-
-**Antes de se matar para fazer o almoço mais incrível do mundo, pergunte:**
-
-> *"O que vai alimentar mais a minha família hoje: um prato perfeito ou um cozinheiro em paz?"*
-
-Use em três momentos:
-
-- **Antes de planejar:** qual é o menor cardápio que ainda é uma festa? Se a resposta for "preciso de paz", corte um prato (a maionese que ninguém vai sentir falta).
-- **No meio do preparo:** estou cozinhando por amor ou por cobrança? Se for cobrança, pare por um minuto, respire e peça ajuda.
-- **Na hora de servir:** o clima está bom o bastante para sentar? Sente, mesmo que o prato não esteja "perfeito".
-
-Às vezes, a melhor receita do dia é um simples **pão com manteiga**, servido com sorriso e sem estresse. É o sabor da paz vencendo o sabor das iguarias, porque, no fim das contas, é o único tempero que realmente nutre as relações.
-
-**Regra de bolso (30 segundos):** respire fundo uma vez; pergunte *"isso é essencial ou é vaidade?"*; corte o que for vaidade; sirva o que sobrou com um sorriso.
-
-### Ferramenta 2: a Regra do Queijo Ralado
-
-O Filtro cuida da cozinha. Esta cuida da mesa, na hora em que o clima começa a esquentar.
-
-1. **Perceba o fogo.** Aprenda os sinais: o "eu só acho que...", o silêncio de quem engole uma resposta, o tom que sobe meio degrau.
-2. **Não discuta com a pessoa: discuta com o clima.** Você não precisa vencer ninguém para proteger a mesa.
-3. **Dê uma tarefa às mãos.** Passar o queijo, servir o outro, buscar o gelo. Corpo ocupado em cooperar não tem espaço para trincheira.
-4. **Pegue a panela pelo cabo.** Marque a conversa difícil para depois, a sós, com a panela fria. Pano quente adia o conflito, não o enterra.
-
-### Ligação com o resto do cardápio
-
-- **Quarta (Apêndice 1):** a água que dá liga é a mesma que une o molho ao macarrão e a família à mesa.
-- **Quinta:** o *"pouco é necessário"* é a base do filtro. Menos pratos, mais paz.
-- **Sexta:** o "para quem eu cozinho?" evita que o jantar vire exibição.
-- **Domingo:** sem paz, a repetição vira castigo. Primeiro a mesa em calma, depois as camadas.
-- **Terça:** o Contrato de Cozinha usa o mesmo princípio: combinar antes, para não brigar depois.
-
----
-
-## Para o Fim do Sábado
-
-O almoço acabou. A louça está na pia, e eu vou deixá-la esperar. Aprendi com a minha mãe.
-
-Amanhã é domingo, dia de lasanha. E eu vou te falar de um homem que nunca me disse "está bom". Em quarenta anos, nem uma vez. Ele só tem duas palavras, e usa as mesmas para elogiar e para criticar.
-
-Se você descobrir como isso é possível, já aprendeu metade do capítulo de amanhã.
-
-**Até a lasanha.**
+O filtro e a regra que salvaram aquele almoço estão no Apêndice 4: **a Ferramenta do Lar Tranquilo.**

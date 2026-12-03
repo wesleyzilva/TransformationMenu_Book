@@ -4,6 +4,7 @@ NOTAS PARA REVISÃO DO AUTOR (apague ao finalizar)
 - Cenas e falas do francês chato, de Fabio Peixe, de Aziz Nanico Indiano e da Daiana são INVENTADAS a partir do que o livro já diz sobre eles (agradecimentos e relato do capítulo da Quarta). Ajuste, ou peça a autorização deles antes de publicar.
 - Eclesiastes 9:7 e Colossenses 3:23 na versão Almeida Revista e Atualizada. Confira com a versão do livro.
 - ALINHAMENTO COM O NOVO APÊNDICE 1: o Apêndice 1 agora é o "IAágua" (a água como ingrediente invisível). Dois retornos da Sexta foram ajustados: nos cogumelos ("Lembra do Apêndice 1?") e no risoto ("Perseverança, lembra?"). Ambos agora retomam a água. A frase da perseverança foi para o Apêndice 6.
+- REESTRUTURAÇÃO de 02/12/2026: o Apêndice 3 e o fecho ("Para Fechar a Sexta") saíram deste arquivo e estão em 03b-apendice-3-proposito.md. O capítulo termina com a passagem para o apêndice.
 - RECONSTRUÇÃO de 15/11/2026 (foco adulto; comprador "Dona Cida" do publico-alvo.md): o humor de boteco ficou inteiro, o volume de palavrão caiu para o que dá para dar de presente. Ficaram dois "porra" (a respiração "Sextou, porra. Obrigado, Senhor" e o fecho "Hoje é sexta, porra"); saíram "filho da puta", "tomar no c*", "f*di", "caralh*", "seus safados", "merda" (títulos e tabela). O aviso à sua mãe mudou de "pula" para "pode ler, só segura a colher de pau", igual ao fim da Quinta. O fecho agora marca que a cena do sofá é MEMÓRIA (casa grande, antes de Pato Branco) e fecha com os dois endereços. A seção do app não assume o app. Se você preferir subir o volume de novo, cada troca está nesta lista.
 -->
 
@@ -286,60 +287,6 @@ Pega uma taça, um copo de água ou o que tiver, e responde sem pressa:
 
 ---
 
-## Apêndice 3: A Ferramenta do Propósito
+## Antes do Próximo Prato
 
-*(a versão curta, que cabe no bolso do avental)*
-
-Chega a sexta e você só quer jogar o avental pro alto, né? É a busca pela recompensa instantânea depois de uma semana de batalha. E não tem nada de errado nisso. Só que a recompensa mais saborosa não é a mais rápida: é aquela que a gente prepara com intenção.
-
-O risoto ensina isso. Mexer aquela panela, com paciência, parece trabalho. Mas e se a gente mudar o tempero?
-
-> *"Tudo quanto fizerdes, fazei-o de todo o coração, como para o Senhor e não para homens."*
-> Colossenses 3:23
-
-### A Ferramenta: A Pergunta Secreta do Chef
-
-**Antes de qualquer tarefa, pergunte: "Pra quem eu estou realmente cozinhando?"**
-
-| Se a resposta for... | O que acontece | O que fazer |
-|---|---|---|
-| "Pro meu chefe" | Cansaço às 15h | Troque o endereço da entrega |
-| "Pra pagar as contas" | Vira boleto com patas | Lembre que o boleto é meio, não fim |
-| "Pra provar algo a alguém" | Briga eterna com um fantasma | Solte o fantasma |
-| "Pra mim" | Melhor, mas cansa | Dê um propósito maior que você |
-| **"Como para o Senhor"** | **Vira oferta** | **Mexa o risoto** |
-
-O ato de mexer o risoto deixa de ser obrigação e vira oferta. O trabalho deixa de ser um fardo e vira um ato de adoração. Essa pequena mudança de perspectiva é o que transforma o caos da sexta-feira em uma recompensa com gosto de propósito.
-
-**Como usar em 30 segundos:** antes de abrir o e-mail, o relatório ou a panela, respire, faça a pergunta em voz baixa e nomeie o destinatário. Pronto. Você mudou o sabor.
-
-**Ligação com o resto do cardápio:**
-- Da **Quarta**, ela herda a *consistência* (fogo baixo).
-- Da **Quinta**, herda o *essencial* (pouco é necessário).
-- Para o **Sábado**, ela entrega *quem vai sentar à mesa com você.*
-
----
-
-## Para Fechar a Sexta
-
-A sexta que eu vou te contar aconteceu na casa grande, antes de Pato Branco. Guardei inteira.
-
-Eu estou aqui, com a panela lavada, um dedo de vinho no copo e a casa cheirando a manteiga e parmesão. A Dai dormiu no sofá com a taça na mão (sobreviveu, a taça), o Heitor e o Samuel já foram pra cama depois de reclamarem que "risoto é arroz ruim", e a Mimi Bela e a Bolacha me olham de longe como quem pergunta: *"E o nosso?"*
-
-E eu pensando: **foi uma boa semana.** Não perfeita. Mas boa, daquelas que você consegue olhar pra trás e dizer *"eu cozinhei isso aqui, e ficou bom demais."*
-
-A recompensa não veio de fora. Veio da panela, das mãos, do tempo, e do jeito como eu decidi cozinhar.
-
-Hoje a sexta tem dois endereços, e a recompensa é outra. Ainda estou aprendendo a cozinhar essa. Mas a pergunta continua a mesma: pra quem?
-
-O sábado está logo ali, e ele tem **cheiro de molho de tomate e barulho de família inteira.** Vai ter macarronada. Vai ter gritaria. Vai ter tio falando de política e criança correndo com o garfo na mão.
-
-E vai ter a pergunta que decide se o almoço vai ser bom ou um desastre:
-
-***"O que vai alimentar mais a minha família hoje: um prato perfeito, ou um cozinheiro em paz?"***
-
-Mas isso fica pra amanhã.
-
-Hoje é **sexta, porra.**
-
-**Sirva-se. Você merece.**
+A ferramenta de hoje cabe numa pergunta. Está no Apêndice 3: **a Pergunta Secreta do Chef.** Leve no bolso do avental.

@@ -1,5 +1,6 @@
 <!--
 REVISÃO DO CAPÍTULO 1 (Quarta-feira). NOTAS PARA O AUTOR (apague ao finalizar)
+REESTRUTURAÇÃO de 02/12/2026: o Apêndice 1 e a ponte saíram deste arquivo e estão em 01b-apendice-1-iaagua.md (os apêndices agora ficam entre os capítulos, em arquivo próprio, cada um com uma pedra do caminho). Nova seção 2, "Por Que Mudar?", desdobrando a epígrafe (Romanos 12:2), que o capítulo citava e nunca explicava: por que a mudança é necessária, caminho × fuga, e a semente do arrependimento como mudança de mente (metanoia), que a Conclusão fecha. A frase "comida parada estraga" atribuída à sua mãe é sugestão minha. As seções seguintes foram renumeradas (Cotia é a 3). O capítulo termina com a passagem para o apêndice.
 RECONSTRUÇÃO de 15/11/2026, aplicando o parecer-de-leitura.md e o publico-alvo.md (foco adulto 30–45):
 1. De treze seções para nove antes do apêndice. Genótipo e fenótipo viraram um parágrafo, sem as palavras gregas ("a sua vida é a distância entre o ingrediente que você recebeu e o prato que você serve"). Perfeição e Fogo Baixo foram fundidos. As três seções de app viraram uma ("No caderno ou com a IAí Chef"), que funciona sem o app.
 2. Cotia virou CENA, com diálogo, logo depois da ponte (seção 2), e passou a ser a história do capítulo. Os FATOS são seus (francês chato, estagiário da nobreza, batatas, "você sempre faz a mesma coisa", alho de vampiro, não ter dinheiro para sair); as FALAS são dramatização minha. Troque pelo que foi dito de verdade. O que era o trabalho em Cotia continua em aberto: uma frase sua resolve.
@@ -42,7 +43,25 @@ Eu fiz essa pergunta pela primeira vez numa cozinha pequena, em Cotia, com um al
 
 ---
 
-## 2. Cotia, ou o Dia em que um Vampiro Fugiu da Minha Cozinha
+## 2. Por Que Mudar?
+
+Antes de seguir, uma pergunta que eu devo a você desde a epígrafe. Está lá em cima, em Romanos: *"transformem-se pela renovação da sua mente."* Transformem-se. É uma ordem, não uma sugestão. E este livro se chama Menu da Transformação. Então eu devo uma resposta: **por que mudar?**
+
+Porque ficar parado não existe. Essa é a parte que ninguém te conta. A panela que você deixa no fogo sem mexer não fica igual: queima. O feijão que você deixa na geladeira não espera: azeda. A vida que você não cozinha é cozinhada pelos outros: pelo chefe, pela conta, pelo algoritmo, pela maré da segunda-feira. *"Não se amoldem ao padrão deste mundo"*, diz o começo do versículo. Repare no verbo. Amoldar. **Quem não se transforma é amoldado.** Não existe terceira opção: você muda ou é mudado.
+
+Mudar é necessário, então, não porque a sua vida está errada. É necessário porque ela está viva, e tudo o que está vivo ou cresce ou apodrece. Minha mãe diz mais curto: comida parada estraga. *[sua versão? troque pela frase dela, se houver uma]*
+
+Mas aqui vai o cuidado, porque tem gente que lê "mude" e troca de emprego, de cidade e de cônjuge no mesmo mês. O versículo não diz "mude de lugar". Diz "renovação da mente". A mudança de que Paulo fala começa por dentro: o jeito de olhar a geladeira, antes da geladeira. E ele diz o motivo: *"para que sejam capazes de experimentar e comprovar a boa, agradável e perfeita vontade de Deus."* Muda-se a mente para enxergar o caminho. Depois, se for o caso, mudam-se os pés.
+
+Como saber se uma mudança é caminho ou é fuga? Eu tenho um teste, que você vai encontrar inteiro na Quinta, no Filtro dos Três Pratos, mas que cabe aqui numa frase: **a mudança que é caminho te aproxima de quem você é; a que é fuga só te afasta de onde você está.** A mudança que eu conto amanhã, uma cidade do interior do Paraná sem apartamento alugado, foi caminho. Teve outras, na minha vida, que foram fuga. A diferença nunca esteve no destino. Esteve na mente que escolhia.
+
+E se você mudar errado? Volta. Isso eu guardo para o fim do livro, mas já adianto: a palavra grega que a Bíblia usa para arrependimento, *metanoia*, quer dizer mudança de mente. Virar a cabeça e, com ela, os pés. Até o erro de caminho é um convite para mudar de novo.
+
+Por que mudar, então? Porque a ponte não aceita acampamento, porque a panela não aceita abandono, e porque a sua mente foi feita para ser renovada, não amoldada.
+
+---
+
+## 3. Cotia, ou o Dia em que um Vampiro Fugiu da Minha Cozinha
 
 Eu não comecei a cozinhar em busca de propósito. Comecei porque **não tinha dinheiro.**
 
@@ -80,7 +99,7 @@ Só que o que eu quero te contar não é o meu prodígio em transformar batata e
 
 ---
 
-## 3. Cozinhar com o Que Tem
+## 4. Cozinhar com o Que Tem
 
 Antes de responder se você consegue cozinhar sozinho, vale entender quem é esse "você".
 
@@ -106,7 +125,7 @@ Este capítulo não é sobre virar super-herói. É sobre ser um bom cozinheiro 
 
 ---
 
-## 4. Por Que o Tutu à Mineira?
+## 5. Por Que o Tutu à Mineira?
 
 A escolha do Tutu não é por acaso. É um prato profundamente brasileiro, mineiro de raiz, conhecido pela simplicidade, pelo sabor e, acima de tudo, pelo **reaproveitamento.** O tutu pega o que sobrou (o feijão cozido, geralmente protagonista de outras refeições) e o transforma em algo novo, com gosto de casa, de memória e de aconchego.
 
@@ -114,7 +133,7 @@ Ele é a prova viva de que a falta de "ingredientes ideais" não impede ninguém
 
 ---
 
-## 5. A Cebola: Os Três Círculos
+## 6. A Cebola: Os Três Círculos
 
 Pense na sua vida como uma **cebola**, feita de camadas. Cada camada é um nível de controle que você tem sobre o que acontece. Para chegar ao núcleo do seu poder, é preciso descascar e entender cada uma delas. É por isso que cebola faz chorar.
 
@@ -133,7 +152,7 @@ Imagine-se no centro da cebola. Quanto mais perto do miolo, mais controle. Quant
 
 ---
 
-## 6. A Receita do Tutu da Coragem
+## 7. A Receita do Tutu da Coragem
 
 Você olhou para dentro, entendeu a distância entre o ingrediente e o prato e tem em mãos os Três Círculos. A próxima pergunta é: **o que você vai cozinhar com tudo isso?** Não adianta só saber. É preciso botar a mão na massa.
 
@@ -160,7 +179,7 @@ Você olhou para dentro, entendeu a distância entre o ingrediente e o prato e t
 
 ---
 
-## 7. O Tutu Imperfeito e o Fogo Baixo
+## 8. O Tutu Imperfeito e o Fogo Baixo
 
 Ah, o medo da perfeição. Quantas vezes essa busca nos paralisou? Quantos projetos engavetados, quantas conversas difíceis adiadas, quantas mudanças de hábito deixadas para "depois", esperando a condição ideal?
 
@@ -174,7 +193,7 @@ A travessia da ponte exige mais do que um pico de coragem. Exige **manter a cham
 
 ---
 
-## 8. Sua Vez de Cozinhar
+## 9. Sua Vez de Cozinhar
 
 ### Pausa e Respiração: A Respiração da Ponte
 
@@ -203,7 +222,7 @@ No fim do dia, duas linhas: o que sobrou do passado que ainda tem valor (o feij�
 
 ---
 
-## 9. Provocações Para a Sua Quarta
+## 10. Provocações Para a Sua Quarta
 
 1. **Onde você montou acampamento no meio da ponte?** O que te segura aí?
 2. **Qual é o "feijão de domingo" que você ainda não aproveitou?**
@@ -212,128 +231,6 @@ No fim do dia, duas linhas: o que sobrou do passado que ainda tem valor (o feij�
 
 ---
 
-## Apêndice 1: IAágua, o Algoritmo da Sede
+## Antes do Próximo Prato
 
-*(IA de inteligência artificial, água de água mesmo. Ou: antes de qualquer método, um copo d'água.)*
-
-### Você cuida mais do seu celular do que de você mesmo
-
-Você já reparou que a gente trata o celular melhor do que trata o próprio corpo?
-
-Se o smartphone esquenta, você desliga. Se a bateria chega em 5%, corre desesperado atrás do carregador, como se fosse o último balão de oxigênio da Terra. Atualização de sistema? Feita na hora. Película de tela? Trocada antes de rachar.
-
-Agora me diz: como está o seu "processamento de dados"?
-
-Você está operando gráficos, respondendo e-mails, tomando decisões, mediando conflitos, sendo pai, sendo profissional, sendo humano, com a bateria mental no vermelho e o sistema visivelmente travado. E aí, no meio dessa aba aberta em cima da outra, você pensa: *"Preciso de uma inteligência artificial para organizar minha vida."*
-
-Meu amigo, você não precisa de uma IA complexa agora.
-
-**Você precisa de IAágua.**
-
----
-
-### O Algoritmo da Sede
-
-Sabe aquele momento em que você fica confuso e parece que a sua mente está entre nuvens? As ideias não conectam, as decisões não saem, a clareza sumiu sem avisar?
-
-Isso não é fraqueza de caráter. É **falta de lubrificação da sua disciplina.**
-
-Seu cérebro é como o motor de uma Ferrari (ou de um carro elétrico, para quem prefere a versão mais moderna). Se faltar água no radiador, o motor funde. Não importa o potencial que está ali dentro, a marca, a cilindrada, os anos de experiência. Sem o fluido certo, o sistema trava.
-
-E o fluido mais barato, mais acessível e mais ignorado do mundo é a água.
-
----
-
-### A grande piada do universo
-
-A natureza nos deu o H₂O anatômico.
-
-Pensa comigo: **2 ouvidos, 1 boca.** Dois de hidrogênio, um de oxigênio. A proporção está no próprio corpo: **ouça o dobro do que você fala.** É o comando de fábrica, instalado sem necessidade de atualização.
-
-Mas a gente faz o contrário. Fecha os ouvidos para o sinal do próprio corpo (a sede, o cansaço, a tensão no pescoço, a dificuldade de se concentrar) e abre a boca para reclamar da vida. Reclama do trabalho, da semana, da falta de foco, enquanto o copo ao lado está vazio há três horas.
-
-O corpo estava falando. A gente é que não estava ouvindo.
-
-> *"Todo homem, pois, seja pronto para ouvir, tardio para falar."*
-> — Tiago 1:19
-
----
-
-### A água na cozinha: o ingrediente invisível
-
-<!-- ILUSTRAÇÃO (do caderno): um copo d'água sobre a mesa, com uma poça ao redor da base. -->
-
-A água não é apenas o líquido mais importante da Terra. Na cozinha, ela é o que ninguém vê e todo mundo precisa. É o que **dá liga** com a farofa, o que une a couve e o feijão, o que cozinha o tutu devagar, no fogo baixo da paciência. É ela que deixa o cru virar prato, o duro amolecer, o separado se juntar.
-
-Ela permite conectar três mundos: a física da matéria, a nossa rotina e, é claro, a arte da culinária.
-
-O Tutu da Coragem que você preparou na Quarta? Não cozinha sem água. O frango do Bauru que vem aí? Resseca sem ela. A água não aparece no nome do prato nem ganha destaque na receita. Mas tire-a e você entende na hora o que ela fazia.
-
-Com a sua vida é igual. Os ingredientes que você já tem (talento, experiência, fé, intenção) ficam secos, duros e impossíveis de trabalhar quando falta o que ninguém vê.
-
----
-
-### O Prato Vazio: a sua primeira rotina
-
-<!-- ILUSTRAÇÃO (do caderno): um quadro branco vazio, com o marcador apoiado na base. -->
-
-Antes de qualquer metodologia, framework ou ferramenta (antes do Scrum, do Kanban, do PDCA), existe um gesto mais simples e mais poderoso do que todos eles juntos: **o quadro em branco.**
-
-Imagine um prato vazio na sua frente. Limpo. Sem o peso do que sobrou de ontem, sem a pressão do que vem amanhã. Só o espaço, o branco, a possibilidade.
-
-A primeira rotina deste livro é simples:
-
-**Escreva 3 passos no seu quadro branco.**
-
-Não vinte. Não uma lista que nem cabe na tela. Três. De preferência à mão, porque o ato físico de escrever conecta o pensamento à intenção de um jeito que o teclado ainda não replicou. Três passos que, se feitos hoje, dão sentido ao dia.
-
-Mas, antes de escrever qualquer coisa nesse quadro, **beba um copo d'água.** Não como ritual místico, nem como truque de produtividade de influenciador. Como respeito ao motor que vai operar tudo o que você planejou.
-
----
-
-### O Protocolo IAágua (três gestos)
-
-A IAágua não é aplicativo, não é assinatura, não tem plano premium. É um protocolo de três gestos para fazer antes de abrir qualquer tela, responder qualquer mensagem ou tomar qualquer decisão importante:
-
-**1. Beba água.**
-Um copo, agora. Antes de continuar lendo, antes do e-mail, antes da reunião. O motor precisa de fluido antes de ligar.
-
-**2. Ouça o seu corpo.**
-Dois ouvidos, uma boca. O que ele está sinalizando? Tensão, cansaço, fome, uma sede que você ainda não identificou como sede? Ouça o dobro antes de falar, para o mundo e para si mesmo.
-
-**3. Escreva os 3 passos no quadro branco.**
-Com o motor hidratado e os ouvidos abertos, você já consegue escolher, com clareza, o que vai para o prato de hoje. Três. O prato vazio espera intenção, não ansiedade.
-
-> *"Aquele, porém, que beber da água que eu lhe der, nunca mais terá sede."*
-> — João 4:14
-
----
-
-### A primeira pergunta da IAí Chef
-
-A **IAí Chef** é a inteligência que estamos construindo enquanto este livro é escrito, para ajudar você a ser o Chef da sua própria vida. Quando ela estiver na sua mão, a primeira pergunta de cada manhã não vai ser sobre produtividade nem sobre metas. Vai ser:
-
-*"Você já bebeu água hoje?"*
-
-Porque ela sabe que nenhuma receita funciona com o motor seco. O Chef da sua própria vida precisa estar hidratado, por dentro e por fora, antes de acender o fogo.
-
----
-
-### Ligação com o resto do cardápio
-
-- **Quarta (neste capítulo):** os 3 passos do quadro em branco são a versão mais simples do Cardápio da Coragem. Mesma ideia: poucas ações, escolhidas com clareza. E coragem desidratada vira teimosia.
-- **Quinta:** o quadro em branco te ensina a escrever três passos; a Dona Valdete te ensina a escolher um.
-- **Sexta:** a água é o ingrediente que ninguém vê, e os cogumelos crescem no escuro pelo mesmo motivo: o esforço invisível é o que sustenta o prato.
-- **Segunda:** o quadro em branco ganha colunas e vira Kanban, com o limite de 3 itens no fogo.
-
----
-
-## A Caminho do Próximo Prato
-
-A Quarta foi o primeiro passo corajoso da travessia. O feijão virou tutu, a mente respirou mais fundo, o corpo se mexeu e, quem sabe, até um som novo te visitou.
-
-Entre um prato e outro, porém, existe um ingrediente que muita gente esquece de colocar na panela: **a hidratação da alma.** O descanso, a pausa, o copo d'água entre um capítulo e outro da vida. Ninguém cozinha dois pratos seguidos com excelência sem limpar a bancada entre um e outro.
-
-O cardápio da semana está só começando. Amanhã é Quinta, e vamos para um lugar onde o relógio desacelera: **a cozinha da minha mãe.** Lá, um Bauru de frango e uma geladeira sem rosbife vão te ensinar que coragem é começar, mas **sabedoria é escolher o que importa.** Leve fome, leve tempo e leve um copo d'água.
-
-Então vista o avental do propósito, afie os sentidos e... **bora cozinhar mais um dia de transformação.**
+Entre um capítulo e o outro deste livro existe um apêndice: a ferramenta, o framework ou a metodologia do dia, para levar no bolso do avental. O primeiro é o mais simples de todos, e por isso vem antes de todos: **um copo d'água.**

@@ -7,6 +7,7 @@ O QUE FOI INVENTADO POR MIM (confira e troque pelo real):
 - O diálogo com a IAí Chef: o jeito dela de perguntar, os "onze itens" e a pergunta da água. Ajuste ao comportamento real do app.
 - O relatório como prioridade de segunda. Troque por uma entrega sua.
 - A foto dos potes enviada à Daiana ("cobra com carinho e com notificação").
+- REESTRUTURAÇÃO de 02/12/2026: o Apêndice 6 e a ponte saíram deste arquivo e estão em 06b-apendice-6-ordem.md, que agora é a casa do fio "o mal vem sozinho; o bem, você busca". O capítulo termina com a passagem para o apêndice.
 - RECONSTRUÇÃO de 15/11/2026: saiu o termo em inglês ("Sunday scaries"), saiu a terceira caixa ("Cola da Semana"), a seção do app virou "no caderno ou com a IAí Chef", sem badge, e a conversa com a IAí Chef diz que ela está em teste.
 - Os "potes" de roupa, conversa, treino e dinheiro ("Marmita Não É Só Comida") e a regra "cinco potes, não sete" são ideias minhas.
 - A conta de R$ 35 contra R$ 12 é ILUSTRATIVA (troque pelos seus números). O "pote coringa" congelado, o "Ritual dos 10 Minutos" e o experimento das duas semanas são ideias minhas. A frase de que o app "guarda a conta" da economia não foi usada, para não inventar função do app. A parte sobre o "susto de domingo" é observação geral, com um aviso para procurar ajuda se o aperto for maior.
@@ -301,68 +302,6 @@ Monte um Kanban de três colunas, numa folha ou na porta da geladeira: **Para Fa
 
 ---
 
-## Apêndice 6: O Framework da Ordem
+## Antes do Próximo Prato
 
-*(a Marmita da Semana: planejar, cozinhar em blocos, porcionar, revisar)*
-
-> *"Tudo, porém, seja feito com decência e ordem."*
-> — 1 Coríntios 14:40
-
-Ordem não é rigidez. É **o que protege a sua liberdade.** Quem organiza o essencial na véspera não precisa improvisar com a ansiedade na hora. O Framework da Ordem junta três utensílios, e é aqui que você finalmente os conhece de perto: o **Scrum** (planejar em ciclos), o **Kanban** (visualizar o fluxo) e o **Pomodoro** (focar em blocos). E os aplica na cozinha mais simples do mundo: a da marmita.
-
-### Os três utensílios, em uma colher de sopa
-
-**Scrum: o jantar especial planejado.** Imagine que você decidiu dar um jantar especial no sábado. Há um objetivo claro (o jantar), uma data final (sábado) e uma lista de pratos a preparar (o seu cardápio de tarefas). O Scrum funciona assim: é perfeito para projetos com **começo, meio e fim.** Você organiza o trabalho em *sprints*, que aqui são ciclos semanais. Use quando tiver uma meta grande para a semana (*"terminar o relatório X"*, *"organizar a garagem"*): quebre a meta em tarefas pequenas e comprometa-se a entregar até a sexta.
-
-**Kanban: a cozinha de um restaurante em movimento.** Agora imagine a cozinha de um restaurante numa noite de sexta. As comandas chegam sem parar, cada uma diferente, e não dá para planejar a noite inteira. O objetivo é **manter o fluxo**, para os pratos saírem sem engarrafar o fogão. O Kanban é **visual**: você cria colunas, **"Para Fazer"** (as comandas no prego), **"Fazendo"** (o que está no fogo) e **"Feito"** (o prato na mesa). O segredo é **limitar o trabalho em andamento**: um bom chef não cozinha dez pratos ao mesmo tempo; termina um para começar o outro. Use quando as tarefas são um fluxo contínuo e imprevisível (e-mails, problemas que surgem, pedidos de ajuda). Se você fez o quadro em branco do Apêndice 1, é só dar colunas a ele.
-
-**Pomodoro: o timer de cozinha.** Foque por 25 minutos, descanse 5. É o tempo de cozinhar um pote sem abrir a tampa a cada minuto para espiar.
-
-**Qual escolher?** Olhando para a sua semana, a sua cozinha é mais um jantar planejado ou um restaurante em pleno movimento? Um conselho de quem já se perdeu muito: **se você está ansioso, comece pelo Kanban.** A perseverança é algo que você faz e não vê. Para controlar a ansiedade e focar no prato do dia, primeiro foque nos **pedidos do dia.** O Scrum entra depois, como a prática do dia a dia bem-feita, quando a cozinha já está sob controle. E o Pomodoro serve aos dois.
-
-> *"Portanto, não se preocupem com o amanhã, pois o amanhã trará as suas próprias preocupações. Basta a cada dia o seu próprio mal."*
-> — Mateus 6:34
-
-### O Framework em 5 passos
-
-**1. Planeje o cardápio (Planejamento da Semana).**
-No domingo à noite ou na segunda cedo, escolha **até 5 prioridades** para a semana. (Se você usou o Framework do Foco Divino na Quinta, elas já passaram pelo Filtro dos Três Pratos.) Escreva uma por dia.
-
-**2. Faça as compras (Reúna os Recursos).**
-O que você precisa para cada prioridade? Informação, tempo, uma pessoa, uma ferramenta. Reúna antes de começar.
-
-**3. Cozinhe em lote (Blocos Pomodoro).**
-Para cada prioridade, reserve blocos de **25 minutos de foco**, seguidos de 5 minutos de pausa. É o tempo de cozinhar um pote. Quatro blocos e uma pausa longa fecham um "lote".
-
-**4. Porcione e etiquete (Visualize no Kanban).**
-Coloque cada tarefa no seu pote: **Para Fazer, No Fogo, Na Mesa.** Regra de ouro: **no máximo 3 itens no fogo ao mesmo tempo.** Passou disso, a cozinha pega fogo.
-
-**5. Revise na sexta (Retrospectiva).**
-Na Sexta (e de novo na Terça, com a sua brigada), pergunte: *o que funcionou, o que não funcionou, o que eu aprendi.* Ajuste o cardápio da próxima semana.
-
-### Os Três Mandamentos da Marmita
-
-1. **Decida hoje o que vai comer amanhã.**
-2. **Um pote, uma prioridade.**
-3. **Revise antes de repetir.**
-
-### Ligação com o resto do cardápio
-
-- **Quinta:** o Framework do Foco Divino escolhe *o quê*; o da Ordem organiza *quando*.
-- **Domingo:** as "camadas" da maestria cabem na semana porque a Ordem reserva o tempo.
-- **Terça:** o Contrato de Cozinha é o Framework da Ordem aplicado a duas ou mais pessoas.
-- **Quarta:** o quadro em branco do Apêndice 1 (os 3 passos) é a semente do Kanban. Aqui ele ganha colunas.
-
----
-
----
-
-## Para o Fim da Segunda
-
-Fim de dia. Cinco marmitas na geladeira, cinco prioridades no papel e uma cabeça que já não está tão barulhenta.
-
-Amanhã é Terça, e a semana inteira vai ensinar uma última lição: **você não precisa fazer tudo sozinho.** Vai ter hambúrguer, vai ter brigada e vai ter a resposta à pergunta que eu te fiz lá na Quarta: *"Será que consigo cozinhar sozinho?"*
-
-Um spoiler: a resposta é "consegue, sim". E, logo depois, vem um "mas".
-
-**Até a Terça.**
+O Scrum, o Kanban e o Pomodoro, finalmente com nome e explicados na cozinha, estão no Apêndice 6: **o Framework da Ordem.**

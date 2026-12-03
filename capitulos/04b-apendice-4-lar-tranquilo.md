@@ -1,0 +1,107 @@
+<!--
+APÊNDICE 4 (entre o Sábado e o Domingo). NOTAS PARA O AUTOR (apague ao finalizar)
+REESTRUTURAÇÃO de 02/12/2026: apêndice em arquivo próprio, na espinha comum dos sete. O conteúdo é o de novembro (Filtro da Tranquilidade e Regra do Queijo Ralado). Novo: "Quando usar", a seção do caderno (o Termômetro da Mesa), a pedra do caminho e o primeiro eco do fio "o mal vem sozinho; a paz, alguém serve", que o Apêndice 6 e a Conclusão retomam. A ponte ("Para o Fim do Sábado") veio do fim do capítulo.
+VERSÍCULOS: Provérbios 17:1 e 15:1 (Almeida Revista e Atualizada; confira).
+-->
+
+# Apêndice 4
+## A Ferramenta do Lar Tranquilo
+
+*Tipo: duas ferramentas. Uma para a cozinha, antes do almoço; outra para a mesa, quando o clima esquenta.*
+*Entre o Sábado (a Macarronada) e o Domingo (a Lasanha).*
+
+> "Melhor é um bocado seco e, com ele, a tranquilidade, do que a casa farta de carnes e com contendas."
+> — Provérbios 17:1
+
+---
+
+### Para que serve
+
+A macarronada nos remete à mesa cheia, à família reunida, ao barulho de conversa e garfada. É uma das melhores coisas da vida. Mas, sejamos sinceros: às vezes a pressão para criar o **banquete perfeito** é tão grande que o ingrediente principal fica de fora: **a tranquilidade.**
+
+A gente se estressa com o ponto do molho, com a louça, com a toalha, e quando finalmente senta, o clima já azedou.
+
+Tem uma coisa que eu entendi dias depois daquele almoço, e que vale para toda mesa: **o mal chega sozinho.** O "eu só acho que" não precisa de convite; vem com o almoço, igual mosca. A paz, não. A paz alguém tem que ir buscar e servir. Naquele sábado, foi a minha mãe, com uma tigela de queijo ralado. Esta ferramenta existe para que, na sua mesa, esse alguém possa ser você.
+
+---
+
+### Quando usar
+
+- **Antes de planejar uma refeição para outras pessoas**, no momento em que a lista começa a crescer.
+- **No meio do preparo**, quando você percebe que está cozinhando para um juiz que não come, só avalia.
+- **À mesa, nos dois segundos entre o "eu só acho que" e a resposta.** É a janela em que a mesa ainda pode ser salva.
+- **Em qualquer reunião**, de trabalho ou de família, em que o clima começa a subir meio degrau.
+
+---
+
+### Como usar: Ferramenta 1, o Filtro da Tranquilidade
+
+**Antes de se matar para fazer o almoço mais incrível do mundo, pergunte:**
+
+> *"O que vai alimentar mais a minha família hoje: um prato perfeito ou um cozinheiro em paz?"*
+
+Use em três momentos:
+
+- **Antes de planejar:** qual é o menor cardápio que ainda é uma festa? Se a resposta for "preciso de paz", corte um prato (a maionese que ninguém vai sentir falta).
+- **No meio do preparo:** estou cozinhando por amor ou por cobrança? Se for cobrança, pare por um minuto, respire e peça ajuda.
+- **Na hora de servir:** o clima está bom o bastante para sentar? Sente, mesmo que o prato não esteja "perfeito".
+
+Às vezes, a melhor receita do dia é um simples **pão com manteiga**, servido com sorriso e sem estresse. É o sabor da paz vencendo o sabor das iguarias, porque, no fim das contas, é o único tempero que realmente nutre as relações.
+
+**Regra de bolso (30 segundos):** respire fundo uma vez; pergunte *"isso é essencial ou é vaidade?"*; corte o que for vaidade; sirva o que sobrou com um sorriso.
+
+---
+
+### Como usar: Ferramenta 2, a Regra do Queijo Ralado
+
+O Filtro cuida da cozinha. Esta cuida da mesa, na hora em que o clima começa a esquentar.
+
+1. **Perceba o fogo.** Aprenda os sinais: o "eu só acho que...", o silêncio de quem engole uma resposta, o tom que sobe meio degrau.
+2. **Não discuta com a pessoa: discuta com o clima.** Você não precisa vencer ninguém para proteger a mesa.
+3. **Dê uma tarefa às mãos.** Passar o queijo, servir o outro, buscar o gelo. Corpo ocupado em cooperar não tem espaço para trincheira.
+4. **Pegue a panela pelo cabo.** Marque a conversa difícil para depois, a sós, com a panela fria. Pano quente adia o conflito, não o enterra.
+
+> *"A resposta branda desvia o furor, mas a palavra dura suscita a ira."*
+> — Provérbios 15:1
+
+---
+
+### No caderno (ou com a IAí Chef)
+
+Antes de cozinhar para alguém, o Termômetro da Mesa do capítulo: três perguntas numa folha presa na geladeira.
+
+- **De 1 a 5, quão estressado estou agora?** Se passar de 3, corte um prato.
+- **Qual é o assunto que costuma esquentar a minha mesa?** Escolha o seu "queijo ralado": um gesto, uma pergunta ou uma tarefa que desvie sem desrespeitar.
+- **Qual é o menor cardápio que ainda é uma festa?**
+
+Depois do almoço, uma pergunta só: *"Como estava o clima da mesa?"* A IAí Chef vai fazer essas perguntas por você, quando estiver na sua mão. A folha na geladeira faz o mesmo hoje.
+
+---
+
+### Ligação com o resto do cardápio
+
+- **Quarta (Apêndice 1):** a água que dá liga é a mesma que une o molho ao macarrão e a família à mesa.
+- **Quinta:** o *"pouco é necessário"* é a base do filtro. Menos pratos, mais paz.
+- **Sexta:** o "para quem eu cozinho?" evita que o jantar vire exibição.
+- **Domingo:** sem paz, a repetição vira castigo. Primeiro a mesa em calma, depois as camadas.
+- **Terça:** o Contrato de Cozinha usa o mesmo princípio: combinar antes, para não brigar depois.
+
+---
+
+### Pedra do caminho
+
+A quarta pedra é a ordem das coisas numa mesa:
+
+> **Paz antes do prato.**
+
+---
+
+## Para o Fim do Sábado
+
+O almoço acabou. A louça está na pia, e eu vou deixá-la esperar. Aprendi com a minha mãe.
+
+Amanhã é domingo, dia de lasanha. E eu vou te falar de um homem que nunca me disse "está bom". Em quarenta anos, nem uma vez. Ele só tem duas palavras, e usa as mesmas para elogiar e para criticar.
+
+Se você descobrir como isso é possível, já aprendeu metade do capítulo de amanhã.
+
+**Até a lasanha.**

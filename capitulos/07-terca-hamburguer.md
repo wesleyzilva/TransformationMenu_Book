@@ -5,6 +5,7 @@ NOTAS PARA REVISÃO DO AUTOR (apague ao finalizar)
 - Todos os números de custo e preço são ILUSTRATIVOS. Substitua por valores reais da sua praça antes de publicar.
 - A história do app Be Chef for Do ("a seis mãos") usa só o que está nos Agradecimentos. Detalhes de rotina, divisão de papéis e conflitos são sugestões minhas.
 - Eclesiastes 4:9-10 e Provérbios 27:17 na versão Almeida Revista e Atualizada. Confira.
+- REESTRUTURAÇÃO de 02/12/2026: o Apêndice 7 e a "Chamada Para a Ação" saíram deste arquivo e estão em 07b-apendice-7-companheiro.md. "Para Quem Tem Pressa" continua aqui. O capítulo termina com a passagem para o apêndice.
 - RECONSTRUÇÃO de 15/11/2026 (parecer-de-leitura.md, trava 7; publico-alvo.md): o capítulo ganhou uma CENA (seção 5: a brigada em ação, com a Dai, o Heitor e o Samuel num sábado de encontro). A cena é INVENÇÃO minha, andaime para a sua: os postos, o smash que grudou, a mostarda do Samuel, o pão frio e a frase da Dai ("nunca tinha comido isso nesta casa") precisam virar a história real; há um [PREENCHER] no começo dela. O "Resumo Executivo" saiu do topo e virou "Para Quem Tem Pressa", antes do apêndice. Das seis tabelas do corpo, ficou uma (os postos); as outras viraram listas ou uma frase. "Estudo de caso" virou "a noite em que a IAí Chef nasceu", com um [PREENCHER] para a conversa real com o Fabio e o Aziz. O app deixou de ser assumido ("no caderno ou com a IAí Chef", sem badge). O ditado "sozinho você vai rápido" agora é apresentado como ditado. O fecho aponta para a Conclusão nova ("Ainda na Ponte").
 -->
 
@@ -312,76 +313,6 @@ Agora volte e leia a cena. Ela vale os vinte minutos.
 
 ---
 
-## Apêndice 7: A Metodologia do Companheiro de Cozinha
+## Antes de Fechar o Livro
 
-*(a versão que cabe no bolso do avental)*
-
-**Objetivo:** estruturar parcerias (pessoais, familiares ou profissionais) para que durem, entreguem resultado e deixem as pessoas melhores.
-
-> *"Melhor é serem dois do que um... pois, caindo, não haverá quem o levante."*
-> Eclesiastes 4:9-10
-
-### Os Cinco Princípios
-
-1. **Papéis claros antes do fogo.** Quem faz o quê, até quando, com que padrão.
-2. **Propósito maior que o ego.** O objetivo comum é o patrão de todos.
-3. **Diferenças são ativos.** Não busque parceiros iguais a você; busque parceiros que cubram os seus pontos cegos.
-4. **Feedback regular e gentil.** Sem feedback, o incômodo vira ressentimento.
-5. **Reconhecimento visível.** Ninguém trabalha bem por muito tempo sem ser visto.
-
-### A Ferramenta 1: O Contrato de Cozinha
-
-*(preencha com o seu parceiro, em 15 minutos)*
-
-| Pergunta | Nossa resposta |
-|---|---|
-| **Qual é o objetivo comum?** | |
-| **Quem faz o quê?** (postos) | |
-| **O que é "pronto" para nós?** (padrão) | |
-| **Como combinamos ritmo e prazo?** | |
-| **Como e quando damos feedback?** | |
-| **O que fazemos quando discordamos?** | |
-
-### A Ferramenta 2: O Feedback Sal, Açúcar e Pimenta
-
-*(para a conversa semanal de 10 minutos)*
-
-- **Sal** (o que realça): *"O que você faz que dá sabor ao nosso trabalho e que eu quero que continue?"*
-- **Açúcar** (o que adoça): *"O que eu poderia reconhecer em você que ainda não reconheci?"*
-- **Pimenta** (o que arde, com cuidado): *"Tem algo que, se ajustado, melhoraria o prato?"*
-
-**Regra:** sempre nessa ordem. Sal, açúcar, pimenta. A pimenta só entra depois que o outro se sente visto.
-
-### A Ferramenta 3: O Ritual do Prato Compartilhado
-
-Ao fim de cada ciclo (semana ou projeto), **sentem à mesa** e comam juntos. Sem tela. Agradeçam em voz alta. Parceria que não come junto, esfria.
-
-### Ligação com o Resto do Cardápio
-
-- Da **Quarta**, a parceria herda a **coragem** de dar o primeiro passo e de pedir ajuda.
-- Da **Quinta**, herda a **escolha** do essencial: nem toda parceria serve, escolha poucas e boas.
-- Da **Sexta**, herda a **oferta**: trabalhar "como para o Senhor" inclui trabalhar *com* quem Ele colocou ao seu lado.
-- Do **Sábado**, herda a **paz**: parceria sem tranquilidade não aguenta o tranco.
-- Do **Domingo**, herda a **maestria**: parceiros se afiam e se aperfeiçoam juntos.
-- Da **Segunda**, herda a **ordem**: o Contrato de Cozinha é o Framework da Ordem aplicado a duas ou mais pessoas.
-
----
-
-## Chamada Para a Ação
-
-Aqui termina a nossa semana de receitas. Mas, como todo bom ciclo, **este fim é só o começo da próxima Quarta.**
-
-Antes de fechar o livro (ou a tela, que é mais a cara do Chef Do), eu te peço três coisas simples:
-
-1. **Escolha uma pessoa** que merece ser chamada para a sua cozinha esta semana. Mande a mensagem agora.
-2. **Cozinhe algo com ela**, qualquer coisa, do hambúrguer ao ovo mexido. O prato é o pretexto.
-3. **Conte a sua experiência.** No canal **Menu da Transformação**, com a IAí Chef quando ela chegar, ou diretamente comigo. Eu quero saber o que funcionou, o que deu errado e o que ficou faltando. Aceito todos os temperos.
-
-Porque, no fim das contas, a sua transformação não é um projeto individual. É um **banquete coletivo**, e o prato mais gostoso da mesa é o que a gente divide.
-
-> **Sozinho você vai rápido. Acompanhado você vai longe.**
-> **E a Quarta-feira está chegando de novo.**
-
-**Vamos juntos?**
-
-Antes de fechar o livro, me dá mais duas páginas. Eu ainda estou na ponte.
+A metodologia de quem não cozinha sozinho está no Apêndice 7: **a Metodologia do Companheiro de Cozinha.** E, depois dela, me dá mais algumas páginas.

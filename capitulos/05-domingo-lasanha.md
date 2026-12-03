@@ -13,6 +13,7 @@ O QUE FOI INVENTADO POR MIM (confira e troque pelo real):
 VEM DO SEU MATERIAL OU DO ROTEIRO DO REPOSITÓRIO: a abertura sobre a cozinha como laboratório de repetição e paciência, a pergunta "você está disposto a fazer a mesma coisa de novo, só que melhor?", os ingredientes simbólicos, o descanso de 15 minutos, as três frases soltas do fim do rascunho original (usadas no fecho), o estagiário da nobreza e o alho do vampiro, as tias revisoras.
 FIOS COSTURADOS: o alho do vampiro e o medo de cozinhar (Quarta), a cebola (Quarta), a água (Apêndice 1, aqui no provérbio "água mole em pedra dura"), os cogumelos que crescem no escuro (Sexta), "como para o Senhor" (Sexta), sal, açúcar e pimenta (Terça).
 VERSÍCULO: 2 Timóteo 2:15 (Almeida Revista e Atualizada). Confira com a versão do livro.
+REESTRUTURAÇÃO de 02/12/2026: o Apêndice 5 e a ponte saíram deste arquivo e estão em 05b-apendice-5-bom-obreiro.md. "O Dia Seguinte" e as três frases do Mantra continuam aqui, no fim do capítulo. O capítulo termina com a passagem para o apêndice.
 RECONSTRUÇÃO de 15/11/2026: corrigida a frase do sétimo dia (o sétimo dia bíblico é o sábado); a seção do app virou "no caderno ou com a IAí Chef", sem badge.
 -->
 
@@ -340,63 +341,6 @@ Depois de cada ensaio, a pergunta do capítulo: *"O que ficou melhor do que da �
 
 ---
 
-## Apêndice 5: A Metodologia do Bom Obreiro
-
-*(a Camada da Honra)*
-
-A Lasanha da Maestria é sobre a **beleza da repetição**: a disciplina de pôr camada sobre camada de conhecimento e prática até criar algo excelente. É uma jornada longa, que exige dedicação.
-
-Mas por que fazemos isso? Por que buscar a maestria? Só para sermos os melhores?
-
-A cozinha da fé nos dá um motivo mais profundo:
-
-> *"Procura apresentar-te a Deus aprovado, como obreiro que não tem de que se envergonhar, que maneja bem a palavra da verdade."*
-> — 2 Timóteo 2:15
-
-Veja bem: **não é vaidade, é honra.** Ser um obreiro que não tem de que se envergonhar é o objetivo de todo bom artesão, de todo bom chef. *Manejar bem* os nossos ingredientes, ferramentas e conhecimento é a nossa responsabilidade. Essa busca pela excelência não é para nos exibirmos diante dos outros, mas para nos apresentarmos **aprovados** diante de Deus. Cada camada da lasanha, cada hora de estudo, cada erro corrigido na cozinha é parte dessa apresentação. É a nossa forma de dizer: *"Usei bem os talentos que me deste."*
-
-### A Metodologia em 4 Camadas (mais o descanso)
-
-**Camada 1, Aprender (a massa).** Escolha uma habilidade, **uma só.** Estude o básico, de uma boa fonte. Não tente aprender tudo: aprenda o suficiente para começar.
-
-**Camada 2, Praticar (o molho vermelho).** Repita, em blocos curtos de 25 minutos (a Técnica Pomodoro cabe aqui), com foco total. No mínimo três ensaios por semana. A repetição é o suor da maestria.
-
-**Camada 3, Receber correção (o molho branco).** Mostre o seu trabalho a alguém que sabe mais do que você. Peça a crítica sem se defender. É o *"falta sal aqui"* das suas tias revisoras. *(Na Terça, isso vira o Feedback Sal, Açúcar e Pimenta.)*
-
-**Camada 4, Oferecer (o queijo por cima).** Entregue o seu melhor a alguém: ensine, sirva, produza. A maestria que não serve a ninguém vira vaidade.
-
-**Descanso (15 minutos antes de cortar).** Todo ciclo termina numa pausa. Descansar é deixar a camada assentar. Sem descanso, a lasanha desmonta no prato.
-
-### Por baixo das camadas: PDCA e Kaizen
-
-Se você trabalha com gestão, já reconheceu o que está por baixo das camadas. É o **PDCA**, o ciclo de melhoria que a Introdução apresentou: *Planejar, Fazer, Checar, Agir.*
-
-- **Aprender** é Planejar: saber o que vai fazer e por quê.
-- **Praticar** é Fazer: botar a mão na massa, repetidamente.
-- **Receber correção** é Checar: deixar alguém provar o que você fez.
-- **Oferecer** é Agir: entregar e levar o aprendizado para o próximo ciclo.
-
-E quando você repete o ciclo sempre um pouquinho melhor, isso tem nome em japonês: **Kaizen**, a melhoria contínua. É aprimorar um pouquinho o tempero toda vez que faz o risoto. É o "de novo, só que melhor" do meu pai, com sobrenome corporativo. O bom obreiro não é quem acerta de primeira. É quem não interrompe o ciclo.
-
-### A Regra do "De Novo"
-
-Depois de cada ensaio, faça duas perguntas:
-
-1. **O que ficou melhor do que no ensaio anterior?** (É o prato estendido: o que merece repetir.)
-2. **O que eu faria diferente na próxima?** (É o "de novo" de costas: o que pede outra tentativa.)
-
-Elogio e crítica nunca foram opostos. São a mesma frase, dita por quem acredita que você é capaz.
-
-### Ligação com o resto do cardápio
-
-- **Quarta:** o "fogo baixo" da consistência é o motor das camadas.
-- **Sábado:** sem paz, a repetição vira castigo. Primeiro a mesa em calma, depois as camadas.
-- **Sexta:** o *"como para o Senhor"* é o motivo da honra.
-- **Segunda:** o Framework da Ordem organiza o tempo para as camadas caberem na semana.
-- **Terça:** o Feedback Sal, Açúcar e Pimenta é a Camada 3 feita em equipe.
-
----
-
 ## O Dia Seguinte
 
 Um segredo de quem faz lasanha há muitos domingos: **ela fica melhor no dia seguinte.**
@@ -417,10 +361,10 @@ Guarde dois pedaços. Amanhã eles serão o seu almoço, e a primeira prova de q
 
 > **Coração ensinável.**
 
-*(Essas três frases, que estavam soltas no final do manuscrito, funcionam como o fecho do Domingo e a ponte para o Mantra Final do livro.)*
+*(Essas três frases, que estavam soltas no final do manuscrito, funcionam como o fecho do Domingo e antecipam o Mantra Final do livro.)*
 
-Amanhã é segunda-feira, dia de recomeçar a casa, a semana e a cabeça. E, como todo recomeço que presta, ele começa **arrumando a bancada.**
+---
 
-Mas tem uma pegadinha que ninguém conta: a sua segunda-feira já foi decidida. Quem decidiu foi você, hoje à noite, sem perceber.
+## Antes do Próximo Prato
 
-**Até a marmita.**
+A metodologia por trás das camadas está no Apêndice 5: **a Metodologia do Bom Obreiro.** E a lasanha fica melhor amanhã.

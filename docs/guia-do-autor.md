@@ -252,7 +252,14 @@ Para o projeto evoluir sem a gente se perder:
 | 15/11/2026 | "IAí Chef" (com acento) adotado em todos os textos; "Be Chef for Do" saiu | Conversa de 15/11; reversível com uma substituição | Feito, a confirmar |
 | 15/11/2026 | O "agora" do livro é o tempo dos dois endereços; cenas com a família junta são marcadas como memória | Parecer 1, trava 2 | Feito na Sexta; confirmar nos demais |
 | 15/11/2026 | Marcadores [PREENCHER] no texto para o que só você pode responder (os meninos, Cotia, a noite do app, a cena da Terça) | Regra da verdade | Aguardando |
+| 02/12/2026 | Apêndices em arquivo próprio, interlaçados (01b, 02b... 07b), com espinha comum: tipo, versículo, para que serve, quando usar, como usar, no caderno, ligação, pedra do caminho, ponte | Pedido do autor: "entre os capítulos quero ter apêndices"; capítulo → apêndice → ponte | Feito |
+| 02/12/2026 | Cada apêndice termina com uma "pedra do caminho"; a Conclusão junta as sete em "O Caminho" (Josué 4:6-7) | Dar aos apêndices um fio que desemboque na mensagem final | Feito |
+| 02/12/2026 | Mensagem final do livro: a justificação está na escolha do caminho (Mateus 21:28-31), o arrependimento é mudar de direção e voltar (metanoia, Lucas 15, Provérbios 24:16); "a fé é o convite, o caminho é a resposta" | Pedido do autor; cuidado com Romanos 3:28, ver cabeçalho do 08 | Feito, a validar com o pastor |
+| 02/12/2026 | "O mal vem sozinho; o bem, você busca": casa no Apêndice 6 (Mateus 6:34, Amós 5:14), eco no Sábado e na Conclusão (Romanos 12:21) | Pedido do autor | Feito |
+| 02/12/2026 | Nova seção "Por Que Mudar?" na Quarta, desdobrando Romanos 12:2 (caminho × fuga; metanoia) | Pergunta do autor: "em que momento falo que a mudança é necessária?" (não falava) | Feito; frase "comida parada estraga" é sugestão |
+| 02/12/2026 | Roteiro de gravação por capítulo em `audiobook/`, com takes numerados e folha de notas; o roteiro deriva do capítulo | Circuito de revisão pela gravação | Feito para a Quarta |
 | — | Onde estavam e estão o Heitor e o Samuel | Parecer 1, trava 1 | **Em aberto (há [PREENCHER] na Quinta e na Conclusão)** |
+| — | Uma lembrança real do seu pai (o Domingo inteiro é andaime) | Pergunta do autor em 02/12 | **Em aberto** |
 | — | Volume de palavrão da Sexta e quem é o leitor que se aceita perder | Parecer 1 | **Em aberto** |
 | — | Explicação do "Do" no Prólogo ("Chef do que der") | Conversa de 15/11 | **Em aberto** |
 | — | Edição Jovem (Caminho A do Parecer 2) | Parecer 2 | **Adiada:** foco adulto primeiro |
@@ -320,7 +327,10 @@ Para o projeto evoluir sem a gente se perder:
 | `docs/parecer-publico-e-mercado.md` | Leitor, psicologia, mercado, edição jovem, best-seller |
 | `docs/guia-do-autor.md` | Este arquivo: ofício, revisão, estilo, universo, direitos, publicação, decisões |
 | `docs/publico-alvo.md` | Os dois focos de leitor, sub-segmentos, personas, canais |
-| `capitulos/08-conclusao-e-finais.md` | Conclusão, Mantra, Sobre o Autor e listas finais |
+| `capitulos/08-conclusao-e-finais.md` | Conclusão ("Ainda na Ponte"), "O Caminho" (as sete pedras e a mensagem final), Mantra, Sobre o Autor e listas finais |
+| `capitulos/NNb-apendice-N-*.md` | Os sete apêndices, entre os capítulos, com a mesma espinha e uma pedra do caminho cada |
+| `audiobook/NN-*-roteiro.md` | Roteiros de gravação, com takes numerados e folha de notas |
+| `docs/mapa-agil-e-humanidade.md` | A tese do livro: como ágil, equipe, humanidade e melhora pessoal se ligam, dia a dia |
 | *(a criar)* `docs/banco-de-historias.md` | As histórias reais, em bruto, com data e quem estava |
 | *(a criar)* `docs/iai-chef-persona.md` | Como a IA fala, o que pergunta por dia, o que nunca faz |
 

@@ -4,13 +4,13 @@
 
 **Subtítulo:** A receita secreta da vida: provérbios atemporais, ferramentas e metodologias para tornar, via filosofia, a nossa jornada deliciosamente comestível, interativa e agradável, com muita fé e olhar atento.
 
-**Autor:** Wesley Gomes da Silva ("Chef Do")
+**Autor:** Wesley Gomes da Silva (o Chef, "Chef do que der")
 **Idioma original:** português do Brasil
-**Situação:** em andamento (manuscrito em revisão)
+**Situação:** em andamento (sete capítulos, sete apêndices e a Conclusão escritos; em revisão com o autor)
 
 **Idiomas:** Português (este arquivo) · [English](README.en.md)
 
-> Este repositório guarda o manuscrito de *Menu da Transformação*. Os capítulos revisados e novos ficam em [`capitulos/`](capitulos/). O rascunho original, intocado, está em [`manuscrito/rascunho-original.md`](manuscrito/rascunho-original.md).
+> Este repositório guarda o manuscrito de *Menu da Transformação*. Os capítulos e apêndices ficam em [`capitulos/`](capitulos/), em ordem de leitura; os roteiros de gravação do audiobook, em [`audiobook/`](audiobook/); os pareceres e guias de trabalho, em [`docs/`](docs/). O rascunho original, intocado, está em [`manuscrito/rascunho-original.md`](manuscrito/rascunho-original.md).
 
 ---
 
@@ -56,7 +56,9 @@ O livro reescreve o óbvio, já vivido e já conhecido, para o tempo em que vive
 |---|---|
 | **Sabedoria de cozinha e de família** | Ditados, receitas, rituais à mesa |
 | **Fé** | Escritura, oração, a confiança como "fogo baixo" por baixo de tudo |
-| **Métodos modernos** | Ágil, Scrum, Kanban, Pomodoro, PDCA, OKR, Kaizen, essencialismo |
+| **Métodos modernos** | Ágil, Scrum, Kanban, Pomodoro, PDCA, Kaizen, essencialismo |
+
+A tese que liga as três fontes (o que faz um time de software funcionar é o que faz uma cozinha de família funcionar e o que faz uma pessoa melhorar) está na seção 2 da Introdução e, por extenso, em [`docs/mapa-agil-e-humanidade.md`](docs/mapa-agil-e-humanidade.md).
 
 ---
 
@@ -68,7 +70,7 @@ O livro ensina três níveis de "utensílios", com analogia de cozinha:
 |---|---|---|
 | **Metodologia** | Sua filosofia culinária: o *porquê* de cozinhar de um certo jeito | Ágil, a "Culinária da Transformação" |
 | **Framework** | Receita estruturada: o passo a passo | Scrum, Kanban, Kaizen e os frameworks do próprio livro |
-| **Ferramenta** | Utensílio concreto do dia a dia | Pomodoro, PDCA, OKR, os checklists e filtros do livro |
+| **Ferramenta** | Utensílio concreto do dia a dia | Pomodoro, PDCA, os checklists e filtros do livro |
 
 ---
 
@@ -78,13 +80,15 @@ O livro ensina três níveis de "utensílios", com analogia de cozinha:
 Pré-textuais
   Dedicatória, Agradecimentos, Sumário
 Prólogo ......... O Cardápio da Confusão
-Introdução ...... O método, a bancada, o ecossistema
-Sete capítulos diários (cada um seguido do seu apêndice)
-Conclusão
+Introdução ...... O método, por que um livro de cozinha fala de Scrum, o ecossistema
+Sete capítulos diários, cada um seguido do seu apêndice
+  (capítulo → apêndice, com a ferramenta do dia e uma "pedra do caminho" → ponte)
+Conclusão ....... "Ainda na Ponte"
+O Caminho ....... as sete pedras reunidas e a mensagem final
+Mantra Final .... "Coração Ensinável"
 Sobre o Autor
-Mantra Final
 Material complementar
-  Atividades do app, Músicas, Provérbios, Livros, Vídeos do canal, Contato
+  Lista de Receitas, Provérbios e Versículos, Livros, Contato
 ```
 
 ---
@@ -95,16 +99,18 @@ O livro é **um ciclo, não uma linha reta**: começa na Quarta (a ponte) e term
 
 | # | Dia | Prato | Verbo | Pergunta do dia | Apêndice (ferramenta) | Versículo âncora |
 |---|---|---|---|---|---|---|
-| 1 | **Quarta** | Tutu à Mineira | **Começar** | Será que consigo cozinhar sozinho? | **Ap. 1:** A Metodologia da Perseverança (Scrum e Kanban) | Romanos 12:2 |
+| 1 | **Quarta** | Tutu à Mineira | **Começar** | Será que consigo cozinhar sozinho? | **Ap. 1:** IAágua, o Algoritmo da Sede | Romanos 12:2 |
 | 2 | **Quinta** | Bauru de Frango | **Escolher** | Estou sofrendo pelo rosbife que falta? | **Ap. 2:** O Framework do Foco Divino | Lucas 10:41-42 |
 | 3 | **Sexta** | Risoto de Cogumelos | **Celebrar** | Pra quem eu estou realmente cozinhando? | **Ap. 3:** A Ferramenta do Propósito | Colossenses 3:23 |
 | 4 | **Sábado** | Macarronada da Mama | **Pacificar** | Prato perfeito ou cozinheiro em paz? | **Ap. 4:** A Ferramenta do Lar Tranquilo | Provérbios 17:1 |
 | 5 | **Domingo** | Lasanha | **Aprimorar** | Faço de novo, só que melhor? | **Ap. 5:** A Metodologia do Bom Obreiro | 2 Timóteo 2:15 |
-| 6 | **Segunda** | A Marmita | **Organizar** | Onde coloco as coisas para a semana caber? | **Ap. 6:** O Framework da Ordem | 1 Coríntios 14:40 |
+| 6 | **Segunda** | A Marmita | **Organizar** | Onde coloco as coisas para a semana caber? | **Ap. 6:** O Framework da Ordem (Scrum, Kanban e Pomodoro) | 1 Coríntios 14:40 |
 | 7 | **Terça** | Hambúrguer a Quatro Mãos | **Unir** | Com quem eu vou mais longe? | **Ap. 7:** A Metodologia do Companheiro de Cozinha | Eclesiastes 4:9-10 |
 
 **Como as respostas se encadeiam:**
 *Começar* (coragem) → *Escolher* (foco) → *Celebrar* (sentido) → *Pacificar* (clima) → *Aprimorar* (prática) → *Organizar* (sistema) → *Unir* (comunidade) → volta a *Começar*, agora acompanhado.
+
+**As sete pedras do caminho.** Cada apêndice termina com uma frase curta, a "pedra" do dia. Na Conclusão, em "O Caminho", as sete se juntam (com a imagem das pedras do Jordão, Josué 4): *Bebe água. Começa com o que tem.* · *Pouco é necessário.* · *Como para o Senhor.* · *Paz antes do prato.* · *De novo, só que melhor.* · *O mal vem sozinho. O bem, você busca.* · *Sozinho vai rápido. Junto vai longe.* A mensagem final do livro nasce delas: a justificação está na escolha do caminho (a parábola dos dois filhos, Mateus 21), e sair do caminho se resolve voltando.
 
 ---
 
@@ -112,17 +118,18 @@ O livro é **um ciclo, não uma linha reta**: começa na Quarta (a ponte) e term
 
 Todo capítulo segue a mesma espinha, qualquer que seja o tom:
 
-1. **Epígrafe:** um provérbio ou frase
-2. **Abertura** no tom do dia
+1. **Epígrafe:** um versículo e, às vezes, uma frase
+2. **Abertura** no tom do dia, com uma cena real
 3. **O prato** e o que ele ensina
 4. **A Receita:** ingredientes que carregam significado, mais um modo de preparo com a alma dentro
-5. **Conversa na Cozinha:** um diálogo com as pessoas que inspiram o autor
+5. **Conversa na Cozinha:** um diálogo com a família e os amigos do autor
 6. **Pausa e Respiração:** um exercício curto de atenção plena
 7. **Desafio do dia**
-8. **Atividade no app *Be Chef for Do***, com um *badge* nomeado
+8. **No caderno (ou com a IAí Chef):** o exercício do dia, feito à mão; a IA faz as perguntas quando estiver na mão do leitor
 9. **Provocações:** quatro a cinco perguntas de reflexão
-10. **Apêndice:** a ferramenta, o framework ou a metodologia do dia, com um bloco "Ligação com o resto do cardápio"
-11. **Ponte** para o próximo dia
+10. **Passagem para o apêndice**
+
+E, em arquivo próprio, entre um capítulo e o próximo, o **apêndice**, sempre com a mesma espinha: tipo (ferramenta, framework ou metodologia), versículo, para que serve, quando usar, como usar, no caderno, ligação com o resto do cardápio, **pedra do caminho** e a **ponte** para o próximo dia.
 
 ---
 
@@ -133,12 +140,12 @@ Um autor, sete humores. A Introdução avisa o leitor logo de início que cada d
 | Dia | Voz | Marcas de estilo |
 |---|---|---|
 | **Quarta** | Reflexiva, corajosa, de pé no chão | Metáforas de ponte e cebola, humor leve, fé discreta |
-| **Quinta** | **Acolhedora**, narrada pela mãe do autor | Conversa de cozinha, frases curtas, fé terna, lágrima e riso |
-| **Sexta** | **Atrevida, de boteco** | Palavrão, gíria, piada, tabelinha, contraste entre prato chique e língua solta |
-| **Sábado** | Mesa grande e barulhenta | Vários personagens, caos amoroso |
-| **Domingo** | Mestre-artesão silencioso | Poucas palavras, humor seco, camadas |
-| **Segunda** | Treinador prático | Listas, checklists, Scrum e Pomodoro em ação |
-| **Terça** | **Comercial, de negócios** | Resumo executivo, proposta de valor, plano de ação, chamada para a ação |
+| **Quinta** | **Acolhedora**, na cozinha da mãe do autor | Pato Branco e o colchão inflável, a geladeira sem rosbife, frases curtas, fé terna |
+| **Sexta** | **Atrevida, de boteco** | Gíria, piada, tabelinha, contraste entre prato chique e língua solta; pimenta a gosto, não a granel |
+| **Sábado** | Mesa grande e barulhenta | Um almoço de catorze pessoas que quase explode às 12h47; marcadores de relógio; o queijo ralado |
+| **Domingo** | Mestre-artesão silencioso | Sete camadas, uma por seção; o pai que só diz "de novo"; humor seco |
+| **Segunda** | Treinador prático | 6h41, a fome das 12h40, checklists, o pote coringa, uma conversa com a IAí Chef |
+| **Terça** | De negócios, com cena | A brigada em ação numa cozinha de verdade; o "para quem tem pressa" vai para o fim |
 
 **O que nunca muda:** a espinha do capítulo, as metáforas de cozinha, a fé como fogo baixo, o convite à crítica e o carinho com o leitor.
 
@@ -150,17 +157,20 @@ Os mesmos elementos voltam ao longo dos capítulos para que o livro se leia como
 
 | Fio | Nasce em | Volta em |
 |---|---|---|
-| A **cebola** (camadas, lágrimas, honestidade) | Quarta | Quinta, Sexta, Domingo |
+| A **cebola** (camadas, lágrimas, honestidade) | Quarta | Quinta, Sexta, Domingo, Segunda |
 | **"Será que consigo cozinhar sozinho?"** | Quarta | Terça ("sozinho você vai rápido, acompanhado vai longe") |
-| O **francês chato** de Cotia | Quarta | Sexta |
-| A **Dona Valdete**, mãe do autor | Quinta | Quarta, Sexta, Sábado |
+| O **francês chato** de Cotia e o alho do vampiro | Quarta | Sexta, Domingo |
+| A **Dona Valdete**, mãe do autor | Quarta | Quinta, Sexta, Sábado, Conclusão |
 | **"Menos, porém melhor"** (*Weniger, aber besser*, de Dieter Rams) | Quinta | Sábado, Segunda, Terça |
-| **Kanban e limite de trabalho em andamento** | Quarta (Ap. 1) | Quinta, Segunda |
-| **A perseverança que você faz e não vê** | Quarta (Ap. 1) | Sexta (cogumelos que crescem no escuro) |
-| **"Como para o Senhor"** | Sexta | Domingo, Terça |
-| **Sal, açúcar e pimenta** (feedback) | Terça | Domingo |
+| **A água, o ingrediente que ninguém vê** (IAágua) | Ap. 1 | Quinta, Sexta (cogumelos), Sábado (a caneca do macarrão), Domingo, Segunda |
+| **O quadro em branco, três passos** | Ap. 1 | Quinta (escolher um), Segunda (ganha colunas: Kanban) |
+| **Pato Branco e os dois endereços** | Prólogo | Quinta, Sexta, Sábado, Segunda, Conclusão |
+| **"Como para o Senhor"** | Sexta | Domingo, Terça, Conclusão |
+| **"De novo"** (o pai do autor) | Sábado (anúncio) | Domingo, Ap. 5, Conclusão |
+| **O mal vem sozinho; o bem, você busca** | Sábado | Ap. 6, Conclusão |
+| **Sal, açúcar e pimenta** (feedback) | Domingo | Terça |
 | **A louça espera** | Quinta | Sexta, Sábado |
-| O app **Be Chef for Do** e seus três criadores | Agradecimentos | Sexta, Terça |
+| A **IAí Chef** e seus três criadores | Agradecimentos | Ap. 1, Segunda, Terça |
 
 ---
 
@@ -168,11 +178,11 @@ Os mesmos elementos voltam ao longo dos capítulos para que o livro se leia como
 
 O livro é o coração de um sistema maior:
 
-- **Livro** (impresso, e-book e audiobook, com um PDF de apoio de pausas afetivas e receitas)
+- **Livro** (impresso, e-book e audiobook, com um material de apoio de receitas e pausas)
 - **Canal do YouTube "Menu da Transformação":** demonstrações práticas, discussões aprofundadas das metodologias e muito bom humor
-- **Aplicativo "Be Chef for Do":** companheiro diário que gamifica a jornada, com pontos, níveis, *badges* de mestre-cuca e recompensas. Também apresenta conceitos básicos de educação financeira escondidos nos ingredientes. Foi criado "a seis mãos" pelo autor e por dois amigos.
+- **IAí Chef:** uma inteligência artificial em construção, "a seis mãos", pelo autor e dois amigos. Ela não dá respostas: faz as perguntas certas, lembra do que o leitor escreveu e ajuda a cozinhar com o que tem na geladeira. A primeira pergunta de cada manhã é "você já bebeu água?".
 
-Atividades do app já desenhadas: a **Cebola da Vida** e o **Diário do Tutu** (Quarta), o **Cardápio do Essencial** (Quinta), o **Cardápio da Recompensa** (Sexta) e o **Quadro da Brigada** (Terça).
+**Regra do livro:** nenhum exercício depende do app. Tudo se faz no caderno; quando a IAí Chef estiver na mão do leitor, ela faz as perguntas. Exercícios já desenhados: o Cardápio da Coragem (Quarta), o Cardápio do Essencial (Quinta), o Cardápio da Recompensa (Sexta), o Termômetro da Mesa (Sábado), o Caderno de Camadas (Domingo), o Quadro da Semana (Segunda) e o Quadro da Brigada (Terça).
 
 ---
 
@@ -182,8 +192,8 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 
 | Item | Valor |
 |---|---|
-| **Palavras hoje** | ~24.200 |
-| **Palavras do livro completo** | ~40.000 |
+| **Palavras hoje** | ~35.400 (capítulos. apêndices e Conclusão; sem as notas de revisão) |
+| **Palavras do livro completo** | ~40.000 (com pré-textuais. listas e o material que falta) |
 | **Páginas planejadas** | **208** (faixa de 192 a 224), formato **14 × 21 cm** |
 | **Cadernos de gráfica** | 13 de 16 páginas |
 | **Peso aproximado** | ~250 g |
@@ -201,20 +211,35 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 ├── manuscrito/
 │   └── rascunho-original.md        Rascunho original completo, sem alterações
 ├── docs/
-│   ├── guia-de-sinergia.md         Guia editorial: ciclo, vozes, fios, correções
-│   └── formato-e-estrutura.md      Páginas, formato, estrutura de leitura, nomes de arquivos
+│   ├── guia-de-sinergia.md         Guia editorial: ciclo, vozes, fios, correções (anterior à reestruturação)
+│   ├── formato-e-estrutura.md      Páginas, formato, estrutura de leitura, nomes de arquivos
+│   ├── parecer-de-leitura.md       Leitura crítica do livro inteiro, capítulo a capítulo
+│   ├── parecer-publico-e-mercado.md  Leitor, psicologia, mercado, edição jovem
+│   ├── publico-alvo.md             Os focos de leitor, sub-segmentos, personas, canais
+│   ├── guia-do-autor.md            Ofício, revisão, estilo, direitos, publicação e o registro de decisões
+│   └── mapa-agil-e-humanidade.md   A tese: ágil, equipe, humanidade e a pessoa, dia a dia
+├── audiobook/
+│   └── 01-quarta-tutu-roteiro.md   Roteiro de gravação da Quarta (takes numerados, folha de notas)
 └── capitulos/                      Conteúdo do livro, em ordem de leitura
-    ├── 00-prologo-e-introducao.md  Prólogo e Introdução revisados
-    ├── 01-quarta-tutu.md           Cap. 1 (Quarta) + Apêndice 1, revisado
-    ├── 02-quinta-bauru.md          Cap. 2 (Quinta) + Apêndice 2, novo
-    ├── 03-sexta-risoto.md          Cap. 3 (Sexta) + Apêndice 3, novo
-    ├── 04-sabado-macarronada.md    Cap. 4 (Sábado): roteiro, abertura, Apêndice 4
-    ├── 05-domingo-lasanha.md       Cap. 5 (Domingo): roteiro, abertura, Apêndice 5
-    ├── 06-segunda-marmita.md       Cap. 6 (Segunda): roteiro, abertura, Apêndice 6
-    └── 07-terca-hamburguer.md      Cap. 7 (Terça) + Apêndice 7, novo
+    ├── 00-prologo-e-introducao.md  Prólogo e Introdução
+    ├── 01-quarta-tutu.md           Cap. 1 (Quarta)
+    ├── 01b-apendice-1-iaagua.md    Apêndice 1: IAágua, o Algoritmo da Sede
+    ├── 02-quinta-bauru.md          Cap. 2 (Quinta)
+    ├── 02b-apendice-2-foco-divino.md   Apêndice 2: O Framework do Foco Divino
+    ├── 03-sexta-risoto.md          Cap. 3 (Sexta)
+    ├── 03b-apendice-3-proposito.md Apêndice 3: A Ferramenta do Propósito
+    ├── 04-sabado-macarronada.md    Cap. 4 (Sábado)
+    ├── 04b-apendice-4-lar-tranquilo.md Apêndice 4: A Ferramenta do Lar Tranquilo
+    ├── 05-domingo-lasanha.md       Cap. 5 (Domingo)
+    ├── 05b-apendice-5-bom-obreiro.md   Apêndice 5: A Metodologia do Bom Obreiro
+    ├── 06-segunda-marmita.md       Cap. 6 (Segunda)
+    ├── 06b-apendice-6-ordem.md     Apêndice 6: O Framework da Ordem
+    ├── 07-terca-hamburguer.md      Cap. 7 (Terça)
+    ├── 07b-apendice-7-companheiro.md   Apêndice 7: A Metodologia do Companheiro de Cozinha
+    └── 08-conclusao-e-finais.md    Conclusão, O Caminho, Mantra, Sobre o Autor, listas
 ```
 
-**Regra de nomes:** `NN-dia-prato.md` (dois dígitos, minúsculas, sem acento, sem artigos). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`.
+**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
 
 Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mudado ou inventado, para o autor conferir.
 
@@ -224,32 +249,34 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 
 | Parte | Situação |
 |---|---|
-| Prólogo e Introdução | Revisados |
-| Cap. 1, Quarta (+ Ap. 1) | Revisado |
-| Cap. 2, Quinta (+ Ap. 2) | Escrito, com a mãe como narradora |
-| Cap. 3, Sexta (+ Ap. 3) | Escrito, em tom atrevido |
-| Cap. 4, Sábado (+ Ap. 4) | **Só roteiro, abertura e apêndice.** O corpo original não está no repositório |
-| Cap. 5, Domingo (+ Ap. 5) | **Só roteiro, abertura e apêndice.** O corpo original não está no repositório |
-| Cap. 6, Segunda (+ Ap. 6) | **Só roteiro, abertura e apêndice.** O capítulo estava vazio, e a marmita é um prato proposto |
-| Cap. 7, Terça (+ Ap. 7) | Escrito, em tom comercial |
-| Conclusão, Sobre o Autor, Mantra Final | Não iniciados (sugestão de Mantra: *"Coração ensinável"*) |
-| Apêndice "IA Água" (analogia entre IA e o "algoritmo da sede") | Ainda não está no repositório. Posição a definir |
-| Listas complementares (músicas, provérbios, livros, vídeos) | Não iniciadas |
+| Prólogo e Introdução | Escritos; a seção 2 explica por que um livro de cozinha fala de Scrum |
+| Cap. 1, Quarta | Escrito; Cotia em cena; nova seção "Por Que Mudar?" |
+| Cap. 2, Quinta | Escrito pelo autor, com a história de Pato Branco. **Dois [PREENCHER]:** onde estavam e estão os filhos |
+| Cap. 3, Sexta | Escrito, em tom de boteco, com a pimenta reduzida |
+| Cap. 4, Sábado | Escrito. **O almoço é andaime:** espera a história real da mesa da família |
+| Cap. 5, Domingo | Escrito. **O "de novo" do pai é andaime:** espera uma lembrança real |
+| Cap. 6, Segunda | Escrito, na voz do treinador; a marmita em videochamada com a Daiana |
+| Cap. 7, Terça | Escrito, com a cena da brigada. **Dois [PREENCHER]:** a noite em que a IAí Chef nasceu e o encontro da cena |
+| Apêndices 1 a 7 | Escritos, em arquivo próprio, com pedra do caminho e ponte |
+| Conclusão, O Caminho, Mantra Final, Sobre o Autor | Escritos. "O Caminho" pede leitura do pastor (ver nota no arquivo) |
+| Listas complementares | Receitas, provérbios e versículos, livros: escritas. Músicas: a promessa foi retirada da Introdução. Contato: a preencher |
+| Roteiro de gravação (audiobook) | Quarta pronta; os outros seguem conforme a gravação avança |
 
 ---
 
 ## Pendências
 
-- Definir onde entra o apêndice **"IA Água"** (um oitavo apêndice, um bônus dentro de um dia ou substituição de outro).
-- Fornecer o texto original de Sábado, Domingo e Segunda, ou decidir o tom e pedir que sejam escritos.
-- Enxugar a **Quinta** (~7.400 palavras) para cerca de 5.000, alinhando com os outros capítulos.
-- Confirmar a **fonte** da estatística de "26.000 pensamentos por dia", ou suavizá-la.
-- Confirmar a **versão da Bíblia** usada (as citações seguem a *Almeida Revista e Atualizada*).
-- Obter autorização das pessoas reais que aparecem como personagens (amigos, esposa, família).
+- **Preencher os marcadores `[PREENCHER]`** (Quinta, Terça, Conclusão, Sobre o Autor): onde estavam e estão os filhos, a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
+- **Trocar as histórias-andaime pelas reais:** o almoço do Sábado, o "de novo" do Domingo, a cena da Terça. Cada arquivo lista no cabeçalho o que é invenção.
+- **Decidir o nome do autor no livro:** a apresentação do Prólogo passou a dizer "mais um Chef" (17/11), mas o resto do livro ainda diz "Chef Do".
+- **Pedir ao pastor (ou às tias) que leia "O Caminho"**, na Conclusão: a mensagem sobre justificação e caminho foi escrita com cuidado para não soar a justificação pelas obras, e merece um segundo olhar.
+- Confirmar a **versão da Bíblia** e unificar (quase tudo segue a *Almeida Revista e Atualizada*; Mateus 6:34 está em outra redação).
+- Obter autorização das pessoas reais que aparecem como personagens (esposa, filhos, pais, tias, amigos).
 - Limpar a ficha catalográfica e os campos de ISBN, que têm resíduos de LaTeX colados.
-- Criar a **Lista de Receitas**, as referências e as listas complementares.
-- Trocar os números ilustrativos (por exemplo, a tabela de custo do hambúrguer da Terça) por valores reais.
-- Simplificar as tabelas largas para o e-book e o audiobook.
+- Trocar os números ilustrativos (custo do hambúrguer, conta da marmita) por valores reais.
+- Simplificar as tabelas que restaram para o e-book e o audiobook.
+- Atualizar `docs/guia-de-sinergia.md` e `docs/formato-e-estrutura.md`, anteriores à reestruturação dos apêndices.
+- Apagar os comentários HTML do topo dos arquivos na versão final.
 
 ---
 
