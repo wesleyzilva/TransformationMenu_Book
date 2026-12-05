@@ -258,6 +258,7 @@ Para o projeto evoluir sem a gente se perder:
 | 02/12/2026 | "O mal vem sozinho; o bem, você busca": casa no Apêndice 6 (Mateus 6:34, Amós 5:14), eco no Sábado e na Conclusão (Romanos 12:21) | Pedido do autor | Feito |
 | 02/12/2026 | Nova seção "Por Que Mudar?" na Quarta, desdobrando Romanos 12:2 (caminho × fuga; metanoia) | Pergunta do autor: "em que momento falo que a mudança é necessária?" (não falava) | Feito; frase "comida parada estraga" é sugestão |
 | 02/12/2026 | Roteiro de gravação por capítulo em `audiobook/`, com takes numerados e folha de notas; o roteiro deriva do capítulo | Circuito de revisão pela gravação | Feito para a Quarta |
+| 05/12/2026 | Regra do livro: as receitas são exemplos, não exigências; o leitor troca pelos pratos do seu dia a dia. Semente na Introdução, desenvolvimento em "A Sua Cozinha" (Conclusão), com os sete movimentos de dentro | Pedido do autor: ancorar em coisas próximas e palpáveis, longe de "framework" e "metodologia" | Feito |
 | — | Onde estavam e estão o Heitor e o Samuel | Parecer 1, trava 1 | **Em aberto (há [PREENCHER] na Quinta e na Conclusão)** |
 | — | Uma lembrança real do seu pai (o Domingo inteiro é andaime) | Pergunta do autor em 02/12 | **Em aberto** |
 | — | Volume de palavrão da Sexta e quem é o leitor que se aceita perder | Parecer 1 | **Em aberto** |

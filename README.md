@@ -50,6 +50,8 @@ Cada capítulo une **um prato**, **uma lição de vida**, **uma ferramenta prát
 
 > **A vida é uma cozinha. Dá para fazer algo delicioso com o que se tem, desde que se escolha bem, se cozinhe com presença e se divida a mesa. E, em tudo, com fé.**
 
+As sete receitas do livro são exemplos, não exigências: o leitor troca o risoto pela pizza caseira, o tutu pelo arroz com ovo, a lasanha pela panqueca. O que ensina é fazer o prato com as próprias mãos, com o que tem na própria geladeira (ver "A Sua Cozinha", na Conclusão).
+
 O livro reescreve o óbvio, já vivido e já conhecido, para o tempo em que vivemos. Ele bebe de três fontes:
 
 | Fonte | O que ela dá ao livro |

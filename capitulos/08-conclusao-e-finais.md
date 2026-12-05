@@ -8,6 +8,7 @@ O Sumário prometia Conclusão, Mantra Final, Sobre o Autor e listas; nada disso
 - A Lista de Livros cobre os autores citados no texto; confira edições.
 - O "Mantra Final" usa as três frases soltas do fim do seu rascunho original.
 REESTRUTURAÇÃO de 02/12/2026: entrou "O Caminho", entre "Ainda na Ponte" e o Mantra: junta as sete pedras dos apêndices (imagem de Josué 4:6-7) e traz a mensagem final que você pediu: a justificação está na escolha do caminho (parábola dos dois filhos, Mateus 21:28-31), o arrependimento é mudar de direção e voltar (metanoia; o filho pródigo, Lucas 15; Provérbios 24:16), e "o mal vem sozinho, o bem você busca" (Mateus 6:34, Amós 5:14, Romanos 12:21). Fecha com Tiago 1:22 (praticantes, não só ouvintes) e com a frase do pai da parábola ("vai hoje trabalhar na vinha").
+SEÇÃO NOVA em 05/12/2026, "A Sua Cozinha" (entre "Para Ouvir e Fazer" e o Mantra), a pedido do autor: as receitas são exemplos, não exigências (pizza caseira no lugar do risoto, arroz com ovo no lugar do tutu, panqueca no lugar da lasanha...); o livro quer ficar perto da prática e longe de "framework" e "metodologia"; e os sete movimentos de dentro (olhar-se com honestidade, aceitar-se, entender-se, caminhar com as próprias pernas, defender a própria paz, buscar o bem, seguir para onde acredita). Fecha com "Chef do que der. Chef do que tem. Chef de si mesmo", a frase do seu Prólogo de 17/11. As substituições de prato são sugestões: troque pelas que você usaria.
 CUIDADO TEOLÓGICO: "justificar pelo caminho" pode soar a justificação pelas obras para leitor de igreja (Romanos 3:28). Por isso o texto diz, com todas as letras, que é a fé que justifica e que "a fé é o convite, o caminho é a resposta". Peça ao seu pastor (ou às tias) para ler esta seção antes de publicar. Os versículos novos estão em paráfrase ou em citação curta; confira todos na versão do livro. Nenhuma frase foi posta na boca de Jesus além das que estão na Bíblia.
 -->
 
@@ -124,6 +125,36 @@ Filho, vai hoje trabalhar na vinha.
 
 ---
 
+## A Sua Cozinha
+
+Antes de apagar o fogo, uma confissão sobre o método deste livro. Ou sobre a falta dele.
+
+Eu não escolhi comida por acaso, nem por charme. Escolhi porque comida é a coisa mais simples e mais prazerosa que a gente faz todo dia, sem perceber que está fazendo. Ninguém precisa de curso para entender que o molho queima se você sair de perto, que o pão fresco é inegociável, que a lasanha desmonta se cortar antes da hora. Você já sabe tudo isso com o corpo. A minha única ideia foi te mostrar que o que o seu corpo já sabe na cozinha serve para o resto da vida. Olhar para a vida como se olha para uma panela: com atenção, com o que tem, sem pressa e sem medo de errar o sal.
+
+E aqui está a parte que eu preciso dizer com todas as letras, porque senão o livro inteiro vira mais uma lista de regras: **as minhas receitas são exemplos. Não são exigências.**
+
+O risoto pode não ser o seu prato. Talvez a sua recompensa de sexta seja uma pizza. Então faça a pizza em casa: a massa pede as mesmas duas horas de paciência e o mesmo fogo que não aceita pressa. O tutu pode parecer difícil, ou longe da sua infância. Então faça um arroz com ovo, que é a receita mais honesta do mundo para cozinhar com o que tem. A lasanha pode ser demais para a sua segunda-feira. Então faça panqueca: a primeira sempre sai feia, e é exatamente essa a lição. A macarronada pode não ser a mesa da sua família. Talvez seja o churrasco, a feijoada, a mesa de domingo com pão de queijo e café. Qualquer mesa serve, desde que alguém cuide do clima antes do prato. A marmita pode ser o lanche das crianças, a roupa separada na cadeira, o dinheiro apartado antes de a semana começar. O hambúrguer pode ser o bolo de aniversário feito a quatro mãos. E o Bauru... bom, o Bauru é o que tiver na geladeira. Essa sempre foi a regra.
+
+Troque todos os meus pratos pelos seus. Se o prato for seu, de verdade, do seu dia a dia, da sua geladeira, da sua memória, a lição chega inteira. Se for meu, chega pela metade. Eu quis que este livro ficasse perto: perto da sua pia, da sua panela, do que você já faz. Longe de palavras como framework e metodologia, que eu usei porque é a minha língua de trabalho, e perto da prática, que é a única língua em que uma vida muda.
+
+Adapte. Invente. Erre o ponto e dê um nome bonito. O que importa não é a receita. É o que ela ensina quando você a faz com as próprias mãos.
+
+E o que ela ensina, no fim, são sete movimentos de dentro, que eu listo sem enfeite porque você já viveu cada um ao longo da semana:
+
+- **Olhar para si com honestidade**, como quem prova o molho e admite que faltou sal. A Quarta e as tias do Domingo chamam isso de receber correção. Eu chamo de não mentir para o cozinheiro.
+- **Aceitar o que você é**, os ingredientes de fábrica, a despensa que não escolheu, o alho de vampiro de cada um. Não como desculpa. Como ponto de partida.
+- **Entender por que você faz o que faz**, para quem cozinha, o que é fuga e o que é caminho. A pergunta da Sexta, respondida com a geladeira da Quinta.
+- **Caminhar com as próprias pernas**, um passo de cada vez, em fogo baixo, sem esperar que alguém venha cozinhar por você. Era a pergunta da Quarta. A resposta está nas suas mãos desde o começo.
+- **Defender a própria paz e o próprio caminho**, com a brandura de quem pede o queijo ralado, mas sem abrir mão do pão fresco, que é inegociável. Ninguém defende a sua mesa por você.
+- **Buscar o bem**, porque ele não vem com o dia. Vem com a escolha.
+- **E seguir para onde você acredita.** Nem para onde a maré leva, nem para onde os outros apontam. Para onde a sua mente renovada enxerga o caminho, e com a disposição de voltar toda vez que sair dele.
+
+Chef do que der. Chef do que tem. Chef de si mesmo. Era isso que eu queria dizer desde o nome.
+
+A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
+
+---
+
 # Mantra Final
 ## Coração Ensinável
 
@@ -164,6 +195,8 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 | Terça | Hambúrguer Smash da Brigada (quatro postos, vinte minutos) | Sozinho vai rápido; acompanhado, longe |
 
 *Variações que aparecem no livro: o Bauru do Que Tem (Quinta), o Mexido à la Cozinheiro da Vida (Quarta), o Risoto do Quase (Sexta), o Almoço do Bocado Seco (Sábado) e o Tutu em Poke (Quarta).*
+
+*E, como diz "A Sua Cozinha", todas são exemplos. Troque pelos seus pratos: a pizza caseira no lugar do risoto, o arroz com ovo no lugar do tutu, a panqueca no lugar da lasanha, a sua mesa de família no lugar da macarronada. A lição chega inteira quando o prato é seu.*
 
 ---
 
