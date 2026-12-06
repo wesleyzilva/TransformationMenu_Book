@@ -8,6 +8,7 @@ O CORPO E A SILHUETA: o seu ponto ficou (depois do jejum não se come mais como 
 CUIDADO TEOLÓGICO (o mesmo de "O Caminho"): pedir perdão sem virar pagar perdão. O texto diz que o perdão já tem preço pago e que jejum é pedido, não pagamento. Vale mostrar ao pastor junto com "O Caminho".
 [PREENCHER]: a sua primeira lembrança de jejum. Se você nunca jejuou do jeito proposto, diga, e o trecho vira "o que eu quero aprender".
 VERSÍCULOS: Levítico 23:32, Joel 2:12-13 e Marcos 16:3 conferidos na ARA (06/12). Mateus 4:4, 5:24 e 6:17, Gênesis 1 ("houve tarde e manhã") e Gálatas 5:23 ("domínio próprio") citados de memória pela ARA: confira. Isaías 58 (versículos 3 a 9) e Atos 13:2-3 estão em paráfrase.
+TIPO (06/12/2026, regra nova do autor: todo dia com metodologia e ferramenta): a linha "nem ferramenta, nem framework, nem metodologia" virou "uma metodologia mais velha do que todas as outras (o jejum), com uma ferramenta dentro (a Receita do Prato Vazio)". A passagem para o modelo da ficha técnica fica para a rodada 02.
 ANDAIME: a lasanha montada na véspera é sugestão de cozinha (funciona; confirme se é coisa da sua casa).
 TAMANHO: ~2.000 palavras, mais que os outros apêndices (930 a 1.350). Deixei assim porque ele carrega quatro coisas que você pediu (alma, corpo, Palavra, propósito) e o aviso de saúde; a rodada 02 da revisão cruzada (Sábado) tem o item "corte" para decidir.
 -->
@@ -15,7 +16,7 @@ TAMANHO: ~2.000 palavras, mais que os outros apêndices (930 a 1.350). Deixei as
 # Apêndice da Noite de Sábado
 ## O Jejum: de Uma Tarde a Outra Tarde
 
-*Tipo: nem ferramenta, nem framework, nem metodologia. Uma prática mais velha do que todos eles.*
+*Tipo: uma metodologia mais velha do que todas as outras deste livro, o jejum, com uma ferramenta dentro: a Receita do Prato Vazio, um timebox de vinte e quatro horas.*
 *Entre o Sábado (a Macarronada) e o Domingo (a Lasanha). A única noite do livro sem prato.*
 
 > "Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."

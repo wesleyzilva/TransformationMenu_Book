@@ -15,6 +15,7 @@ SEÇÃO NOVA de 06/12/2026, "Quando Eu Tentei Pesar Deus" (Prólogo, entre o con
 MERGE de 03/12/2026: incorporadas as suas mudanças de 17/11 (commit ab3bea6): "mais um Chef" em vez de "Chef Do" na apresentação, quarenta e dois anos, cinco anos na bancada, "da minha década, os anos 80", e o convite "se tornar o Chef que você quer ser". As linhas em branco que aquele commit espalhou pela tabela e pelas listas não entraram (quebravam a tabela em Markdown). ATENÇÃO: o resto do livro ainda diz "Chef Do" em muitos lugares ("a cara do Chef Do", "O Chef Do" na assinatura da Conclusão, "Sobre o Autor", os roteiros). Se a decisão de 17/11 é abandonar o nome, me avise e eu troco em tudo; se é só na apresentação, está feito.
 SEÇÃO 2 REESCRITA em 02/12/2026 ("Por Que um Livro de Cozinha Fala de Scrum"): responde à pergunta do autor sobre como o livro liga equipe, humanidade, métodos ágeis e melhora pessoal. Antes a seção só definia as três palavras. O fato do Manifesto Ágil (2001, dezessete signatários, primeiro valor "indivíduos e interações mais que processos e ferramentas") está correto; "estação de esqui" é Snowbird, Utah. O mapa completo, dia a dia, está em docs/mapa-agil-e-humanidade.md.
 REESTRUTURAÇÃO de 02/12/2026: a espinha do capítulo agora diz que o apêndice fica ENTRE os capítulos (arquivo próprio, 01b, 02b...), termina com uma pedra do caminho, e que a ponte fica no fim do apêndice. Entrou a frase que anuncia as sete pedras e a última página ("O Caminho"). O README e o docs/formato-e-estrutura.md precisam de uma linha sobre os arquivos NNb.
+REGRA NOVA de 06/12/2026 (noite), do autor: todo dia tem metodologia e ferramenta. A espinha agora diz isso (item 2: o capítulo usa as duas em língua de cozinha; item 7: o apêndice é a ficha técnica, mais técnico, e explora a pedra). A coluna da tabela do ciclo virou "O apêndice (a ficha técnica)". A Sexta é o piloto; os outros dias passam ao modelo a cada rodada da revisão cruzada.
 ATUALIZAÇÃO de 06/12/2026 (tarde): (1) "Para quem é este livro" ganhou duas linhas com o propósito que o autor declarou: quem está entrando na tecnologia (ou nunca programou) e tem medo de virar engrenagem, e quem vive conectado e se sente sozinho e "minimizado" (palavra dele). (2) A tabela do ciclo ganhou a noite de sábado (o apêndice do jejum, 04c, sem prato e sem pedra) e a frase das pedras deixou de dizer "uma por apêndice". (3) Entrou a leitura à la carte: cada dia se lê sozinho, com o Prólogo e a Conclusão, e o novo Cardápio (00-cardapio.md) mostra a pergunta de cada dia. É a promessa que a revisão cruzada (pasta revisao/) vai conferir, um dia por vez.
 -->
 
@@ -150,7 +151,7 @@ Imagine cada dia da semana como um capítulo. Em cada um, o Menu da Transformaç
 
 A semana deste livro **começa na Quarta-feira** e termina na Terça. Não é erro de impressão. Ela começa no meio porque é no meio que a gente pega um livro assim: no meio de uma semana, no meio de uma mudança, no meio de alguma coisa que ainda não acabou. A Quarta é a ponte. É um ciclo, não uma linha reta:
 
-| Dia | O prato | O verbo | A ferramenta (apêndice) |
+| Dia | O prato | O verbo | O apêndice (a ficha técnica) |
 |---|---|---|---|
 | **Quarta** | Tutu à Mineira | Começar | IAágua: o Algoritmo da Sede |
 | **Quinta** | Bauru de Frango | Escolher | O Framework do Foco Divino |
@@ -168,12 +169,12 @@ A semana deste livro **começa na Quarta-feira** e termina na Terça. Não é er
 **A espinha de cada capítulo é a mesma:**
 
 1. Uma abertura para entrar no clima do dia
-2. A receita, com ingredientes que carregam significado
+2. A receita, com ingredientes que carregam significado, e a **metodologia** e a **ferramenta** do dia, usadas na prática, em língua de cozinha
 3. Uma conversa na cozinha (com a minha família e os meus amigos)
 4. Uma pausa e uma respiração
 5. Um desafio, no caderno ou com a IAí Chef
 6. Provocações para o coração
-7. Entre um capítulo e o próximo, um **apêndice**: a ferramenta, o framework ou a metodologia do dia, que termina com uma **pedra do caminho**, uma frase curta para o bolso do avental
+7. Entre um capítulo e o próximo, um **apêndice**, que é a **ficha técnica** do dia, como nas cozinhas profissionais: a metodologia explicada (o porquê, e de onde ela vem na tecnologia), a ferramenta passo a passo (o como) e a **pedra do caminho**, a frase curta do dia, explorada por dentro. O capítulo serve o prato; o apêndice mostra a receita por dentro, para quem quiser
 8. Uma ponte para o próximo prato, no fim do apêndice
 
 As pedras são sete, uma no apêndice de cada dia. No fim do livro elas se juntam, e aí você vai ver que não eram sete lições: eram um caminho. Mas isso é assunto para a última página.

@@ -19,6 +19,7 @@ As peças fixas mudam a cada rodada (é para isso que a rodada existe). Por isso
 
 ## Uma rodada, passo a passo
 
+0. **Preparar o dia (o Claude faz).** O apêndice do dia passa para o modelo da ficha técnica, como o piloto da Sexta (`capitulos/03b-apendice-3-proposito.md`): na ficha, para que serve, a metodologia, a ferramenta, o ritual (quando houver), a pedra do caminho explicada, no caderno, ligação e ponte. E o capítulo passa a nomear a metodologia e a ferramenta em língua de cozinha. Regra do autor (06/12/2026): todo dia tem metodologia e ferramenta.
 1. **Montar o pacote.** No terminal, na pasta do repositório:
    `python revisao\montar-pacote.py sexta`
    O script cria `revisao\rodada-01-sexta\` com as quatro peças em texto (`1-cardapio.txt`, `2-prologo-e-introducao.txt`, `3-sexta.txt`, `4-conclusao.txt`), sem as notas para o autor, e o `COLAR-NA-IA.txt`, o prompt já preenchido para o dia.
@@ -47,7 +48,7 @@ Se a pasta da rodada já tiver `RESPOSTA.md`, o script não a sobrescreve: as pe
 
 | Rodada | Dia | Peça 3 | Estado |
 |---|---|---|---|
-| 01 | Sexta | `03` + `03b` | montada, aguardando a resposta da IA revisora |
+| 01 | Sexta | `03` + `03b` (piloto da ficha técnica) | montada, aguardando a resposta da IA revisora |
 | 02 | Sábado | `04` + `04b` + `04c` (o jejum) | — |
 | 03 | Domingo | `05` + `05b` | — |
 | 04 | Segunda | `06` + `06b` | — |
@@ -63,4 +64,5 @@ Se a pasta da rodada já tiver `RESPOSTA.md`, o script não a sobrescreve: as pe
 - **A IA revisora não reescreve.** Ela aponta e sugere, no máximo duas frases por sugestão. Quem decide é o autor; quem aplica, preservando a voz de cada dia, é o Claude.
 - **O que muda nas peças fixas vale para todas as rodadas seguintes.** Se a Sexta pedir uma linha nova no Prólogo, o Domingo vai ser revisado já com ela.
 - **`[PREENCHER]` e cenas reconstruídas não são erro.** O prompt avisa a IA revisora.
+- **A revisora também confere a regra do autor:** todo dia com metodologia e ferramenta, a pedra dita no capítulo e explorada no apêndice (item 2 do prompt).
 - **O prompt é um só** (`revisao/PROMPT-REVISAO.md`). Se você mudar o prompt, mude ali, e as rodadas seguintes saem com a versão nova.

@@ -90,7 +90,7 @@ PRÓLOGO e INTRODUÇÃO (~10 pág.)
 CAPÍTULOS (7 × ~24 pág., cada um com seu apêndice logo depois)
   Quarta, Quinta, Sexta, Sábado, Domingo, Segunda, Terça
 
-CONCLUSÃO + MANTRA FINAL (~6 pág.)
+CONCLUSÃO, COM O MANTRA NO FIM (~6 pág.)
 
 PÓS-TEXTUAIS (~20 pág.)
   Lista de Receitas (índice de fichas)

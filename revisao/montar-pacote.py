@@ -25,19 +25,19 @@ REVISAO = RAIZ / "revisao"
 # chave: (rodada, prefixo dos arquivos do dia, nome do dia, o que é a peça 3)
 DIAS = {
     "sexta": ("01", "03", "Sexta-feira (Risoto de Cogumelos)",
-              "o capítulo 3 e o Apêndice 3"),
+              "o capítulo 3 e o Apêndice 3, a ficha técnica do dia"),
     "sabado": ("02", "04", "Sábado (Macarronada da Mama) e a noite de sábado",
-               "o capítulo 4, o Apêndice 4 e o apêndice da noite de sábado (o Jejum)"),
+               "o capítulo 4, o Apêndice 4 (a ficha técnica do dia) e o apêndice da noite de sábado (o Jejum)"),
     "domingo": ("03", "05", "Domingo (Lasanha)",
-                "o capítulo 5 e o Apêndice 5"),
+                "o capítulo 5 e o Apêndice 5, a ficha técnica do dia"),
     "segunda": ("04", "06", "Segunda-feira (A Marmita)",
-                "o capítulo 6 e o Apêndice 6"),
+                "o capítulo 6 e o Apêndice 6, a ficha técnica do dia"),
     "terca": ("05", "07", "Terça-feira (Hambúrguer a Quatro Mãos)",
-              "o capítulo 7 e o Apêndice 7"),
+              "o capítulo 7 e o Apêndice 7, a ficha técnica do dia"),
     "quarta": ("06", "01", "Quarta-feira (Tutu à Mineira)",
-               "o capítulo 1 e o Apêndice 1"),
+               "o capítulo 1 e o Apêndice 1, a ficha técnica do dia"),
     "quinta": ("07", "02", "Quinta-feira (Bauru de Frango)",
-               "o capítulo 2 e o Apêndice 2"),
+               "o capítulo 2 e o Apêndice 2, a ficha técnica do dia"),
 }
 
 

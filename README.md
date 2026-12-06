@@ -88,6 +88,8 @@ O livro ensina três níveis de "utensílios", com analogia de cozinha:
 | **Framework** | Receita estruturada: o passo a passo | Scrum, Kanban, Kaizen e os frameworks do próprio livro |
 | **Ferramenta** | Utensílio concreto do dia a dia | Pomodoro, PDCA, os checklists e filtros do livro |
 
+**Regra do livro (06/12/2026):** todo dia tem uma **metodologia** e uma **ferramenta**. O capítulo usa as duas na prática, em língua de cozinha, e diz a pedra do caminho. O apêndice é a **ficha técnica** do dia, como nas cozinhas profissionais: mais técnico, explica a metodologia (e de onde ela vem no ágil), dá a ferramenta passo a passo e explora a pedra por dentro. Quem não é da tecnologia lê o capítulo sem tropeçar em jargão; quem é, mergulha na ficha.
+
 ---
 
 ## Como o livro se organiza
@@ -101,8 +103,7 @@ Sete capítulos diários, cada um seguido do seu apêndice
   (capítulo → apêndice, com a ferramenta do dia e uma "pedra do caminho" → ponte)
   e, entre o Sábado e o Domingo, a noite do jejum: um apêndice sem prato e sem pedra
 Conclusão ....... "Ainda na Ponte"
-O Caminho ....... as sete pedras reunidas e a mensagem final
-Mantra Final .... "Coração Ensinável"
+O Caminho ....... as sete pedras reunidas, a mensagem final e, no fim, o mantra "Coração Ensinável"
 Sobre o Autor
 Material complementar
   Lista de Receitas, Provérbios e Versículos, Livros, Contato
@@ -145,9 +146,9 @@ Todo capítulo segue a mesma espinha, qualquer que seja o tom:
 7. **Desafio do dia**
 8. **No caderno (ou com a IAí Chef):** o exercício do dia, feito à mão; a IA faz as perguntas quando estiver na mão do leitor
 9. **Provocações:** quatro a cinco perguntas de reflexão
-10. **Passagem para o apêndice**
+10. **Passagem para o apêndice** (a ficha técnica)
 
-E, em arquivo próprio, entre um capítulo e o próximo, o **apêndice**, sempre com a mesma espinha: tipo (ferramenta, framework ou metodologia), versículo, para que serve, quando usar, como usar, no caderno, ligação com o resto do cardápio, **pedra do caminho** e a **ponte** para o próximo dia. A exceção é o apêndice do jejum, na noite de sábado: sem prato e sem pedra (o porquê está nele).
+E, em arquivo próprio, entre um capítulo e o próximo, o **apêndice**: a **ficha técnica** do dia. Espinha do modelo novo (piloto na Sexta, 06/12/2026): **na ficha** (metodologia, ferramenta, ritual, pedra, tempo, rendimento), versículo, para que serve, **a metodologia** (o porquê e de onde vem no ágil), **a ferramenta** (quando usar e como usar), o ritual (quando houver), **a pedra do caminho** explicada (com o carimbo no fim), no caderno, ligação com o resto do cardápio e a **ponte** para o próximo dia. Os outros apêndices passam ao modelo um por vez, antes da rodada de cada dia na revisão cruzada; até lá, seguem a espinha anterior (tipo, versículo, para que serve, quando usar, como usar, no caderno, ligação, pedra e ponte). A exceção é o apêndice do jejum, na noite de sábado: sem prato e sem pedra (o porquê está nele).
 
 **Cada dia se lê sozinho.** Quem lê só o Cardápio, o Prólogo, um dia e a Conclusão tem de sair com uma experiência inteira. É a promessa do Cardápio, conferida dia a dia na [revisão cruzada](#revisão-cruzada-um-dia-por-vez).
 
@@ -215,7 +216,7 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 
 | Item | Valor |
 |---|---|
-| **Palavras hoje** | ~40.300 (capítulos, apêndices e Conclusão; sem as notas de revisão) |
+| **Palavras hoje** | ~41.100 (capítulos, apêndices e Conclusão; sem as notas de revisão) |
 | **Palavras do livro completo** | ~44.000 (com pré-textuais, listas e o material que falta) |
 | **Páginas planejadas** | **208** (faixa de 192 a 224), formato **14 × 21 cm** |
 | **Cadernos de gráfica** | 13 de 16 páginas |
@@ -266,7 +267,7 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
     ├── 06b-apendice-6-ordem.md     Apêndice 6: O Framework da Ordem
     ├── 07-terca-hamburguer.md      Cap. 7 (Terça)
     ├── 07b-apendice-7-companheiro.md   Apêndice 7: A Metodologia do Companheiro de Cozinha
-    └── 08-conclusao-e-finais.md    Conclusão, O Caminho, Mantra, Sobre o Autor, listas
+    └── 08-conclusao-e-finais.md    Conclusão, O Caminho (com o mantra no fim), Sobre o Autor, listas
 ```
 
 **Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). Duas exceções, que mantêm a ordem: `00-cardapio.md` (o "c" vem antes do "p" do Prólogo) e `04c-apendice-jejum.md` (o apêndice a mais do Sábado, que não tem número). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
@@ -283,15 +284,15 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 | Prólogo e Introdução | Escritos; o Prólogo traz "Quando Eu Tentei Pesar Deus" (**um [PREENCHER]:** como foi a volta); a seção 2 explica por que um livro de cozinha fala de Scrum |
 | Cap. 1, Quarta | Escrito; Cotia em cena; nova seção "Por Que Mudar?" |
 | Cap. 2, Quinta | Escrito pelo autor, com a história de Pato Branco. **Dois [PREENCHER]:** onde estavam e estão os filhos |
-| Cap. 3, Sexta | Escrito, em tom de boteco, com a pimenta reduzida |
+| Cap. 3, Sexta | Escrito, em tom de boteco, com a pimenta reduzida. Nomeia a metodologia (product thinking) e a ferramenta (a Pergunta Secreta). O Apêndice 3 é o **piloto da ficha técnica** |
 | Cap. 4, Sábado | Escrito. **O almoço é andaime:** espera a história real da mesa da família |
 | Cap. 5, Domingo | Escrito. **O "de novo" do pai é andaime:** espera uma lembrança real |
 | Cap. 6, Segunda | Escrito, na voz do treinador; a marmita em videochamada com a Daiana |
 | Cap. 7, Terça | Escrito, com a cena da brigada. **Dois [PREENCHER]:** a noite em que a IAí Chef nasceu e o encontro da cena |
 | Apêndices 1 a 7 | Escritos, em arquivo próprio, com pedra do caminho e ponte |
 | Apêndice da noite de sábado (o Jejum) | Escrito em 06/12. **Um [PREENCHER]:** a primeira lembrança de jejum. O aviso de saúde pede a leitura de um médico |
-| Revisão cruzada | Rodada 01 (Sexta) montada; aguardando a resposta da IA revisora |
-| Conclusão, O Caminho, Mantra Final, Sobre o Autor | Escritos. "O Caminho" pede leitura do pastor (ver nota no arquivo) |
+| Revisão cruzada | Rodada 01 (Sexta) montada de novo em 06/12, à noite, com o piloto da ficha técnica e o prompt revisado; aguardando a resposta da IA revisora |
+| Conclusão, O Caminho (com o mantra no fim), Sobre o Autor | Escritos. O mantra "Coração Ensinável" deixou de ser seção (06/12) e fecha "A Sua Cozinha". "O Caminho" pede leitura do pastor (ver nota no arquivo) |
 | Listas complementares | Receitas, provérbios e versículos, livros: escritas. Músicas: a promessa foi retirada da Introdução. Contato: a preencher |
 | Roteiro de gravação (audiobook) | Quarta pronta; os outros seguem conforme a gravação avança |
 
@@ -304,6 +305,7 @@ Para cumprir a promessa do Cardápio (cada dia se lê sozinho), o livro passa po
 - **Revisora principal:** NotebookLM, porque responde só a partir das fontes e liga cada afirmação ao trecho. Segunda opinião, opcional: ChatGPT ou Gemini.
 - **Ordem:** o ciclo, a partir da Sexta: Sexta, Sábado (com o jejum), Domingo, Segunda, Terça, Quarta, Quinta.
 - **Regra:** uma rodada por vez; as peças fixas mudam a cada volta, e a próxima rodada já sai com elas.
+- **Antes de cada rodada:** o apêndice do dia passa para o modelo da ficha técnica (metodologia, ferramenta, pedra explorada), como o piloto da Sexta, e o capítulo passa a nomear as duas.
 - **Como montar:** `python revisao/montar-pacote.py <dia>`. Passo a passo em [`revisao/LEIA-ME.md`](revisao/LEIA-ME.md).
 
 ---

@@ -11,6 +11,7 @@ REESTRUTURAÇÃO de 02/12/2026: entrou "O Caminho", entre "Ainda na Ponte" e o M
 SEÇÃO NOVA em 05/12/2026, "A Sua Cozinha" (entre "Para Ouvir e Fazer" e o Mantra), a pedido do autor: as receitas são exemplos, não exigências (pizza caseira no lugar do risoto, arroz com ovo no lugar do tutu, panqueca no lugar da lasanha...); o livro quer ficar perto da prática e longe de "framework" e "metodologia"; e os sete movimentos de dentro (olhar-se com honestidade, aceitar-se, entender-se, caminhar com as próprias pernas, defender a própria paz, buscar o bem, seguir para onde acredita). Fecha com "Chef do que der. Chef do que tem. Chef de si mesmo", a frase do seu Prólogo de 17/11. As substituições de prato são sugestões: troque pelas que você usaria.
 ECO de 06/12/2026: "A Volta" ganhou duas frases que fecham com o Prólogo novo ("Quando Eu Tentei Pesar Deus"): o autor também saiu do caminho, na fé, e "não voltou por mérito de raciocínio; foi buscado". Isso reforça, no fim do livro, que a iniciativa é da graça (ajuda no cuidado teológico abaixo). A lista de versículos ganhou a linha do Prólogo (Marcos 9:24, Romanos 11:33, Salmo 90:12).
 NOITE DE SÁBADO (06/12/2026): com o apêndice do jejum (04c), "As Sete Pedras" passou a dizer "no fim do apêndice de cada dia" e ganhou um parágrafo sobre o espaço vazio entre a quarta e a quinta pedra (Marcos 16:3-4, a pedra removida). Lista de Receitas, versículos e ditados ganharam as linhas do jejum.
+MANTRA (06/12/2026), a pedido do autor: deixou de ser uma seção ("# Mantra Final") e entrou no fim de "A Sua Cozinha", antes de "Chef do que der". As três frases e a explicação são as mesmas; mudou só a costura.
 CUIDADO TEOLÓGICO: "justificar pelo caminho" pode soar a justificação pelas obras para leitor de igreja (Romanos 3:28). Por isso o texto diz, com todas as letras, que é a fé que justifica e que "a fé é o convite, o caminho é a resposta". Peça ao seu pastor (ou às tias) para ler esta seção antes de publicar. Os versículos novos estão em paráfrase ou em citação curta; confira todos na versão do livro. Nenhuma frase foi posta na boca de Jesus além das que estão na Bíblia.
 -->
 
@@ -155,14 +156,7 @@ E o que ela ensina, no fim, são sete movimentos de dentro, que eu listo sem enf
 - **Buscar o bem**, porque ele não vem com o dia. Vem com a escolha.
 - **E seguir para onde você acredita.** Nem para onde a maré leva, nem para onde os outros apontam. Para onde a sua mente renovada enxerga o caminho, e com a disposição de voltar toda vez que sair dele.
 
-Chef do que der. Chef do que tem. Chef de si mesmo. Era isso que eu queria dizer desde o nome.
-
-A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
-
----
-
-# Mantra Final
-## Coração Ensinável
+Se eu tivesse que caber tudo isso no bolso do avental, seria o mantra de três frases que eu escrevi num caderno, sem saber que era o fim do livro:
 
 > **A constância molda o coração, silencia a alma e afina os ouvidos para a voz do Espírito.**
 
@@ -170,9 +164,11 @@ A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
 
 > **Coração ensinável.**
 
-Três frases que eu escrevi num caderno, sem saber que eram o fim do livro. Elas cabem depois das pedras porque são a mesma coisa dita de dentro: a constância é o caminho; o papel é a volta; o coração ensinável é quem aceita o "de novo". Leia uma por dia, se quiser. Ou leia as três de uma vez numa quarta-feira, antes de acender o fogo.
+Elas dizem de dentro o que as pedras dizem de fora: a constância é o caminho; o papel é a volta. E um coração ensinável não é um coração que sabe. É um coração que aceita o "de novo". Leia uma frase por dia, se quiser. Ou as três de uma vez, numa quarta-feira, antes de acender o fogo.
 
-Um coração ensinável não é um coração que sabe. É um coração que aceita o "de novo".
+Chef do que der. Chef do que tem. Chef de si mesmo. Era isso que eu queria dizer desde o nome.
+
+A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
 
 ---
 

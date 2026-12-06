@@ -4,6 +4,7 @@ POR QUÊ: o livro não tinha sumário em capitulos/ (só no rascunho original), 
 PROMESSA NOVA, feita aqui: cada dia se lê sozinho, com o Prólogo e a Conclusão. A revisão cruzada existe para cumprir essa promessa, um dia por vez, começando pela Sexta.
 NOME: "Cardápio" é sugestão (o livro chama a própria estrutura de cardápio desde a Introdução). Se preferir "Sumário", troque o título. O arquivo se chama 00-cardapio.md para vir antes do Prólogo na ordem alfabética.
 AS PERGUNTAS DE CADA DIA são as mesmas da tabela do ciclo no README; a da noite de sábado é a do apêndice do jejum.
+MANTRA (06/12/2026): a entrada "Mantra Final · Coração Ensinável" saiu; o mantra agora fecha "A Sua Cozinha", dentro da Conclusão.
 FALTA: Dedicatória e Agradecimentos ainda estão só no rascunho original; entram aqui quando forem revisados.
 -->
 
@@ -17,7 +18,7 @@ FALTA: Dedicatória e Agradecimentos ainda estão só no rascunho original; entr
 
 Dá para ler de capa a capa. A semana deste livro começa na Quarta e termina na Terça, e cada dia passa a panela para o seguinte.
 
-E dá para pedir à la carte: ler só o dia de que você precisa hoje. Nesse caso, leia o Prólogo, o dia escolhido (o capítulo e o apêndice que vem logo depois dele) e a Conclusão. Cada dia foi escrito para ficar de pé sozinho.
+E dá para pedir à la carte: ler só o dia de que você precisa hoje. Nesse caso, leia o Prólogo, o dia escolhido e a Conclusão. O dia tem duas partes: o capítulo, que serve o prato, e o apêndice logo depois dele, a ficha técnica, que mostra a receita por dentro, na língua da tecnologia. Cada dia foi escrito para ficar de pé sozinho.
 
 Se não souber por onde começar, escolha pela pergunta.
 
@@ -75,8 +76,6 @@ Apêndice 7 · A Metodologia do Companheiro de Cozinha
 
 **O Caminho**
 As Sete Pedras · A Oitava Pedra · Mudar de Direção · O Mal Vem Sozinho · A Volta · Para Ouvir e Fazer · A Sua Cozinha
-
-**Mantra Final · Coração Ensinável**
 
 ---
 

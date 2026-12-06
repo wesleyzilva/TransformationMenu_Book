@@ -264,6 +264,9 @@ Para o projeto evoluir sem a gente se perder:
 | 06/12/2026 | Cardápio (o sumário) em `capitulos/00-cardapio.md`, com a pergunta de cada dia e a leitura à la carte: cada dia se lê sozinho, com o Prólogo e a Conclusão | A revisão cruzada precisa de um índice; o livro só tinha sumário no rascunho original | Feito; o nome "Cardápio" é sugestão |
 | 06/12/2026 | Revisão cruzada com uma IA de outra família, um dia por vez: quatro peças (Cardápio, Prólogo e Introdução, o dia, Conclusão), prompt único, resposta em tabela, aplicação e registro aqui. Ordem: o ciclo a partir da Sexta. Revisora principal: NotebookLM (só responde pelas fontes e liga cada achado ao trecho) | Pedido do autor | Rodada 01 (Sexta) montada em `revisao/rodada-01-sexta/` |
 | 06/12/2026 | Propósito declarado do livro: ajudar futuros desenvolvedores e não desenvolvedores a se entenderem e a aliviar a ansiedade de quem vive conectado e se sente sozinho e "minimizado" | Palavras do autor | No README ("Por que este livro existe") e em duas linhas de "Para quem é este livro" |
+| 06/12/2026 | Regra do autor: todo dia tem metodologia e ferramenta. O capítulo usa as duas em língua de cozinha e diz a pedra; o apêndice vira a **ficha técnica** do dia (mais técnico: a metodologia e de onde vem no ágil, a ferramenta passo a passo, o ritual, a pedra explorada). Piloto: Sexta (product thinking + Pergunta Secreta + Retrospectiva de Sexta; Colossenses 3:23-24). Os outros dias passam ao modelo um por vez, antes da rodada de cada um | Pergunta do autor: "o apêndice pode ser mais técnico para explorar a pedra, ou o capítulo fica melhor?" Resposta: os dois, com papéis separados; a pedra é emoção e nasce onde o leitor está, e é explicada onde ele estuda | Piloto feito; a validar na rodada 01 |
+| 06/12/2026 | O mantra "Coração Ensinável" deixou de ser seção ("Mantra Final") e entrou no fim de "A Sua Cozinha", na Conclusão; a nota do Domingo que o citava virou uma linha para o leitor | Pedido do autor | Feito |
+| 06/12/2026 | O prompt da IA revisora apresenta o livro como "Menu / Prompt da Transformação", que usa a cozinha e os processos ágeis como linguagem | Linha do autor para o prompt | Feito no prompt; **a decidir:** se "Prompt da Transformação" vira título, subtítulo ou nome do ecossistema |
 | — | Onde estavam e estão o Heitor e o Samuel | Parecer 1, trava 1 | **Em aberto (há [PREENCHER] na Quinta e na Conclusão)** |
 | — | Uma lembrança real do seu pai (o Domingo inteiro é andaime) | Pergunta do autor em 02/12 | **Em aberto** |
 | — | Volume de palavrão da Sexta e quem é o leitor que se aceita perder | Parecer 1 | **Em aberto** |
@@ -281,7 +284,7 @@ Para o projeto evoluir sem a gente se perder:
 - [ ] Nenhuma história inventada restou; cabeçalhos de notas apagados
 - [ ] Introdução só promete o que os capítulos entregam
 - [ ] Sumário atualizado (nomes dos apêndices, Conclusão, listas)
-- [ ] Conclusão, Mantra Final, Sobre o Autor, listas finais escritos
+- [ ] Conclusão (com o mantra no fim), Sobre o Autor, listas finais escritos
 - [ ] Livro lido em voz alta do começo ao fim
 
 **Pessoas e direitos**
@@ -333,7 +336,7 @@ Para o projeto evoluir sem a gente se perder:
 | `docs/parecer-publico-e-mercado.md` | Leitor, psicologia, mercado, edição jovem, best-seller |
 | `docs/guia-do-autor.md` | Este arquivo: ofício, revisão, estilo, universo, direitos, publicação, decisões |
 | `docs/publico-alvo.md` | Os dois focos de leitor, sub-segmentos, personas, canais |
-| `capitulos/08-conclusao-e-finais.md` | Conclusão ("Ainda na Ponte"), "O Caminho" (as sete pedras e a mensagem final), Mantra, Sobre o Autor e listas finais |
+| `capitulos/08-conclusao-e-finais.md` | Conclusão ("Ainda na Ponte"), "O Caminho" (as sete pedras, a mensagem final e o mantra), Sobre o Autor e listas finais |
 | `capitulos/00-cardapio.md` | O sumário do livro, com a pergunta de cada dia e a leitura à la carte |
 | `capitulos/NNb-apendice-N-*.md` | Os sete apêndices, entre os capítulos, com a mesma espinha e uma pedra do caminho cada |
 | `capitulos/04c-apendice-jejum.md` | O apêndice da noite de sábado (o jejum), o único sem prato e sem pedra |

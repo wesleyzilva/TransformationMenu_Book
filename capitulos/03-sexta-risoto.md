@@ -4,6 +4,7 @@ NOTAS PARA REVISÃO DO AUTOR (apague ao finalizar)
 - Cenas e falas do francês chato, de Fabio Peixe, de Aziz Nanico Indiano e da Daiana são INVENTADAS a partir do que o livro já diz sobre eles (agradecimentos e relato do capítulo da Quarta). Ajuste, ou peça a autorização deles antes de publicar.
 - Eclesiastes 9:7 e Colossenses 3:23 na versão Almeida Revista e Atualizada. Confira com a versão do livro.
 - ALINHAMENTO COM O NOVO APÊNDICE 1: o Apêndice 1 agora é o "IAágua" (a água como ingrediente invisível). Dois retornos da Sexta foram ajustados: nos cogumelos ("Lembra do Apêndice 1?") e no risoto ("Perseverança, lembra?"). Ambos agora retomam a água. A frase da perseverança foi para o Apêndice 6.
+- PILOTO DA FICHA TÉCNICA (06/12/2026): regra nova do autor, "em cada capítulo, ferramenta e metodologia". O capítulo agora nomeia as duas em língua de boteco: a ferramenta (a Pergunta Secreta, que já estava) e a metodologia (product thinking, um parágrafo no fim da seção 3), mais o ritual da retrospectiva (uma linha nova no Cardápio da Recompensa). A explicação técnica foi para o Apêndice 3, que é o piloto da ficha técnica. "Antes do Próximo Prato" aponta para a ficha.
 - REESTRUTURAÇÃO de 02/12/2026: o Apêndice 3 e o fecho ("Para Fechar a Sexta") saíram deste arquivo e estão em 03b-apendice-3-proposito.md. O capítulo termina com a passagem para o apêndice.
 - RECONSTRUÇÃO de 15/11/2026 (foco adulto; comprador "Dona Cida" do publico-alvo.md): o humor de boteco ficou inteiro, o volume de palavrão caiu para o que dá para dar de presente. Ficaram dois "porra" (a respiração "Sextou, porra. Obrigado, Senhor" e o fecho "Hoje é sexta, porra"); saíram "filho da puta", "tomar no c*", "f*di", "caralh*", "seus safados", "merda" (títulos e tabela). O aviso à sua mãe mudou de "pula" para "pode ler, só segura a colher de pau", igual ao fim da Quinta. O fecho agora marca que a cena do sofá é MEMÓRIA (casa grande, antes de Pato Branco) e fecha com os dois endereços. A seção do app não assume o app. Se você preferir subir o volume de novo, cada troca está nesta lista.
 -->
@@ -128,6 +129,8 @@ Quando eu mexo o risoto *como para o Senhor*, a panela deixa de ser obrigação 
 E repara que isso não tem nada de beato, tá? Não é "fingir que está feliz". É uma mudança de **endereço da entrega.** Você continua fazendo exatamente a mesma coisa, só que o destinatário mudou. E, curiosamente, quando o destinatário é Deus, o resultado costuma sair melhor. Porque ninguém quer entregar um risoto grudado pro Criador do universo.
 
 (Aliás, isso responde uma dúvida que a minha mãe me fez: *"Meu filho, você escreve um livro de receitas e coloca Deus no meio?"* Coloco, mãe. Ele é o único que nunca reclamou do sal.)
+
+Na firma, a gente tem nome chique pra isso: *product thinking*. Antes de construir qualquer coisa, pergunta pra quem é. Restaurante bom faz isso desde sempre: o chef pensa na mesa antes de pensar na panela. A diferença é que, aqui, a mesa mais importante não é a do cliente. A ficha técnica, com o nome bonito e o passo a passo, fica no apêndice. Aqui é boteco.
 
 ---
 
@@ -272,6 +275,7 @@ Faça o balanço da semana, no seu modo "Sexta". Se a IAí Chef estiver na sua m
 - **Caldo (meus recursos):** Como está o seu nível de sono, fé, amigos e grana? Dê uma nota de 1 a 5 para cada um. Se algum estiver frio, escolha uma ação de reposição para o fim de semana.
 - **Manteiga gelada (minha recompensa):** Escolha **uma** recompensa *preparada* para o fim de semana (não vale delivery). Marque como concluída depois de feita.
 - **A Pergunta Secreta:** Para quem você cozinhou esta semana? Guarde a resposta e releia na próxima sexta.
+- **Repete, sai, prova:** uma coisa que repete na semana que vem, uma que sai do cardápio e uma que você vai provar pela primeira vez. Na firma, isso se chama retrospectiva. Aqui, se chama sexta.
 
 ---
 
@@ -289,4 +293,4 @@ Pega uma taça, um copo de água ou o que tiver, e responde sem pressa:
 
 ## Antes do Próximo Prato
 
-A ferramenta de hoje cabe numa pergunta. Está no Apêndice 3: **a Pergunta Secreta do Chef.** Leve no bolso do avental.
+A ficha técnica de hoje está no Apêndice 3: a metodologia (pensar em quem vai comer), a ferramenta (**a Pergunta Secreta do Chef**) e o ritual de quinze minutos que fecha a sexta. A pergunta você já leva no bolso do avental.

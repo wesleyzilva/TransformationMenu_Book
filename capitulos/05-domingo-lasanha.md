@@ -14,6 +14,7 @@ VEM DO SEU MATERIAL OU DO ROTEIRO DO REPOSITÓRIO: a abertura sobre a cozinha co
 FIOS COSTURADOS: o alho do vampiro e o medo de cozinhar (Quarta), a cebola (Quarta), a água (Apêndice 1, aqui no provérbio "água mole em pedra dura"), os cogumelos que crescem no escuro (Sexta), "como para o Senhor" (Sexta), sal, açúcar e pimenta (Terça).
 VERSÍCULO: 2 Timóteo 2:15 (Almeida Revista e Atualizada). Confira com a versão do livro.
 REESTRUTURAÇÃO de 02/12/2026: o Apêndice 5 e a ponte saíram deste arquivo e estão em 05b-apendice-5-bom-obreiro.md. "O Dia Seguinte" e as três frases do Mantra continuam aqui, no fim do capítulo. O capítulo termina com a passagem para o apêndice.
+MANTRA (06/12/2026): a nota em itálico depois das três frases citava o "Mantra Final", que deixou de ser seção e entrou no fim da Conclusão ("A Sua Cozinha"). Ela virou uma linha para o leitor: "Guarde as três. Elas voltam na última página do livro."
 RECONSTRUÇÃO de 15/11/2026: corrigida a frase do sétimo dia (o sétimo dia bíblico é o sábado); a seção do app virou "no caderno ou com a IAí Chef", sem badge.
 -->
 
@@ -361,7 +362,7 @@ Guarde dois pedaços. Amanhã eles serão o seu almoço, e a primeira prova de q
 
 > **Coração ensinável.**
 
-*(Essas três frases, que estavam soltas no final do manuscrito, funcionam como o fecho do Domingo e antecipam o Mantra Final do livro.)*
+*(Guarde as três. Elas voltam na última página do livro.)*
 
 ---
 
