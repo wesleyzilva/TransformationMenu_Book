@@ -9,6 +9,7 @@ O Sumário prometia Conclusão, Mantra Final, Sobre o Autor e listas; nada disso
 - O "Mantra Final" usa as três frases soltas do fim do seu rascunho original.
 REESTRUTURAÇÃO de 02/12/2026: entrou "O Caminho", entre "Ainda na Ponte" e o Mantra: junta as sete pedras dos apêndices (imagem de Josué 4:6-7) e traz a mensagem final que você pediu: a justificação está na escolha do caminho (parábola dos dois filhos, Mateus 21:28-31), o arrependimento é mudar de direção e voltar (metanoia; o filho pródigo, Lucas 15; Provérbios 24:16), e "o mal vem sozinho, o bem você busca" (Mateus 6:34, Amós 5:14, Romanos 12:21). Fecha com Tiago 1:22 (praticantes, não só ouvintes) e com a frase do pai da parábola ("vai hoje trabalhar na vinha").
 SEÇÃO NOVA em 05/12/2026, "A Sua Cozinha" (entre "Para Ouvir e Fazer" e o Mantra), a pedido do autor: as receitas são exemplos, não exigências (pizza caseira no lugar do risoto, arroz com ovo no lugar do tutu, panqueca no lugar da lasanha...); o livro quer ficar perto da prática e longe de "framework" e "metodologia"; e os sete movimentos de dentro (olhar-se com honestidade, aceitar-se, entender-se, caminhar com as próprias pernas, defender a própria paz, buscar o bem, seguir para onde acredita). Fecha com "Chef do que der. Chef do que tem. Chef de si mesmo", a frase do seu Prólogo de 17/11. As substituições de prato são sugestões: troque pelas que você usaria.
+ECO de 06/12/2026: "A Volta" ganhou duas frases que fecham com o Prólogo novo ("Quando Eu Tentei Pesar Deus"): o autor também saiu do caminho, na fé, e "não voltou por mérito de raciocínio; foi buscado". Isso reforça, no fim do livro, que a iniciativa é da graça (ajuda no cuidado teológico abaixo). A lista de versículos ganhou a linha do Prólogo (Marcos 9:24, Romanos 11:33, Salmo 90:12).
 CUIDADO TEOLÓGICO: "justificar pelo caminho" pode soar a justificação pelas obras para leitor de igreja (Romanos 3:28). Por isso o texto diz, com todas as letras, que é a fé que justifica e que "a fé é o convite, o caminho é a resposta". Peça ao seu pastor (ou às tias) para ler esta seção antes de publicar. Os versículos novos estão em paráfrase ou em citação curta; confira todos na versão do livro. Nenhuma frase foi posta na boca de Jesus além das que estão na Bíblia.
 -->
 
@@ -107,6 +108,8 @@ Então, se você me pergunta o que justifica um cozinheiro, eu te respondo com a
 
 *"Sete vezes cairá o justo e se levantará."* Sete vezes. Uma por dia da semana, se você quiser fazer a conta. O justo não é quem não cai. É quem levanta. É o filho que disse não e depois foi. É o pródigo que caiu em si. É você, hoje, se tiver saído do caminho em qualquer coisa: no trabalho, na casa, na fé, na mesa.
 
+Eu mesmo saí uma vez, na fé, de balança na mão, tentando pesar o que não se pesa; te contei na primeira página. E não voltei por mérito de raciocínio. Fui buscado no meio do caminho, como o pródigo. É isso que me dá coragem de te dizer o que vem agora.
+
 A oitava pedra é essa, e eu não a inventei. Só copiei de quem sabe:
 
 > **Saiu do caminho? Volta. O caminho é a volta.**
@@ -204,6 +207,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 
 ### Versículos, na ordem em que aparecem
 
+- **Marcos 9:24**, **Romanos 11:33** e **Salmo 90:12** (Prólogo): eu creio, ajuda-me na minha falta de fé; inescrutáveis os seus caminhos; ensina-nos a contar os nossos dias.
 - **Lucas 6:45** (Introdução): a boca fala do que está cheio o coração.
 - **Romanos 12:2** (Quarta): não se amoldem ao padrão deste mundo.
 - **Tiago 1:19** e **João 4:14** (Apêndice 1): pronto para ouvir, tardio para falar; a água que tira a sede.

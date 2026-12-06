@@ -52,6 +52,8 @@ Cada capítulo une **um prato**, **uma lição de vida**, **uma ferramenta prát
 
 As sete receitas do livro são exemplos, não exigências: o leitor troca o risoto pela pizza caseira, o tutu pelo arroz com ovo, a lasanha pela panqueca. O que ensina é fazer o prato com as próprias mãos, com o que tem na própria geladeira (ver "A Sua Cozinha", na Conclusão).
 
+E os métodos do livro (Scrum, Kanban, PDCA, Pomodoro) têm um limite dito na primeira página: eles organizam as ações, nunca a graça. O Prólogo ("Quando Eu Tentei Pesar Deus") conta a vez em que o autor, desenvolvedor e "eterno interpretador de dados", tentou aplicar a régua da profissão à fé e se afastou; a volta não veio por raciocínio ("eu não voltei, fui buscado"). Não se sistematiza o conhecimento de Deus, a graça nem o amor; sistematizam-se as nossas ações, para que se aproximem do divino.
+
 O livro reescreve o óbvio, já vivido e já conhecido, para o tempo em que vivemos. Ele bebe de três fontes:
 
 | Fonte | O que ela dá ao livro |
@@ -167,6 +169,7 @@ Os mesmos elementos voltam ao longo dos capítulos para que o livro se leia como
 | **A água, o ingrediente que ninguém vê** (IAágua) | Ap. 1 | Quinta, Sexta (cogumelos), Sábado (a caneca do macarrão), Domingo, Segunda |
 | **O quadro em branco, três passos** | Ap. 1 | Quinta (escolher um), Segunda (ganha colunas: Kanban) |
 | **Pato Branco e os dois endereços** | Prólogo | Quinta, Sexta, Sábado, Segunda, Conclusão |
+| **A balança e o tempero a olho** (sistematizar as ações, nunca a graça) | Prólogo | Introdução (seção 2), Conclusão ("A Volta") |
 | **"Como para o Senhor"** | Sexta | Domingo, Terça, Conclusão |
 | **"De novo"** (o pai do autor) | Sábado (anúncio) | Domingo, Ap. 5, Conclusão |
 | **O mal vem sozinho; o bem, você busca** | Sábado | Ap. 6, Conclusão |
@@ -194,8 +197,8 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 
 | Item | Valor |
 |---|---|
-| **Palavras hoje** | ~35.400 (capítulos. apêndices e Conclusão; sem as notas de revisão) |
-| **Palavras do livro completo** | ~40.000 (com pré-textuais. listas e o material que falta) |
+| **Palavras hoje** | ~37.500 (capítulos. apêndices e Conclusão; sem as notas de revisão) |
+| **Palavras do livro completo** | ~42.000 (com pré-textuais. listas e o material que falta) |
 | **Páginas planejadas** | **208** (faixa de 192 a 224), formato **14 × 21 cm** |
 | **Cadernos de gráfica** | 13 de 16 páginas |
 | **Peso aproximado** | ~250 g |
@@ -251,7 +254,7 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 
 | Parte | Situação |
 |---|---|
-| Prólogo e Introdução | Escritos; a seção 2 explica por que um livro de cozinha fala de Scrum |
+| Prólogo e Introdução | Escritos; o Prólogo traz "Quando Eu Tentei Pesar Deus" (**um [PREENCHER]:** como foi a volta); a seção 2 explica por que um livro de cozinha fala de Scrum |
 | Cap. 1, Quarta | Escrito; Cotia em cena; nova seção "Por Que Mudar?" |
 | Cap. 2, Quinta | Escrito pelo autor, com a história de Pato Branco. **Dois [PREENCHER]:** onde estavam e estão os filhos |
 | Cap. 3, Sexta | Escrito, em tom de boteco, com a pimenta reduzida |
@@ -268,7 +271,7 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 
 ## Pendências
 
-- **Preencher os marcadores `[PREENCHER]`** (Quinta, Terça, Conclusão, Sobre o Autor): onde estavam e estão os filhos, a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
+- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Terça, Conclusão, Sobre o Autor): como foi a volta à fé (Prólogo), onde estavam e estão os filhos, a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
 - **Trocar as histórias-andaime pelas reais:** o almoço do Sábado, o "de novo" do Domingo, a cena da Terça. Cada arquivo lista no cabeçalho o que é invenção.
 - **Decidir o nome do autor no livro:** a apresentação do Prólogo passou a dizer "mais um Chef" (17/11), mas o resto do livro ainda diz "Chef Do".
 - **Pedir ao pastor (ou às tias) que leia "O Caminho"**, na Conclusão: a mensagem sobre justificação e caminho foi escrita com cuidado para não soar a justificação pelas obras, e merece um segundo olhar.
