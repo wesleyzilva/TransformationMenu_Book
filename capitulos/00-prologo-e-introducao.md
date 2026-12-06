@@ -15,6 +15,7 @@ SEÇÃO NOVA de 06/12/2026, "Quando Eu Tentei Pesar Deus" (Prólogo, entre o con
 MERGE de 03/12/2026: incorporadas as suas mudanças de 17/11 (commit ab3bea6): "mais um Chef" em vez de "Chef Do" na apresentação, quarenta e dois anos, cinco anos na bancada, "da minha década, os anos 80", e o convite "se tornar o Chef que você quer ser". As linhas em branco que aquele commit espalhou pela tabela e pelas listas não entraram (quebravam a tabela em Markdown). ATENÇÃO: o resto do livro ainda diz "Chef Do" em muitos lugares ("a cara do Chef Do", "O Chef Do" na assinatura da Conclusão, "Sobre o Autor", os roteiros). Se a decisão de 17/11 é abandonar o nome, me avise e eu troco em tudo; se é só na apresentação, está feito.
 SEÇÃO 2 REESCRITA em 02/12/2026 ("Por Que um Livro de Cozinha Fala de Scrum"): responde à pergunta do autor sobre como o livro liga equipe, humanidade, métodos ágeis e melhora pessoal. Antes a seção só definia as três palavras. O fato do Manifesto Ágil (2001, dezessete signatários, primeiro valor "indivíduos e interações mais que processos e ferramentas") está correto; "estação de esqui" é Snowbird, Utah. O mapa completo, dia a dia, está em docs/mapa-agil-e-humanidade.md.
 REESTRUTURAÇÃO de 02/12/2026: a espinha do capítulo agora diz que o apêndice fica ENTRE os capítulos (arquivo próprio, 01b, 02b...), termina com uma pedra do caminho, e que a ponte fica no fim do apêndice. Entrou a frase que anuncia as sete pedras e a última página ("O Caminho"). O README e o docs/formato-e-estrutura.md precisam de uma linha sobre os arquivos NNb.
+ATUALIZAÇÃO de 06/12/2026 (tarde): (1) "Para quem é este livro" ganhou duas linhas com o propósito que o autor declarou: quem está entrando na tecnologia (ou nunca programou) e tem medo de virar engrenagem, e quem vive conectado e se sente sozinho e "minimizado" (palavra dele). (2) A tabela do ciclo ganhou a noite de sábado (o apêndice do jejum, 04c, sem prato e sem pedra) e a frase das pedras deixou de dizer "uma por apêndice". (3) Entrou a leitura à la carte: cada dia se lê sozinho, com o Prólogo e a Conclusão, e o novo Cardápio (00-cardapio.md) mostra a pergunta de cada dia. É a promessa que a revisão cruzada (pasta revisao/) vai conferir, um dia por vez.
 -->
 
 # Prólogo
@@ -88,6 +89,10 @@ Para quem tem fé e cansou de sermão. E para quem não tem e não quer ser conv
 
 Para quem vive de números e já tentou pôr Deus na planilha. Eu também.
 
+Para quem está começando na tecnologia, ou pensando em começar, e tem medo de virar engrenagem. E para quem nunca escreveu uma linha de código e já se sente engrenagem do mesmo jeito.
+
+Para quem passa o dia inteiro conectado e nunca esteve tão sozinho: aberto, rodando, minimizado.
+
 Para quem tem filhos e vive de marmita. E para quem não tem e acha que, por isso, o livro não é seu: Pato Branco foi coisa de casal.
 
 Para quem vive em dois endereços, ou num só que parece dois.
@@ -151,6 +156,7 @@ A semana deste livro **começa na Quarta-feira** e termina na Terça. Não é er
 | **Quinta** | Bauru de Frango | Escolher | O Framework do Foco Divino |
 | **Sexta** | Risoto de Cogumelos | Celebrar | A Ferramenta do Propósito |
 | **Sábado** | Macarronada da Mama | Pacificar | A Ferramenta do Lar Tranquilo |
+| **Noite de sábado** | Nenhum: o prato vazio | Esvaziar | O Jejum: de Uma Tarde a Outra Tarde |
 | **Domingo** | Lasanha | Aprimorar | A Metodologia do Bom Obreiro |
 | **Segunda** | A Marmita | Organizar | O Framework da Ordem |
 | **Terça** | Hambúrguer a Quatro Mãos | Unir | A Metodologia do Companheiro de Cozinha |
@@ -170,7 +176,11 @@ A semana deste livro **começa na Quarta-feira** e termina na Terça. Não é er
 7. Entre um capítulo e o próximo, um **apêndice**: a ferramenta, o framework ou a metodologia do dia, que termina com uma **pedra do caminho**, uma frase curta para o bolso do avental
 8. Uma ponte para o próximo prato, no fim do apêndice
 
-As pedras são sete, uma por apêndice. No fim do livro elas se juntam, e aí você vai ver que não eram sete lições: eram um caminho. Mas isso é assunto para a última página.
+As pedras são sete, uma no apêndice de cada dia. No fim do livro elas se juntam, e aí você vai ver que não eram sete lições: eram um caminho. Mas isso é assunto para a última página.
+
+Entre o Sábado e o Domingo, a semana tem ainda uma noite a mais, a única sem prato e sem pedra: o apêndice do jejum. É um convite, não uma etapa obrigatória.
+
+E, se hoje você só precisa de um dia, leia só ele, com o Prólogo e a Conclusão: cada dia foi escrito para ficar de pé sozinho. O Cardápio, no começo do livro, mostra a pergunta de cada um.
 
 ---
 

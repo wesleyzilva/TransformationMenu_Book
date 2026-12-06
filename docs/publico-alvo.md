@@ -4,6 +4,8 @@
 
 Você definiu dois focos: **adolescentes** e **adultos de 30 a 45 anos.** Este documento descreve cada um como quem precisa conhecê-lo para escrever, desenhar a capa, escolher o canal e decidir o que a IAí Chef pergunta. E diz, com franqueza, onde a sua escolha de faixa acerta e onde ela precisa de uma folga.
 
+**Propósito declarado (06/12/2026).** Nas palavras do autor: o livro é *uma forma de ajudar os futuros desenvolvedores e os não desenvolvedores a entenderem melhor a si mesmos e a mitigar as suas ansiedades num mundo globalizado, onde estar sempre conectado nos deixou sozinhos e minimizados.* Isso não muda o foco (o núcleo continua 30–45). Muda o recorte dentro dele: o leitor da tecnologia, inclusive quem entra nela depois dos 30, e o leitor que nunca programou nada, mas vive a mesma solidão conectada. No texto, isso aparece em "Para quem é este livro" (Prólogo) e no jejum de feed (noite de sábado).
+
 ---
 
 ## 0. O desenho geral

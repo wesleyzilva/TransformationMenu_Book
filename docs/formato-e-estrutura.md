@@ -154,6 +154,6 @@ Padrão: `NN-dia-prato.md` (dois dígitos, minúsculas, sem acento, sem artigos,
 | `capitulos/capitulo-06-segunda-feira-a-marmita.md` | `capitulos/06-segunda-marmita.md` |
 | `capitulos/capitulo-07-terca-feira-hamburguer-a-quatro-maos.md` | `capitulos/07-terca-hamburguer.md` |
 
-**Regra para os próximos:** `NN-dia-prato.md` para capítulos; arquivos de apoio (guias, planejamento) em `docs/`. Se o apêndice "IA Água" virar arquivo próprio, sugestão: `capitulos/NN-apendice-ia-agua.md`.
+**Regra para os próximos:** `NN-dia-prato.md` para capítulos e `NNb-apendice-N-nome.md` para os apêndices, que ficam em arquivo próprio entre os capítulos desde 02/12/2026; arquivos de apoio (guias, planejamento) em `docs/`. Duas exceções que mantêm a ordem alfabética igual à de leitura (06/12/2026): `00-cardapio.md`, o sumário, vem antes do Prólogo porque "c" vem antes de "p"; e `04c-apendice-jejum.md`, a noite de sábado, fica entre o Apêndice 4 e o Domingo.
 
 **Ordem de montagem (para gerar o livro depois):** a ordem alfabética dos arquivos em `capitulos/` já é a ordem do livro. Isso permite gerar EPUB e PDF a partir do Markdown (por exemplo, com Pandoc) sem planilha de ordem.

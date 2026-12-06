@@ -6,31 +6,33 @@
 
 **Autor:** Wesley Gomes da Silva (o Chef, "Chef do que der")
 **Idioma original:** português do Brasil
-**Situação:** em andamento (sete capítulos, sete apêndices e a Conclusão escritos; em revisão com o autor)
+**Situação:** em andamento (sete capítulos, oito apêndices e a Conclusão escritos; o oitavo é o do jejum, na noite de sábado; em revisão cruzada, um dia por vez)
 
 **Idiomas:** Português (este arquivo) · [English](README.en.md)
 
-> Este repositório guarda o manuscrito de *Menu da Transformação*. Os capítulos e apêndices ficam em [`capitulos/`](capitulos/), em ordem de leitura; os roteiros de gravação do audiobook, em [`audiobook/`](audiobook/); os pareceres e guias de trabalho, em [`docs/`](docs/). O rascunho original, intocado, está em [`manuscrito/rascunho-original.md`](manuscrito/rascunho-original.md).
+> Este repositório guarda o manuscrito de *Menu da Transformação*. Os capítulos e apêndices ficam em [`capitulos/`](capitulos/), em ordem de leitura; os roteiros de gravação do audiobook, em [`audiobook/`](audiobook/); os pareceres e guias de trabalho, em [`docs/`](docs/); a revisão cruzada, dia a dia, em [`revisao/`](revisao/). O rascunho original, intocado, está em [`manuscrito/rascunho-original.md`](manuscrito/rascunho-original.md).
 
 ---
 
 ## Sumário
 
 1. [Sobre o livro](#sobre-o-livro)
-2. [A ideia central](#a-ideia-central)
-3. [A bancada: metodologia, framework e ferramenta](#a-bancada-metodologia-framework-e-ferramenta)
-4. [Como o livro se organiza](#como-o-livro-se-organiza)
-5. [O ciclo da semana](#o-ciclo-da-semana)
-6. [Anatomia de um capítulo](#anatomia-de-um-capítulo)
-7. [Uma voz para cada dia](#uma-voz-para-cada-dia)
-8. [Fios que se repetem](#fios-que-se-repetem)
-9. [O ecossistema](#o-ecossistema)
-10. [Tamanho e formato](#tamanho-e-formato)
-11. [Estrutura do repositório](#estrutura-do-repositório)
-12. [Situação do manuscrito](#situação-do-manuscrito)
-13. [Pendências](#pendências)
-14. [Como contribuir com críticas](#como-contribuir-com-críticas)
-15. [Direitos autorais](#direitos-autorais)
+2. [Por que este livro existe](#por-que-este-livro-existe)
+3. [A ideia central](#a-ideia-central)
+4. [A bancada: metodologia, framework e ferramenta](#a-bancada-metodologia-framework-e-ferramenta)
+5. [Como o livro se organiza](#como-o-livro-se-organiza)
+6. [O ciclo da semana](#o-ciclo-da-semana)
+7. [Anatomia de um capítulo](#anatomia-de-um-capítulo)
+8. [Uma voz para cada dia](#uma-voz-para-cada-dia)
+9. [Fios que se repetem](#fios-que-se-repetem)
+10. [O ecossistema](#o-ecossistema)
+11. [Tamanho e formato](#tamanho-e-formato)
+12. [Estrutura do repositório](#estrutura-do-repositório)
+13. [Situação do manuscrito](#situação-do-manuscrito)
+14. [Revisão cruzada, um dia por vez](#revisão-cruzada-um-dia-por-vez)
+15. [Pendências](#pendências)
+16. [Como contribuir com críticas](#como-contribuir-com-críticas)
+17. [Direitos autorais](#direitos-autorais)
 
 ---
 
@@ -40,9 +42,19 @@
 
 Cada capítulo une **um prato**, **uma lição de vida**, **uma ferramenta prática** (metodologia ágil, framework ou técnica), **um provérbio atemporal** e **um versículo bíblico**. O resultado se lê como uma conversa na cozinha: acolhedora, divertida, às vezes atrevida, sempre honesta.
 
-**Para quem é:** para quem sente que a cozinha mental anda bagunçada: panelas de preocupação borbulhando, temperos de ansiedade espalhados, aquele cheiro de "algo queimado" que ninguém sabe de onde vem. Para quem gosta de ferramentas práticas, mas também quer fé, humor e afeto.
+**Para quem é:** para quem sente que a cozinha mental anda bagunçada: panelas de preocupação borbulhando, temperos de ansiedade espalhados, aquele cheiro de "algo queimado" que ninguém sabe de onde vem. Para quem gosta de ferramentas práticas, mas também quer fé, humor e afeto. E, em especial, para quem vive de tecnologia ou está entrando nela, e para quem nunca programou nada, mas vive a mesma solidão conectada.
 
 **O que promete:** ajudar você a *construir um propósito com os ingredientes que já tem*, organizar as ideias e agir com maestria, sem esperar pela despensa perfeita.
+
+---
+
+## Por que este livro existe
+
+Nas palavras do autor (06/12/2026):
+
+> *Este livro é uma forma de ajudar os futuros desenvolvedores e os não desenvolvedores a entenderem melhor a si mesmos e a mitigar as suas ansiedades num mundo globalizado, onde estar sempre conectado nos deixou sozinhos e minimizados.*
+
+É por isso que a tecnologia aparece no livro como língua, e não como solução. O autor é desenvolvedor e fala a língua de quem vive de tela, de dado e de métrica; usa essa língua para levar o leitor de volta à mesa, à família e à fé. O Prólogo conta a vez em que ele mesmo tentou pôr Deus na planilha ("Quando Eu Tentei Pesar Deus") e a regra que nasceu dali: não se sistematiza a graça, sistematizam-se as ações. O apêndice do jejum, na noite de sábado, propõe vinte e quatro horas sem prato e sem feed.
 
 ---
 
@@ -82,11 +94,12 @@ O livro ensina três níveis de "utensílios", com analogia de cozinha:
 
 ```
 Pré-textuais
-  Dedicatória, Agradecimentos, Sumário
+  Dedicatória, Agradecimentos, Cardápio (o sumário, com a leitura à la carte)
 Prólogo ......... O Cardápio da Confusão
 Introdução ...... O método, por que um livro de cozinha fala de Scrum, o ecossistema
 Sete capítulos diários, cada um seguido do seu apêndice
   (capítulo → apêndice, com a ferramenta do dia e uma "pedra do caminho" → ponte)
+  e, entre o Sábado e o Domingo, a noite do jejum: um apêndice sem prato e sem pedra
 Conclusão ....... "Ainda na Ponte"
 O Caminho ....... as sete pedras reunidas e a mensagem final
 Mantra Final .... "Coração Ensinável"
@@ -107,14 +120,15 @@ O livro é **um ciclo, não uma linha reta**: começa na Quarta (a ponte) e term
 | 2 | **Quinta** | Bauru de Frango | **Escolher** | Estou sofrendo pelo rosbife que falta? | **Ap. 2:** O Framework do Foco Divino | Lucas 10:41-42 |
 | 3 | **Sexta** | Risoto de Cogumelos | **Celebrar** | Pra quem eu estou realmente cozinhando? | **Ap. 3:** A Ferramenta do Propósito | Colossenses 3:23 |
 | 4 | **Sábado** | Macarronada da Mama | **Pacificar** | Prato perfeito ou cozinheiro em paz? | **Ap. 4:** A Ferramenta do Lar Tranquilo | Provérbios 17:1 |
+| · | **Noite de sábado** | Nenhum: o prato vazio | **Esvaziar** | Do que você anda se alimentando? | **O Jejum:** de uma tarde a outra tarde (sem pedra) | Mateus 4:4 |
 | 5 | **Domingo** | Lasanha | **Aprimorar** | Faço de novo, só que melhor? | **Ap. 5:** A Metodologia do Bom Obreiro | 2 Timóteo 2:15 |
 | 6 | **Segunda** | A Marmita | **Organizar** | Onde coloco as coisas para a semana caber? | **Ap. 6:** O Framework da Ordem (Scrum, Kanban e Pomodoro) | 1 Coríntios 14:40 |
 | 7 | **Terça** | Hambúrguer a Quatro Mãos | **Unir** | Com quem eu vou mais longe? | **Ap. 7:** A Metodologia do Companheiro de Cozinha | Eclesiastes 4:9-10 |
 
 **Como as respostas se encadeiam:**
-*Começar* (coragem) → *Escolher* (foco) → *Celebrar* (sentido) → *Pacificar* (clima) → *Aprimorar* (prática) → *Organizar* (sistema) → *Unir* (comunidade) → volta a *Começar*, agora acompanhado.
+*Começar* (coragem) → *Escolher* (foco) → *Celebrar* (sentido) → *Pacificar* (clima) → [*Esvaziar* (espaço), na noite de sábado] → *Aprimorar* (prática) → *Organizar* (sistema) → *Unir* (comunidade) → volta a *Começar*, agora acompanhado.
 
-**As sete pedras do caminho.** Cada apêndice termina com uma frase curta, a "pedra" do dia. Na Conclusão, em "O Caminho", as sete se juntam (com a imagem das pedras do Jordão, Josué 4): *Bebe água. Começa com o que tem.* · *Pouco é necessário.* · *Como para o Senhor.* · *Paz antes do prato.* · *De novo, só que melhor.* · *O mal vem sozinho. O bem, você busca.* · *Sozinho vai rápido. Junto vai longe.* A mensagem final do livro nasce delas: a justificação está na escolha do caminho (a parábola dos dois filhos, Mateus 21), e sair do caminho se resolve voltando.
+**As sete pedras do caminho.** Cada apêndice termina com uma frase curta, a "pedra" do dia. Na Conclusão, em "O Caminho", as sete se juntam (com a imagem das pedras do Jordão, Josué 4): *Bebe água. Começa com o que tem.* · *Pouco é necessário.* · *Como para o Senhor.* · *Paz antes do prato.* · *De novo, só que melhor.* · *O mal vem sozinho. O bem, você busca.* · *Sozinho vai rápido. Junto vai longe.* A mensagem final do livro nasce delas: a justificação está na escolha do caminho (a parábola dos dois filhos, Mateus 21), e sair do caminho se resolve voltando. O apêndice do jejum é o único sem pedra: ele termina num domingo, o dia em que a pedra do túmulo amanheceu removida (Marcos 16:3-4).
 
 ---
 
@@ -133,7 +147,9 @@ Todo capítulo segue a mesma espinha, qualquer que seja o tom:
 9. **Provocações:** quatro a cinco perguntas de reflexão
 10. **Passagem para o apêndice**
 
-E, em arquivo próprio, entre um capítulo e o próximo, o **apêndice**, sempre com a mesma espinha: tipo (ferramenta, framework ou metodologia), versículo, para que serve, quando usar, como usar, no caderno, ligação com o resto do cardápio, **pedra do caminho** e a **ponte** para o próximo dia.
+E, em arquivo próprio, entre um capítulo e o próximo, o **apêndice**, sempre com a mesma espinha: tipo (ferramenta, framework ou metodologia), versículo, para que serve, quando usar, como usar, no caderno, ligação com o resto do cardápio, **pedra do caminho** e a **ponte** para o próximo dia. A exceção é o apêndice do jejum, na noite de sábado: sem prato e sem pedra (o porquê está nele).
+
+**Cada dia se lê sozinho.** Quem lê só o Cardápio, o Prólogo, um dia e a Conclusão tem de sair com uma experiência inteira. É a promessa do Cardápio, conferida dia a dia na [revisão cruzada](#revisão-cruzada-um-dia-por-vez).
 
 ---
 
@@ -171,6 +187,8 @@ Os mesmos elementos voltam ao longo dos capítulos para que o livro se leia como
 | **Pato Branco e os dois endereços** | Prólogo | Quinta, Sexta, Sábado, Segunda, Conclusão |
 | **A balança e o tempero a olho** (sistematizar as ações, nunca a graça) | Prólogo | Introdução (seção 2), Conclusão ("A Volta") |
 | **"Como para o Senhor"** | Sexta | Domingo, Terça, Conclusão |
+| **O prato vazio** (intenção, jejum, o prato estendido do pai) | Ap. 1 | Noite de sábado, Domingo |
+| **O feed** (a fome que não alimenta) | Noite de sábado | Domingo, Ap. 5 |
 | **"De novo"** (o pai do autor) | Sábado (anúncio) | Domingo, Ap. 5, Conclusão |
 | **O mal vem sozinho; o bem, você busca** | Sábado | Ap. 6, Conclusão |
 | **Sal, açúcar e pimenta** (feedback) | Domingo | Terça |
@@ -197,8 +215,8 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 
 | Item | Valor |
 |---|---|
-| **Palavras hoje** | ~37.500 (capítulos. apêndices e Conclusão; sem as notas de revisão) |
-| **Palavras do livro completo** | ~42.000 (com pré-textuais. listas e o material que falta) |
+| **Palavras hoje** | ~40.300 (capítulos, apêndices e Conclusão; sem as notas de revisão) |
+| **Palavras do livro completo** | ~44.000 (com pré-textuais, listas e o material que falta) |
 | **Páginas planejadas** | **208** (faixa de 192 a 224), formato **14 × 21 cm** |
 | **Cadernos de gráfica** | 13 de 16 páginas |
 | **Peso aproximado** | ~250 g |
@@ -225,7 +243,13 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 │   └── mapa-agil-e-humanidade.md   A tese: ágil, equipe, humanidade e a pessoa, dia a dia
 ├── audiobook/
 │   └── 01-quarta-tutu-roteiro.md   Roteiro de gravação da Quarta (takes numerados, folha de notas)
+├── revisao/                        Revisão cruzada, um dia por vez
+│   ├── LEIA-ME.md                  O passo a passo, a IA revisora, a ordem das rodadas
+│   ├── PROMPT-REVISAO.md           O prompt único da IA revisora
+│   ├── montar-pacote.py            Monta o pacote de um dia (python revisao/montar-pacote.py sexta)
+│   └── rodada-01-sexta/            As quatro fontes da Sexta e o COLAR-NA-IA.txt
 └── capitulos/                      Conteúdo do livro, em ordem de leitura
+    ├── 00-cardapio.md              Cardápio: o sumário, com a leitura à la carte
     ├── 00-prologo-e-introducao.md  Prólogo e Introdução
     ├── 01-quarta-tutu.md           Cap. 1 (Quarta)
     ├── 01b-apendice-1-iaagua.md    Apêndice 1: IAágua, o Algoritmo da Sede
@@ -235,6 +259,7 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
     ├── 03b-apendice-3-proposito.md Apêndice 3: A Ferramenta do Propósito
     ├── 04-sabado-macarronada.md    Cap. 4 (Sábado)
     ├── 04b-apendice-4-lar-tranquilo.md Apêndice 4: A Ferramenta do Lar Tranquilo
+    ├── 04c-apendice-jejum.md       A noite de sábado: O Jejum (sem prato e sem pedra)
     ├── 05-domingo-lasanha.md       Cap. 5 (Domingo)
     ├── 05b-apendice-5-bom-obreiro.md   Apêndice 5: A Metodologia do Bom Obreiro
     ├── 06-segunda-marmita.md       Cap. 6 (Segunda)
@@ -244,7 +269,7 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
     └── 08-conclusao-e-finais.md    Conclusão, O Caminho, Mantra, Sobre o Autor, listas
 ```
 
-**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
+**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). Duas exceções, que mantêm a ordem: `00-cardapio.md` (o "c" vem antes do "p" do Prólogo) e `04c-apendice-jejum.md` (o apêndice a mais do Sábado, que não tem número). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
 
 Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mudado ou inventado, para o autor conferir.
 
@@ -254,6 +279,7 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 
 | Parte | Situação |
 |---|---|
+| Cardápio (sumário) | Escrito em 06/12; promete que cada dia se lê sozinho, com o Prólogo e a Conclusão |
 | Prólogo e Introdução | Escritos; o Prólogo traz "Quando Eu Tentei Pesar Deus" (**um [PREENCHER]:** como foi a volta); a seção 2 explica por que um livro de cozinha fala de Scrum |
 | Cap. 1, Quarta | Escrito; Cotia em cena; nova seção "Por Que Mudar?" |
 | Cap. 2, Quinta | Escrito pelo autor, com a história de Pato Branco. **Dois [PREENCHER]:** onde estavam e estão os filhos |
@@ -263,18 +289,34 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 | Cap. 6, Segunda | Escrito, na voz do treinador; a marmita em videochamada com a Daiana |
 | Cap. 7, Terça | Escrito, com a cena da brigada. **Dois [PREENCHER]:** a noite em que a IAí Chef nasceu e o encontro da cena |
 | Apêndices 1 a 7 | Escritos, em arquivo próprio, com pedra do caminho e ponte |
+| Apêndice da noite de sábado (o Jejum) | Escrito em 06/12. **Um [PREENCHER]:** a primeira lembrança de jejum. O aviso de saúde pede a leitura de um médico |
+| Revisão cruzada | Rodada 01 (Sexta) montada; aguardando a resposta da IA revisora |
 | Conclusão, O Caminho, Mantra Final, Sobre o Autor | Escritos. "O Caminho" pede leitura do pastor (ver nota no arquivo) |
 | Listas complementares | Receitas, provérbios e versículos, livros: escritas. Músicas: a promessa foi retirada da Introdução. Contato: a preencher |
 | Roteiro de gravação (audiobook) | Quarta pronta; os outros seguem conforme a gravação avança |
 
 ---
 
+## Revisão cruzada, um dia por vez
+
+Para cumprir a promessa do Cardápio (cada dia se lê sozinho), o livro passa por uma revisão cruzada feita por uma IA de outra família, um dia por vez. Cada rodada junta sempre as mesmas quatro peças: o **Cardápio**, o **Prólogo e a Introdução**, **o dia** (capítulo e apêndice) e a **Conclusão**. A IA revisora não reescreve: devolve uma tabela de achados (trecho, problema, tipo, sugestão, gravidade). O autor traz a tabela para o Claude, que aplica o que for aceito nas quatro peças e registra o resto.
+
+- **Revisora principal:** NotebookLM, porque responde só a partir das fontes e liga cada afirmação ao trecho. Segunda opinião, opcional: ChatGPT ou Gemini.
+- **Ordem:** o ciclo, a partir da Sexta: Sexta, Sábado (com o jejum), Domingo, Segunda, Terça, Quarta, Quinta.
+- **Regra:** uma rodada por vez; as peças fixas mudam a cada volta, e a próxima rodada já sai com elas.
+- **Como montar:** `python revisao/montar-pacote.py <dia>`. Passo a passo em [`revisao/LEIA-ME.md`](revisao/LEIA-ME.md).
+
+---
+
 ## Pendências
 
-- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Terça, Conclusão, Sobre o Autor): como foi a volta à fé (Prólogo), onde estavam e estão os filhos, a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
+- **Rodar a revisão cruzada**, começando pela Sexta (rodada 01 montada em `revisao/rodada-01-sexta/`).
+- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Noite de sábado, Terça, Conclusão, Sobre o Autor): como foi a volta à fé (Prólogo), a primeira lembrança de jejum (noite de sábado), onde estavam e estão os filhos, a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
 - **Trocar as histórias-andaime pelas reais:** o almoço do Sábado, o "de novo" do Domingo, a cena da Terça. Cada arquivo lista no cabeçalho o que é invenção.
 - **Decidir o nome do autor no livro:** a apresentação do Prólogo passou a dizer "mais um Chef" (17/11), mas o resto do livro ainda diz "Chef Do".
-- **Pedir ao pastor (ou às tias) que leia "O Caminho"**, na Conclusão: a mensagem sobre justificação e caminho foi escrita com cuidado para não soar a justificação pelas obras, e merece um segundo olhar.
+- **Pedir ao pastor (ou às tias) que leia "O Caminho"**, na Conclusão, e o apêndice do jejum: as duas mensagens (justificação e caminho; jejum como pedido de perdão) foram escritas com cuidado para não soar a justificação pelas obras, e merecem um segundo olhar.
+- **Pedir a um médico de confiança que leia o aviso de saúde** do apêndice do jejum.
+- **Atualizar o `README.en.md`**, parado antes da reestruturação dos apêndices.
 - Confirmar a **versão da Bíblia** e unificar (quase tudo segue a *Almeida Revista e Atualizada*; Mateus 6:34 está em outra redação).
 - Obter autorização das pessoas reais que aparecem como personagens (esposa, filhos, pais, tias, amigos).
 - Limpar a ficha catalográfica e os campos de ISBN, que têm resíduos de LaTeX colados.

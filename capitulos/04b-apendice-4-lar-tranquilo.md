@@ -2,6 +2,7 @@
 APÊNDICE 4 (entre o Sábado e o Domingo). NOTAS PARA O AUTOR (apague ao finalizar)
 REESTRUTURAÇÃO de 02/12/2026: apêndice em arquivo próprio, na espinha comum dos sete. O conteúdo é o de novembro (Filtro da Tranquilidade e Regra do Queijo Ralado). Novo: "Quando usar", a seção do caderno (o Termômetro da Mesa), a pedra do caminho e o primeiro eco do fio "o mal vem sozinho; a paz, alguém serve", que o Apêndice 6 e a Conclusão retomam. A ponte ("Para o Fim do Sábado") veio do fim do capítulo.
 VERSÍCULOS: Provérbios 17:1 e 15:1 (Almeida Revista e Atualizada; confira).
+NOITE DE SÁBADO (06/12/2026): entre este apêndice e o Domingo entrou o apêndice do jejum (04c-apendice-jejum.md). A ponte daqui ("Para o Fim do Sábado") agora aponta para a noite; o gancho do Domingo ("um homem que nunca me disse 'está bom'") foi para o fim do jejum. Em "Ligação" entrou uma linha para a noite de sábado.
 -->
 
 # Apêndice 4
@@ -83,6 +84,7 @@ Depois do almoço, uma pergunta só: *"Como estava o clima da mesa?"* A IAí Che
 - **Quarta (Apêndice 1):** a água que dá liga é a mesma que une o molho ao macarrão e a família à mesa.
 - **Quinta:** o *"pouco é necessário"* é a base do filtro. Menos pratos, mais paz.
 - **Sexta:** o "para quem eu cozinho?" evita que o jantar vire exibição.
+- **Noite de sábado (o Jejum):** o bocado seco levado até o fim. Nem o bocado; só a paz, com Deus e com quem saiu chateado do almoço.
 - **Domingo:** sem paz, a repetição vira castigo. Primeiro a mesa em calma, depois as camadas.
 - **Terça:** o Contrato de Cozinha usa o mesmo princípio: combinar antes, para não brigar depois.
 
@@ -100,8 +102,8 @@ A quarta pedra é a ordem das coisas numa mesa:
 
 O almoço acabou. A louça está na pia, e eu vou deixá-la esperar. Aprendi com a minha mãe.
 
-Amanhã é domingo, dia de lasanha. E eu vou te falar de um homem que nunca me disse "está bom". Em quarenta anos, nem uma vez. Ele só tem duas palavras, e usa as mesmas para elogiar e para criticar.
+Mas o sábado ainda não terminou. Falta a noite. E, antes da lasanha de amanhã, eu quero te propor uma coisa que nenhum outro dia deste livro propõe: uma noite inteira sem prato.
 
-Se você descobrir como isso é possível, já aprendeu metade do capítulo de amanhã.
+Calma. Não é castigo. É encontro marcado.
 
-**Até a lasanha.**
+**Até a noite.**

@@ -10,6 +10,7 @@ O Sumário prometia Conclusão, Mantra Final, Sobre o Autor e listas; nada disso
 REESTRUTURAÇÃO de 02/12/2026: entrou "O Caminho", entre "Ainda na Ponte" e o Mantra: junta as sete pedras dos apêndices (imagem de Josué 4:6-7) e traz a mensagem final que você pediu: a justificação está na escolha do caminho (parábola dos dois filhos, Mateus 21:28-31), o arrependimento é mudar de direção e voltar (metanoia; o filho pródigo, Lucas 15; Provérbios 24:16), e "o mal vem sozinho, o bem você busca" (Mateus 6:34, Amós 5:14, Romanos 12:21). Fecha com Tiago 1:22 (praticantes, não só ouvintes) e com a frase do pai da parábola ("vai hoje trabalhar na vinha").
 SEÇÃO NOVA em 05/12/2026, "A Sua Cozinha" (entre "Para Ouvir e Fazer" e o Mantra), a pedido do autor: as receitas são exemplos, não exigências (pizza caseira no lugar do risoto, arroz com ovo no lugar do tutu, panqueca no lugar da lasanha...); o livro quer ficar perto da prática e longe de "framework" e "metodologia"; e os sete movimentos de dentro (olhar-se com honestidade, aceitar-se, entender-se, caminhar com as próprias pernas, defender a própria paz, buscar o bem, seguir para onde acredita). Fecha com "Chef do que der. Chef do que tem. Chef de si mesmo", a frase do seu Prólogo de 17/11. As substituições de prato são sugestões: troque pelas que você usaria.
 ECO de 06/12/2026: "A Volta" ganhou duas frases que fecham com o Prólogo novo ("Quando Eu Tentei Pesar Deus"): o autor também saiu do caminho, na fé, e "não voltou por mérito de raciocínio; foi buscado". Isso reforça, no fim do livro, que a iniciativa é da graça (ajuda no cuidado teológico abaixo). A lista de versículos ganhou a linha do Prólogo (Marcos 9:24, Romanos 11:33, Salmo 90:12).
+NOITE DE SÁBADO (06/12/2026): com o apêndice do jejum (04c), "As Sete Pedras" passou a dizer "no fim do apêndice de cada dia" e ganhou um parágrafo sobre o espaço vazio entre a quarta e a quinta pedra (Marcos 16:3-4, a pedra removida). Lista de Receitas, versículos e ditados ganharam as linhas do jejum.
 CUIDADO TEOLÓGICO: "justificar pelo caminho" pode soar a justificação pelas obras para leitor de igreja (Romanos 3:28). Por isso o texto diz, com todas as letras, que é a fé que justifica e que "a fé é o convite, o caminho é a resposta". Peça ao seu pastor (ou às tias) para ler esta seção antes de publicar. Os versículos novos estão em paráfrase ou em citação curta; confira todos na versão do livro. Nenhuma frase foi posta na boca de Jesus além das que estão na Bíblia.
 -->
 
@@ -50,7 +51,7 @@ Obrigado por sentar à minha mesa.
 
 Quando o povo de Israel atravessou o Jordão a pé enxuto, Josué mandou doze homens voltarem ao meio do rio e tirarem de lá doze pedras. Empilharam as pedras na margem, do lado de cá. E o motivo está escrito: para que, quando os filhos perguntassem *"que significam estas pedras?"*, alguém contasse a travessia.
 
-Este livro é uma travessia menor: uma semana, sete pratos, uma ponte. E, no fim de cada apêndice, eu deixei uma pedra. Você talvez tenha passado por elas sem parar, e tudo bem. Agora elas estão aqui, empilhadas do lado de cá:
+Este livro é uma travessia menor: uma semana, sete pratos, uma ponte. E, no fim do apêndice de cada dia, eu deixei uma pedra. Você talvez tenha passado por elas sem parar, e tudo bem. Agora elas estão aqui, empilhadas do lado de cá:
 
 > **Bebe água. Começa com o que tem.**
 > **Pouco é necessário.**
@@ -59,6 +60,8 @@ Este livro é uma travessia menor: uma semana, sete pratos, uma ponte. E, no fim
 > **De novo, só que melhor.**
 > **O mal vem sozinho. O bem, você busca.**
 > **Sozinho vai rápido. Junto vai longe.**
+
+Entre a quarta e a quinta pedra, se você reparou, ficou um espaço vazio. É a noite do jejum, a única do livro sem prato e sem pedra: ela termina num domingo, e domingo é o dia em que a pedra do túmulo amanheceu removida. Tem trecho do caminho que se anda de mãos vazias.
 
 Lidas assim, uma embaixo da outra, elas não são sete lições. São um caminho. E é sobre caminho que eu quero te falar antes de apagar o fogo.
 
@@ -193,6 +196,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 | Quinta | Bauru Acolhedor de Frango (pão francês, frango, tomate, Catupiry) | Pouco é necessário |
 | Sexta | Risoto de Cogumelos com Vinho Branco | A diferença é a atenção |
 | Sábado | Macarronada da Mama (molho feito devagar, com a caneca de água do macarrão) | Paz antes do prato perfeito |
+| Noite de sábado | Receita do Prato Vazio (de uma tarde a outra tarde: água, a Palavra e uma mensagem de paz) | Não só de pão |
 | Domingo | Lasanha da Maestria (sete camadas, quinze minutos de descanso) | De novo, só que melhor |
 | Segunda | Marmita da Semana (cinco potes, cinco prioridades, um coringa) | Quem decide hoje é livre amanhã |
 | Terça | Hambúrguer Smash da Brigada (quatro postos, vinte minutos) | Sozinho vai rápido; acompanhado, longe |
@@ -214,6 +218,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - **Lucas 10:41-42** e **Filipenses 3:13-14** (Quinta): pouco é necessário; uma coisa faço.
 - **Colossenses 3:23** e **Eclesiastes 9:7** (Sexta): como para o Senhor; come com alegria o teu pão.
 - **Provérbios 17:1** e **Provérbios 15:1** (Sábado): melhor um bocado seco com tranquilidade; a resposta branda desvia o furor.
+- **Mateus 4:4**, **Levítico 23:32**, **Joel 2:12-13**, **Mateus 5:24**, **Gálatas 5:23**, **Mateus 6:17-18** e **Marcos 16:3-4** (o Jejum, noite de sábado): não só de pão; de uma tarde a outra tarde; rasgai o coração, e não as vestes; primeiro o irmão, depois o altar; domínio próprio; lava o rosto; a pedra já estava removida. Também, em paráfrase: Gênesis 1 (houve tarde e manhã), Isaías 58 (o jejum que agrada a Deus), João 4 (a água que deixa sede de novo) e Atos 13:2-3.
 - **2 Timóteo 2:15** e **Provérbios 3:5** (Domingo): obreiro que não tem de que se envergonhar; confia no Senhor de todo o coração.
 - **1 Coríntios 14:40** e **Mateus 6:34** (Segunda): tudo com decência e ordem; basta a cada dia o seu próprio mal.
 - **Eclesiastes 4:9-10** e **Provérbios 27:17** (Terça): melhor é serem dois do que um; o ferro com o ferro se afia.
@@ -240,6 +245,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - Água mole em pedra dura, tanto bate até que fura (Domingo).
 - A primeira panqueca sempre sai feia (Domingo).
 - De novo (Domingo, Seu Francisco). [CONFIRMAR]
+- Jejum postado é jejum quebrado (noite de sábado).
 - Melhor prevenir do que remediar (Segunda).
 - Quem decide hoje o que vai comer amanhã é livre (Segunda).
 - Sozinho você vai rápido; acompanhado, você vai longe (Terça).
