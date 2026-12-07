@@ -16,6 +16,7 @@ FIOS COSTURADOS: a louça espera (Quinta), pouco é necessário (Quinta), a águ
 VERSÍCULOS: Provérbios 17:1 e 15:1 (Almeida Revista e Atualizada). Confira com a versão do livro.
 REESTRUTURAÇÃO de 02/12/2026: o Apêndice 4 e a ponte saíram deste arquivo e estão em 04b-apendice-4-lar-tranquilo.md. Em "Por Que Funcionou" entrou o primeiro eco do fio "o mal chega sozinho; a paz, alguém serve", que o Apêndice 6 e a Conclusão retomam. O capítulo termina com a passagem para o apêndice.
 RECONSTRUÇÃO de 15/11/2026: o seu pai entrou no almoço (uma linha, para preparar o Domingo); a seção do app virou "no caderno ou com a IAí Chef", sem badge.
+PREPARO PARA A RODADA 02 (06/12/2026): o parágrafo de método antes de "O Elenco de Toda Mesa de Sábado" nomeia a metodologia (a desescalada) e a ferramenta (o Filtro da Tranquilidade, com a Regra do Queijo Ralado). A pedra "Paz antes do prato." nasce ali. O fecho aponta para o Apêndice 4. Fora o parágrafo e o fecho, o texto do capítulo não mudou.
 -->
 
 # Capítulo 4
@@ -162,6 +163,10 @@ A Bíblia tem uma frase velha e curta que explica isso melhor do que eu:
 No Brasil, a gente chama isso de **botar pano quente.** E tem gente que acha que pano quente é covardia. Não é. Pano quente não é varrer para debaixo do tapete: tem conversa que precisa acontecer. O que muda é *quando* e *onde*. Não com o macarrão esfriando e uma criança ouvindo. Isso é assunto para outra hora, com a panela fria.
 
 E a caneca de água de macarrão? Ficou intacta no balcão. Minha mãe nunca precisou dela naquele almoço. Mas a lógica, descobri depois, era a mesma, e eu te conto na receita.
+
+---
+
+Esse é o método deste Sábado, em língua de cozinha. A **metodologia** se chama **desescalada**: baixar o fogo antes de servir, sem tentar vencer a discussão na mesa. A **ferramenta** é o **Filtro da Tranquilidade**, com a **Regra do Queijo Ralado** para o momento em que o clima começa a subir. O apêndice deste Sábado desmonta os dois por dentro, e fecha com a pedra do caminho: **Paz antes do prato.**
 
 ---
 
@@ -319,4 +324,4 @@ Depois do almoço, uma pergunta só: *"Como estava o clima da mesa?"*
 
 ## Antes do Próximo Prato
 
-O filtro e a regra que salvaram aquele almoço estão no Apêndice 4: **a Ferramenta do Lar Tranquilo.**
+A metodologia que salvou aquele almoço é a desescalada, baixar o fogo antes de servir. O filtro e a regra estão no Apêndice 4: **a Ferramenta do Lar Tranquilo.**

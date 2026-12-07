@@ -3,16 +3,30 @@ APÊNDICE 4 (entre o Sábado e o Domingo). NOTAS PARA O AUTOR (apague ao finaliz
 REESTRUTURAÇÃO de 02/12/2026: apêndice em arquivo próprio, na espinha comum dos sete. O conteúdo é o de novembro (Filtro da Tranquilidade e Regra do Queijo Ralado). Novo: "Quando usar", a seção do caderno (o Termômetro da Mesa), a pedra do caminho e o primeiro eco do fio "o mal vem sozinho; a paz, alguém serve", que o Apêndice 6 e a Conclusão retomam. A ponte ("Para o Fim do Sábado") veio do fim do capítulo.
 VERSÍCULOS: Provérbios 17:1 e 15:1 (Almeida Revista e Atualizada; confira).
 NOITE DE SÁBADO (06/12/2026): entre este apêndice e o Domingo entrou o apêndice do jejum (04c-apendice-jejum.md). A ponte daqui ("Para o Fim do Sábado") agora aponta para a noite; o gancho do Domingo ("um homem que nunca me disse 'está bom'") foi para o fim do jejum. Em "Ligação" entrou uma linha para a noite de sábado.
+PREPARO PARA A RODADA 02 (06/12/2026): ficha técnica no modelo da Sexta (03b). Metodologia: a desescalada, que é o nome que dou aos três movimentos do almoço (o capítulo os mostra em "Por Que Funcionou"). Ferramenta: o Filtro da Tranquilidade e a Regra do Queijo Ralado, como antes. Ritual: o Termômetro da Mesa. As perguntas continuam na seção do caderno, como no original; o ritual só diz quando elas se usam.
+MUDANÇAS DESTA RODADA (06/12), em relação à versão commitada (HEAD): a ficha técnica, a metodologia (a desescalada, com os três movimentos da seção "Por Que Funcionou") e o ritual (o Termômetro da Mesa, antes e depois do almoço) são novos; a pedra "Paz antes do prato." também, com duas frases de explicação. As ferramentas, o caderno e a ponte são os do HEAD. DECISÃO PARA O AUTOR: a tabela da Conclusão (linha 194) diz "Paz antes do prato perfeito", e a recapitulação do Domingo (linha 49) diz "a paz vem antes do prato perfeito"; a pedra diz "Paz antes do prato.". Escolha uma forma e eu uniformizo.
+TEMPO E RENDE: sugestões minhas; confirme.
 -->
 
 # Apêndice 4
 ## A Ferramenta do Lar Tranquilo
 
-*Tipo: duas ferramentas. Uma para a cozinha, antes do almoço; outra para a mesa, quando o clima esquenta.*
+*A ficha técnica do Sábado: o que está por dentro da macarronada.*
 *Entre o Sábado (a Macarronada) e o Domingo (a Lasanha).*
 
 > "Melhor é um bocado seco e, com ele, a tranquilidade, do que a casa farta de carnes e com contendas."
 > — Provérbios 17:1
+
+---
+
+### Na ficha
+
+- **Metodologia:** a desescalada, ou baixar o fogo antes de servir.
+- **Ferramenta:** o Filtro da Tranquilidade, com a Regra do Queijo Ralado para a mesa.
+- **Ritual:** o Termômetro da Mesa, antes do almoço e depois dele.
+- **Pedra do caminho:** *Paz antes do prato.*
+- **Tempo:** trinta segundos de filtro; dois minutos de queijo ralado.
+- **Rende:** uma mesa em que alguém ainda consegue sentar.
 
 ---
 
@@ -26,16 +40,32 @@ Tem uma coisa que eu entendi dias depois daquele almoço, e que vale para toda m
 
 ---
 
-### Quando usar
+### A metodologia: a desescalada, ou baixar o fogo
+
+Desescalar é um termo de quem trabalha com conflito: baixar a tensão antes de discutir qualquer conteúdo. Na cozinha, a tradução é mais simples. É baixar o fogo antes de servir. Ninguém discute bem com a panela fervendo.
+
+A metodologia tem três movimentos, os mesmos que a minha mãe fez naquele sábado:
+
+**Não tentar vencer.** Quem tenta vencer uma briga de mesa já entrou nela. Discuta com o clima, não com a pessoa.
+
+**Dar uma tarefa às mãos.** Gente com a boca cheia de argumento precisa de algum lugar para pôr a energia. Passar o queijo, servir o outro, buscar o gelo: o corpo sai da trincheira e entra na cooperação.
+
+**Manter o prato no centro.** A mesa existe para a comida e para as pessoas, nessa ordem de calor. Quem lembra a mesa do seu propósito lembra a todos que há algo mais importante ali do que a razão de cada um.
+
+Desescalar não é ganhar a discussão. É mudar a previsão do que vem a seguir. (Minha mãe não apagou o meu tio. Mudou a previsão.)
+
+---
+
+### A ferramenta: o Filtro da Tranquilidade e a Regra do Queijo Ralado
+
+**Quando usar**
 
 - **Antes de planejar uma refeição para outras pessoas**, no momento em que a lista começa a crescer.
 - **No meio do preparo**, quando você percebe que está cozinhando para um juiz que não come, só avalia.
 - **À mesa, nos dois segundos entre o "eu só acho que" e a resposta.** É a janela em que a mesa ainda pode ser salva.
 - **Em qualquer reunião**, de trabalho ou de família, em que o clima começa a subir meio degrau.
 
----
-
-### Como usar: Ferramenta 1, o Filtro da Tranquilidade
+**Como usar, ferramenta 1: o Filtro da Tranquilidade**
 
 **Antes de se matar para fazer o almoço mais incrível do mundo, pergunte:**
 
@@ -51,9 +81,7 @@ Use em três momentos:
 
 **Regra de bolso (30 segundos):** respire fundo uma vez; pergunte *"isso é essencial ou é vaidade?"*; corte o que for vaidade; sirva o que sobrou com um sorriso.
 
----
-
-### Como usar: Ferramenta 2, a Regra do Queijo Ralado
+**Como usar, ferramenta 2: a Regra do Queijo Ralado**
 
 O Filtro cuida da cozinha. Esta cuida da mesa, na hora em que o clima começa a esquentar.
 
@@ -64,6 +92,20 @@ O Filtro cuida da cozinha. Esta cuida da mesa, na hora em que o clima começa a 
 
 > *"A resposta branda desvia o furor, mas a palavra dura suscita a ira."*
 > — Provérbios 15:1
+
+---
+
+### O ritual: o Termômetro da Mesa
+
+O Termômetro é o que você faz antes de servir, não depois que a discussão começou. Antes do almoço, são três perguntas. Depois dele, uma. As perguntas estão na seção do caderno, logo abaixo, e são elas que fazem o ritual.
+
+---
+
+### A pedra do caminho: paz antes do prato
+
+A quarta pedra é a ordem das coisas numa mesa. A paz vem antes do prato porque é ela que decide se o prato será saboreado. Não é uma regra contra a comida. É uma regra de ordem: antes de servir, pergunte pelo clima.
+
+> **Paz antes do prato.**
 
 ---
 
@@ -87,14 +129,6 @@ Depois do almoço, uma pergunta só: *"Como estava o clima da mesa?"* A IAí Che
 - **Noite de sábado (o Jejum):** o bocado seco levado até o fim. Nem o bocado; só a paz, com Deus e com quem saiu chateado do almoço.
 - **Domingo:** sem paz, a repetição vira castigo. Primeiro a mesa em calma, depois as camadas.
 - **Terça:** o Contrato de Cozinha usa o mesmo princípio: combinar antes, para não brigar depois.
-
----
-
-### Pedra do caminho
-
-A quarta pedra é a ordem das coisas numa mesa:
-
-> **Paz antes do prato.**
 
 ---
 

@@ -18,6 +18,8 @@ BADGE: "Mesa Posta" é sugestão do guia de sinergia. Só vale se o app mantiver
 SE A SEXTA MANTIVER O TOM DE BOTECO: o aviso à mãe no fim deste capítulo já prepara o leitor.
 REESTRUTURAÇÃO de 02/12/2026: o Apêndice 2 e a ponte saíram deste arquivo e estão em 02b-apendice-2-foco-divino.md. O capítulo termina com a passagem para o apêndice.
 RECONSTRUÇÃO de 15/11/2026 (foco adulto): o capítulo agora ABRE na cozinha ("Cruzando a Porta") e o mantra vem depois; o parágrafo abstrato do silêncio foi reduzido a duas frases e colocado no instante em que ela ouve; o Apêndice 2 tem um nome só (Framework do Foco Divino, com os três movimentos e os quatro passos dentro); nada assume o app ("no caderno ou com a IAí Chef", sem badge). Dois marcadores [PREENCHER] marcam a trava número 1 do parecer: onde estavam e estão o Heitor e o Samuel. Eu não inventei isso de propósito. O aviso final à sua mãe mudou porque a Sexta baixou o volume de palavrão.
+VERSÍCULO (06/12): a epígrafe de Lucas 10:41-42 é a ARA (bible.com, versão 1608), cortada antes de "ou mesmo uma só coisa", sem marca de corte. O texto completo da ARA é "Entretanto, pouco é necessário ou mesmo uma só coisa". Se cortar, marque o corte com reticências.
+PREPARO PARA A RODADA 07 (06/12/2026): o parágrafo de método antes de "O Paradoxo do Sucesso" nomeia o essencialismo (metodologia) e o Filtro dos Três Pratos (ferramenta), e o fecho aponta para o Apêndice 2. A pedra "Pouco é necessário." nasce aqui, na própria epígrafe.
 -->
 
 # Capítulo 2
@@ -211,6 +213,10 @@ Frango, tomate, Catupiry. Não inverta a ordem. E sirva com o celular no bolso: 
 
 ---
 
+Esse é o método da Quinta, em língua de cozinha. A **metodologia** se chama **essencialismo**, em três movimentos: explorar o que existe, eliminar o que sobra e executar o que ficou. A **ferramenta** é o **Filtro dos Três Pratos**, com os pratos da saúde, da família e do trabalho. O apêndice desta Quinta desmonta os dois por dentro, e fecha com a pedra do caminho: **Pouco é necessário.**
+
+---
+
 ## O Paradoxo do Sucesso: Quando Menos Vira Mais
 
 A casa em São Carlos era boa. Era nossa. Mas também tinha custos, manutenção, a pressão silenciosa de sustentar um padrão que a gente não tinha escolhido conscientemente: tinha herdado da ideia de que progredir significa sempre ter mais.
@@ -313,4 +319,4 @@ Antes de virar a página, faça uma pausa. Não precisa responder agora, mas dei
 
 ## Antes do Próximo Prato
 
-A ferramenta de hoje é a que a minha mãe usa sem saber o nome. Está no Apêndice 2, logo adiante: **o Framework do Foco Divino.**
+A ferramenta de hoje é a que a minha mãe usa sem saber o nome. A metodologia é o essencialismo, em três movimentos. Os dois estão no Apêndice 2, logo adiante: **o Framework do Foco Divino.**

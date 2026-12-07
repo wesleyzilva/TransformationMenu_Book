@@ -16,6 +16,7 @@ VEM DO SEU MATERIAL OU DO ROTEIRO DO REPOSITÓRIO: a marmita como prato, os ingr
 FIOS COSTURADOS: a cebola e os três círculos (Quarta), o feijão do tutu (Quarta), a água/IAágua e o quadro em branco (Apêndice 1), o Filtro dos Três Pratos (Quinta), a retrospectiva (Sexta e Terça), a pergunta "será que consigo cozinhar sozinho?" (Quarta, respondida na Terça).
 ALINHAMENTO COM O NOVO APÊNDICE 1: Scrum e Kanban, que viviam no Apêndice 1 (Quarta), mudaram para este Apêndice 6, porque o Apêndice 1 agora é o "IAágua". Os textos das duas "receitas" são os seus originais, levemente ajustados. O Pomodoro, antes só citado na Introdução, ganhou duas linhas aqui. A frase "a perseverança é algo que você faz e não vê" e o Mateus 6:34 vieram junto. Atenção: o Mateus 6:34 está na redação do seu original (parece NVI), enquanto os outros versículos novos do livro seguem a Almeida Revista e Atualizada. Vale decidir uma versão só para o livro.
 VERSÍCULOS: 1 Coríntios 14:40 (Almeida Revista e Atualizada). Confira com a versão do livro.
+PREPARO PARA A RODADA 04 (06/12/2026): um parágrafo novo, antes de "Os Três Erros Clássicos", nomeia a metodologia (Framework da Ordem) e a ferramenta (Quadro da Semana) em língua de cozinha, como pede a regra de cada dia. O apêndice foi passado para a ficha técnica do piloto. A pedra do caminho ("O mal vem sozinho. O bem, você busca.") entrou no mesmo parágrafo.
 -->
 
 # Capítulo 6
@@ -153,6 +154,10 @@ São quatro blocos de 25 minutos, com três pausas de 5. É o Pomodoro de cozinh
 Pronto: cinco almoços e cinco decisões. Como diz o ditado, **é melhor prevenir do que remediar.** O que o ditado não conta é o quanto prevenir é, na prática, mais gostoso.
 
 **Por que cinco potes, e não sete?** Porque o sábado e o domingo são de mesa grande e de lasanha, e a surpresa também alimenta. Sete potes é o plano de quem cozinha por medo. Cinco é o plano de quem cozinha por liberdade.
+
+---
+
+Esse é o método da semana, em língua de cozinha. A **metodologia** se chama **Framework da Ordem**: escolher o cardápio, reunir o que falta, cozinhar em lote, porcionar e revisar. A **ferramenta** é o **Quadro da Semana**: três colunas na porta da geladeira (*Para Fazer, No Fogo e Na Mesa*), com no máximo três itens no fogo. O apêndice desta Segunda desmonta os dois por dentro, e fecha com a pedra do caminho: **O mal vem sozinho. O bem, você busca.**
 
 ---
 

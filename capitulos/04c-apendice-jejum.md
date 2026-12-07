@@ -7,8 +7,8 @@ DECISÃO DE FORMA: é o único apêndice sem prato e sem pedra. As pedras contin
 O CORPO E A SILHUETA: o seu ponto ficou (depois do jejum não se come mais como antes, e a silhueta agradece), mas como consequência do domínio próprio, não como motivo. Razão: um apêndice que promete silhueta atrai justamente o leitor para quem jejum é perigoso (quem tem ou teve transtorno alimentar) e pode ser lido como dieta. O aviso de saúde é obrigatório; peça a um médico de confiança para lê-lo.
 CUIDADO TEOLÓGICO (o mesmo de "O Caminho"): pedir perdão sem virar pagar perdão. O texto diz que o perdão já tem preço pago e que jejum é pedido, não pagamento. Vale mostrar ao pastor junto com "O Caminho".
 [PREENCHER]: a sua primeira lembrança de jejum. Se você nunca jejuou do jeito proposto, diga, e o trecho vira "o que eu quero aprender".
-VERSÍCULOS: Levítico 23:32, Joel 2:12-13 e Marcos 16:3 conferidos na ARA (06/12). Mateus 4:4, 5:24 e 6:17, Gênesis 1 ("houve tarde e manhã") e Gálatas 5:23 ("domínio próprio") citados de memória pela ARA: confira. Isaías 58 (versículos 3 a 9) e Atos 13:2-3 estão em paráfrase.
-TIPO (06/12/2026, regra nova do autor: todo dia com metodologia e ferramenta): a linha "nem ferramenta, nem framework, nem metodologia" virou "uma metodologia mais velha do que todas as outras (o jejum), com uma ferramenta dentro (a Receita do Prato Vazio)". A passagem para o modelo da ficha técnica fica para a rodada 02.
+VERSÍCULOS: Levítico 23:32, Joel 2:12-13 e Marcos 16:3 na ARA: confira. Mateus 4:4, 5:24 e 6:17 e Gálatas 5:23 ("domínio próprio") citados de memória: confira na ARA. GÊNESIS 1:5 (06/12): conferido na ARA (versão 1608 do bible.com): "Houve tarde e manhã, o primeiro dia", que é o texto do apêndice. A Almeida Atualizada e a ARC dizem "E foi a tarde e a manhã, o dia primeiro". Isaías 58 (versículos 3 a 9) e Atos 13:2-3 estão em paráfrase.
+FICHA TÉCNICA (06/12/2026; PREPARO DA RODADA 02): a linha "nem ferramenta, nem framework, nem metodologia" virou "uma metodologia mais velha do que todas as outras (o jejum), com uma ferramenta dentro (a Receita do Prato Vazio)". Agora o apêndice segue o modelo da ficha técnica: na ficha, para que serve, a metodologia, a ferramenta, o ritual (a Palavra), a pedra (o espaço vazio, por desenho), no caderno, ligação e ponte. "Por que sábado à noite" foi para a metodologia, porque é o horário do método. Sugestões minhas: tempo e rende.
 ANDAIME: a lasanha montada na véspera é sugestão de cozinha (funciona; confirme se é coisa da sua casa).
 TAMANHO: ~2.000 palavras, mais que os outros apêndices (930 a 1.350). Deixei assim porque ele carrega quatro coisas que você pediu (alma, corpo, Palavra, propósito) e o aviso de saúde; a rodada 02 da revisão cruzada (Sábado) tem o item "corte" para decidir.
 -->
@@ -16,11 +16,22 @@ TAMANHO: ~2.000 palavras, mais que os outros apêndices (930 a 1.350). Deixei as
 # Apêndice da Noite de Sábado
 ## O Jejum: de Uma Tarde a Outra Tarde
 
-*Tipo: uma metodologia mais velha do que todas as outras deste livro, o jejum, com uma ferramenta dentro: a Receita do Prato Vazio, um timebox de vinte e quatro horas.*
+*A ficha técnica da noite de sábado: o que está por dentro do prato vazio.*
 *Entre o Sábado (a Macarronada) e o Domingo (a Lasanha). A única noite do livro sem prato.*
 
 > "Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
 > — Mateus 4:4
+
+---
+
+### Na ficha
+
+- **Metodologia:** o jejum, de uma tarde a outra tarde, a mais velha das metodologias deste livro.
+- **Ferramenta:** a Receita do Prato Vazio, um timebox de vinte e quatro horas.
+- **Ritual:** a Palavra no domingo à noite, o prato principal da receita.
+- **Pedra do caminho:** nenhuma, de propósito (ver o espaço vazio, no fim).
+- **Tempo:** vinte e quatro horas, do sábado à noite ao domingo à noite.
+- **Rende:** uma alma de volta, e um corpo que volta a saber dizer "chega".
 
 ---
 
@@ -33,16 +44,6 @@ O sábado terminou com mesa cheia. O domingo vai começar com lasanha. E, no mei
 A frase lá de cima, Jesus disse com fome. Estava havia quarenta dias no deserto, sem comer, quando ouviu a proposta mais razoável do mundo: se você é o Filho de Deus, transforma estas pedras em pão. Ele respondeu que o homem não vive só de pão. Repara no "só". Ele não disse que pão não importa; este é um livro de cozinha, e eu não deixaria. Disse que existe uma fome que o pão não alcança.
 
 Esta noite é para essa fome. E a pergunta dela é simples, e incômoda: **do que você anda se alimentando?**
-
----
-
-### Por que sábado à noite
-
-Você pode achar estranho um jejum que começa no sábado e termina no domingo. Eu achava, até reparar em como a Bíblia conta os dias. Os seis dias da criação terminam todos com a mesma frase: *"Houve tarde e manhã."* A tarde vem primeiro. O dia bíblico começa quando o sol se põe.
-
-E o único dia de jejum que a Lei de Moisés marcou no calendário, o Dia da Expiação, era justamente o dia da reconciliação com Deus. Ele se guardava assim: *"de uma tarde a outra tarde"* (Levítico 23:32).
-
-Então este jejum não dura um sábado e um domingo. Dura um dia só, contado do jeito antigo: o primeiro dia da semana. O dia em que, muito cedo, umas mulheres foram a um túmulo preocupadas com uma pedra. Guarde essa pedra. Ela volta no fim.
 
 ---
 
@@ -60,7 +61,19 @@ E a conciliação tem duas mãos. Jesus disse que, se você está diante do alta
 
 ---
 
-### Quando usar
+### A metodologia: o jejum, de uma tarde a outra tarde
+
+Você pode achar estranho um jejum que começa no sábado e termina no domingo. Eu achava, até reparar em como a Bíblia conta os dias. Os seis dias da criação terminam todos com a mesma frase: *"Houve tarde e manhã."* A tarde vem primeiro. O dia bíblico começa quando o sol se põe.
+
+E o único dia de jejum que a Lei de Moisés marcou no calendário, o Dia da Expiação, era justamente o dia da reconciliação com Deus. Ele se guardava assim: *"de uma tarde a outra tarde"* (Levítico 23:32).
+
+Então este jejum não dura um sábado e um domingo. Dura um dia só, contado do jeito antigo: o primeiro dia da semana. O dia em que, muito cedo, umas mulheres foram a um túmulo preocupadas com uma pedra. Guarde essa pedra. Ela volta no fim.
+
+---
+
+### A ferramenta: a Receita do Prato Vazio
+
+**Quando usar**
 
 - **Quando você precisa pedir perdão**, a Deus ou a alguém, e não sabe por onde começar.
 - **Quando a semana te atropelou** e você quer recomeçar de verdade, não só descansar.
@@ -68,17 +81,11 @@ E a conciliação tem duas mãos. Jesus disse que, se você está diante do alta
 - **Quando você percebe que come, ou rola a tela, no automático.**
 - **Não precisa ser toda semana.** Uma vez por mês, ou quando a alma pedir.
 
----
-
-### Antes da receita, o aviso
-
-Toda receita séria tem um aviso, e esta tem um importante. **Se você tem diabetes, pressão alta ou outra doença crônica, toma remédio todo dia, está grávida ou amamentando, é menor de idade, ou se a comida já foi, ou ainda é, uma briga para você, não comece pelo jejum de comida.** Converse antes com o seu médico. Enquanto isso, faça o jejum de feed, que está nas variações e é jejum de verdade.
+**Antes da receita, o aviso.** Toda receita séria tem um aviso, e esta tem um importante. **Se você tem diabetes, pressão alta ou outra doença crônica, toma remédio todo dia, está grávida ou amamentando, é menor de idade, ou se a comida já foi, ou ainda é, uma briga para você, não comece pelo jejum de comida.** Converse antes com o seu médico. Enquanto isso, faça o jejum de feed, que está nas variações e é jejum de verdade.
 
 E, para todo mundo: a água não sai. Se passar mal, quebre o jejum. Ninguém ganha nada aguentando tontura, e Deus não está cronometrando.
 
----
-
-### Como usar: a Receita do Prato Vazio
+**Como usar: a Receita do Prato Vazio**
 
 *Rende: uma alma. Tempo de preparo: de uma tarde a outra tarde. Tempo de cozimento: o resto da semana.*
 
@@ -111,6 +118,24 @@ E, para todo mundo: a água não sai. Se passar mal, quebre o jejum. Ninguém ga
 
 ---
 
+### O ritual: a Palavra no domingo à noite
+
+O prato principal desta receita é servido no fim, no domingo à noite: a Palavra, no culto, na missa ou na sala de casa, com a Bíblia aberta e o celular na gaveta. O ritual não é a abstinência. É a escuta. O jejum abre o espaço, e a Palavra é o que entra nele.
+
+---
+
+### A pedra do caminho: o espaço vazio
+
+Todo apêndice deste livro termina com uma pedra do caminho. Este não.
+
+Lembra das mulheres a caminho do túmulo, no primeiro dia da semana? Elas iam conversando sobre uma pedra grande demais para elas: *"Quem nos removerá a pedra da entrada do túmulo?"* Chegaram, olharam, e a pedra já estava removida (Marcos 16:3-4).
+
+Tem pedra que a gente carrega para lembrar o caminho. São as sete deste livro, e você vai juntar todas no fim. E tem pedra que não é nossa para carregar, porque Alguém já tirou do lugar. No jejum, a gente vai de mãos vazias justamente para lembrar disso: a maior pedra não fomos nós que movemos.
+
+Se quiser uma frase para o bolso, use a do Sábado, lida de outro jeito: *paz antes do prato.* Paz com Deus antes de qualquer prato.
+
+---
+
 ### No caderno (ou com a IAí Chef)
 
 Três linhas, em três momentos:
@@ -129,18 +154,6 @@ Quando a IAí Chef estiver na sua mão, ela vai lembrar a hora de terminar. E a 
 - **Quarta (Apêndice 1):** o prato vazio que espera intenção, não ansiedade; e a água que tira a sede de vez.
 - **Domingo:** a lasanha que descansa antes de ser cortada, e um prato vazio estendido que você ainda vai ver.
 - **O Caminho (Conclusão):** convertei-vos quer dizer voltai. O caminho é a volta.
-
----
-
-### Por que este apêndice não tem pedra
-
-Todo apêndice deste livro termina com uma pedra do caminho. Este não.
-
-Lembra das mulheres a caminho do túmulo, no primeiro dia da semana? Elas iam conversando sobre uma pedra grande demais para elas: *"Quem nos removerá a pedra da entrada do túmulo?"* Chegaram, olharam, e a pedra já estava removida (Marcos 16:3-4).
-
-Tem pedra que a gente carrega para lembrar o caminho. São as sete deste livro, e você vai juntar todas no fim. E tem pedra que não é nossa para carregar, porque Alguém já tirou do lugar. No jejum, a gente vai de mãos vazias justamente para lembrar disso: a maior pedra não fomos nós que movemos.
-
-Se quiser uma frase para o bolso, use a do Sábado, lida de outro jeito: *paz antes do prato.* Paz com Deus antes de qualquer prato.
 
 ---
 

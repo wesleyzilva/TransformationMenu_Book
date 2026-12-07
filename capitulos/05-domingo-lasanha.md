@@ -16,6 +16,7 @@ VERSÍCULO: 2 Timóteo 2:15 (Almeida Revista e Atualizada). Confira com a versã
 REESTRUTURAÇÃO de 02/12/2026: o Apêndice 5 e a ponte saíram deste arquivo e estão em 05b-apendice-5-bom-obreiro.md. "O Dia Seguinte" e as três frases do Mantra continuam aqui, no fim do capítulo. O capítulo termina com a passagem para o apêndice.
 MANTRA (06/12/2026): a nota em itálico depois das três frases citava o "Mantra Final", que deixou de ser seção e entrou no fim da Conclusão ("A Sua Cozinha"). Ela virou uma linha para o leitor: "Guarde as três. Elas voltam na última página do livro."
 RECONSTRUÇÃO de 15/11/2026: corrigida a frase do sétimo dia (o sétimo dia bíblico é o sábado); a seção do app virou "no caderno ou com a IAí Chef", sem badge.
+PREPARO PARA A RODADA 03 (06/12/2026): o parágrafo de método antes de "Sua Vez de Cozinhar" nomeia o Bom Obreiro (metodologia) e a Regra do De Novo (ferramenta). O Caderno de Camadas passa a usar os nomes dos movimentos (aprender, praticar, oferecer, receber correção), na ordem das camadas. A pedra "De novo, só que melhor." vem da pergunta de abertura, em "Duas Palavras" (linha 51). O fecho aponta para o Apêndice 5.
 -->
 
 # Capítulo 5
@@ -285,6 +286,10 @@ Repare na conta do relógio: de umas duas horas de receita, quase metade é espe
 
 ---
 
+Esse é o método do Domingo, em língua de cozinha. A **metodologia** se chama **Bom Obreiro**: aprender, praticar, oferecer, receber correção e descansar, na mesma ordem em que a lasanha é montada. A **ferramenta** é a **Regra do "De Novo"**: depois de cada ensaio, duas perguntas, uma para o que ficou melhor e outra para o que pede outra tentativa. O apêndice deste Domingo desmonta os dois por dentro, e fecha com a pedra do caminho: **De novo, só que melhor.**
+
+---
+
 ## Sua Vez de Cozinhar
 
 ### Pausa e Respiração: A Respiração da Camada
@@ -323,10 +328,10 @@ E se alguém na sua vida diz "de novo" sem nunca dizer "está bom", pergunte-se 
 
 Escolha **uma coisa só** para dominar e monte o seu Caderno de Camadas. A IAí Chef monta com você, se estiver na sua mão; se não, quatro linhas numa folha:
 
-- **Camada 1:** o que você já sabe sobre isso?
-- **Camada 2:** quais foram os seus três ensaios desta semana?
-- **Camada 3:** quem pode te dar o "sal"?
-- **Camada 4:** para quem você vai oferecer o resultado?
+- **Aprender (camada 1):** o que você já sabe sobre isso?
+- **Praticar (camadas 2 e 3):** quais foram os seus três ensaios desta semana?
+- **Oferecer (camada 4):** para quem você vai oferecer o resultado?
+- **Receber correção (camada 5):** quem pode te dar o "sal"?
 
 Depois de cada ensaio, a pergunta do capítulo: *"O que ficou melhor do que da última vez?"*
 
@@ -368,4 +373,4 @@ Guarde dois pedaços. Amanhã eles serão o seu almoço, e a primeira prova de q
 
 ## Antes do Próximo Prato
 
-A metodologia por trás das camadas está no Apêndice 5: **a Metodologia do Bom Obreiro.** E a lasanha fica melhor amanhã.
+A metodologia por trás das camadas está no Apêndice 5: **a Metodologia do Bom Obreiro**, com a **Regra do De Novo** como ferramenta. E a lasanha fica melhor amanhã.

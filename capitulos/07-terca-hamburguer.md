@@ -7,6 +7,8 @@ NOTAS PARA REVISÃO DO AUTOR (apague ao finalizar)
 - Eclesiastes 4:9-10 e Provérbios 27:17 na versão Almeida Revista e Atualizada. Confira.
 - REESTRUTURAÇÃO de 02/12/2026: o Apêndice 7 e a "Chamada Para a Ação" saíram deste arquivo e estão em 07b-apendice-7-companheiro.md. "Para Quem Tem Pressa" continua aqui. O capítulo termina com a passagem para o apêndice.
 - RECONSTRUÇÃO de 15/11/2026 (parecer-de-leitura.md, trava 7; publico-alvo.md): o capítulo ganhou uma CENA (seção 5: a brigada em ação, com a Dai, o Heitor e o Samuel num sábado de encontro). A cena é INVENÇÃO minha, andaime para a sua: os postos, o smash que grudou, a mostarda do Samuel, o pão frio e a frase da Dai ("nunca tinha comido isso nesta casa") precisam virar a história real; há um [PREENCHER] no começo dela. O "Resumo Executivo" saiu do topo e virou "Para Quem Tem Pressa", antes do apêndice. Das seis tabelas do corpo, ficou uma (os postos); as outras viraram listas ou uma frase. "Estudo de caso" virou "a noite em que a IAí Chef nasceu", com um [PREENCHER] para a conversa real com o Fabio e o Aziz. O app deixou de ser assumido ("no caderno ou com a IAí Chef", sem badge). O ditado "sozinho você vai rápido" agora é apresentado como ditado. O fecho aponta para a Conclusão nova ("Ainda na Ponte").
+- PREPARO PARA A RODADA 05 (06/12/2026): o parágrafo de método antes da seção 7 nomeia o Companheiro de Cozinha (metodologia) e o Quadro da Brigada com o Contrato de Cozinha (ferramenta), e leva a pedra do Apêndice 7 ("Sozinho vai rápido. Junto vai longe."). O fecho nomeia a ferramenta.
+- DECISÃO PARA O AUTOR (ditado da Terça, quatro formas): na seção 1 (linha 45), "sozinho você vai rápido; acompanhado, você vai longe". Na pedra do Apêndice 7 (linha 98) e na lista de pedras da Conclusão (linha 63), "Sozinho vai rápido. Junto vai longe.". Na ponte do Apêndice 7 (linha 140), "Sozinho você vai rápido. Acompanhado você vai longe.". Na tabela da Conclusão (linha 198), "Sozinho vai rápido; acompanhado, longe". A lista da Conclusão (linha 247) repete a forma da seção 1. Escolha uma e eu uniformizo capítulo, apêndice e Conclusão.
 -->
 
 # Capítulo 7
@@ -211,6 +213,10 @@ E o mais importante: **todo mundo comeu com a sensação de que "isso é nosso".
 
 ---
 
+Esse é o método desta Terça, em língua de cozinha. A **metodologia** se chama **Companheiro de Cozinha**: cinco princípios para cozinhar em equipe sem tomar a tarefa de volta no primeiro erro. A **ferramenta** é o **Quadro da Brigada**, com o **Contrato de Cozinha** combinado antes de acender o fogo. O apêndice desta Terça desmonta os dois por dentro, e fecha com a pedra do caminho: **Sozinho vai rápido. Junto vai longe.**
+
+---
+
 ## 7. Onde as Parcerias Dão Errado
 
 Para ser honesto, parceria também dá errado. Eu já vi, já vivi e já errei. Os quatro riscos mais comuns:
@@ -315,4 +321,4 @@ Agora volte e leia a cena. Ela vale os vinte minutos.
 
 ## Antes de Fechar o Livro
 
-A metodologia de quem não cozinha sozinho está no Apêndice 7: **a Metodologia do Companheiro de Cozinha.** E, depois dela, me dá mais algumas páginas.
+A metodologia de quem não cozinha sozinho está no Apêndice 7: **a Metodologia do Companheiro de Cozinha**, com o **Quadro da Brigada** como ferramenta. E, depois dela, me dá mais algumas páginas.

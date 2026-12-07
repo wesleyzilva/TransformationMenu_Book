@@ -11,6 +11,7 @@ RECONSTRUÇÃO de 15/11/2026, aplicando o parecer-de-leitura.md e o publico-alvo
 7. O desafio do poke ficou (é seu); se houver história real por trás dele, conte-a em duas linhas.
 8. Apêndice 1 (IAágua) mantido, com o nome decodificado no subtítulo e a seção do app reescrita para não assumir o app. "IAí Chef" grafado "IAí Chef" (decisão reversível; ver guia-do-autor, seção 11).
 Notas anteriores que continuam valendo: português unificado; "bacon" virou "linguiça" na receita; a piada sobre a esposa foi trocada; Tiago 1:19 e João 4:14 na Almeida Revista e Atualizada.
+PREPARO PARA A RODADA 06 (06/12/2026): a seção 9 ganhou o parágrafo que nomeia a metodologia (os Três Círculos da seção 6) e a ferramenta (o Cardápio da Coragem, da própria seção 9), e leva a pedra do caminho do Apêndice 1 ("Bebe água. Começa com o que tem."). A pedra tem raiz na seção 4 ("Cozinhar com o Que Tem") e se explica no apêndice. O fecho aponta para o apêndice.
 -->
 
 # Capítulo 1
@@ -193,6 +194,10 @@ A travessia da ponte exige mais do que um pico de coragem. Exige **manter a cham
 
 ---
 
+Esse é o método da Quarta, em língua de cozinha. A **metodologia** se chama **Três Círculos**, a cebola de que falamos antes: o que você controla, no miolo; o que você influencia, na camada do meio; e o ambiente, na casca, que você aprende a aceitar. A **ferramenta** é o **Cardápio da Coragem**: três ações do controle, duas da influência e uma da aceitação, escritas numa folha presa na geladeira. O apêndice desta Quarta desmonta os dois por dentro, e fecha com a pedra do caminho: **Bebe água. Começa com o que tem.**
+
+---
+
 ## 9. Sua Vez de Cozinhar
 
 ### Pausa e Respiração: A Respiração da Ponte
@@ -233,4 +238,4 @@ No fim do dia, duas linhas: o que sobrou do passado que ainda tem valor (o feij�
 
 ## Antes do Próximo Prato
 
-Entre um capítulo e o outro deste livro existe um apêndice: a ferramenta, o framework ou a metodologia do dia, para levar no bolso do avental. O primeiro é o mais simples de todos, e por isso vem antes de todos: **um copo d'água.**
+Entre um capítulo e o outro deste livro existe um apêndice: a ferramenta, o framework ou a metodologia do dia, para levar no bolso do avental. O primeiro é o mais simples de todos, e por isso vem antes de todos: **um copo d'água.** A metodologia de hoje são os Três Círculos, e a ferramenta é o Cardápio da Coragem, que o apêndice leva para o bolso como um quadro em branco. O ritual é o copo d'água antes da tela.

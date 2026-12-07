@@ -1,17 +1,33 @@
 <!--
 APÊNDICE 2 (entre a Quinta e a Sexta). NOTAS PARA O AUTOR (apague ao finalizar)
-REESTRUTURAÇÃO de 02/12/2026: apêndice em arquivo próprio, na espinha comum dos sete (tipo, versículo, para que serve, quando usar, como usar, no caderno, ligação, pedra do caminho, ponte). O conteúdo é o do Apêndice 2 de novembro (essencialismo como metodologia, três movimentos, Filtro dos Três Pratos, quatro passos), reorganizado. Novo: "Quando usar", a pedra do caminho e a ponte (que antes ficava no fim do capítulo). Corrigido: "Escreva no app" virou "Escreva no caderno".
+REESTRUTURAÇÃO de 02/12/2026: apêndice em arquivo próprio, na espinha comum dos sete. O conteúdo é o do Apêndice 2 de novembro (essencialismo como metodologia, três movimentos, Filtro dos Três Pratos, quatro passos), reorganizado. Novo: "Quando usar", a pedra do caminho e a ponte (que antes ficava no fim do capítulo). Corrigido: "Escreva no app" virou "Escreva no caderno".
 VERSÍCULOS: Filipenses 3:13-14 e Lucas 10:42 (Almeida Revista e Atualizada; confira).
+PREPARO PARA A RODADA 07 (06/12/2026): ficha técnica no modelo da Sexta (03b). Metodologia: o essencialismo, com os três movimentos. Ferramenta: o Filtro dos Três Pratos (o capítulo o apresenta no caderno como o Cardápio do Essencial). Ritual: os quatro passos de domingo à noite. Os três movimentos saíram da seção "Como usar" e viraram a metodologia.
+CORRIGIDO: a pergunta 3 do filtro falava só em "quem eu sou"; o terceiro prato é trabalho (o capítulo tem "Prato 3, Trabalho"), e a pergunta agora diz isso.
+TEMPO E RENDE: sugestões minhas; confirme.
 -->
 
 # Apêndice 2
 ## O Framework do Foco Divino
 
-*Tipo: um framework, uma receita com passos. É o essencialismo como metodologia, nos conselhos da Dona Valdete.*
+*A ficha técnica da Quinta: o que está por dentro do bauru.*
 *Entre a Quinta-feira (o Bauru) e a Sexta-feira (o Risoto).*
 
 > "Mas uma coisa faço: esquecendo-me das coisas que para trás ficam e avançando para as que diante de mim estão, prossigo para o alvo."
 > — Filipenses 3:13-14
+
+---
+
+### Na ficha
+
+- **Metodologia:** o essencialismo, em três movimentos: explorar, eliminar, executar.
+- **Ferramenta:** o Filtro dos Três Pratos: saúde, família e trabalho.
+- **Ritual:** os quatro passos de domingo à noite.
+- **Pedra do caminho:** *Pouco é necessário.*
+- **Tempo:** quinze minutos por domingo, e uma pergunta por item da lista.
+- **Rende:** um prato a menos na bancada, e um a mais na mesa.
+
+O bauru do capítulo tem uma lógica por dentro, e este apêndice a mostra. Se a receita está na mesa, a ficha está na bancada: o que entra, o que sai e em que ordem.
 
 ---
 
@@ -27,18 +43,9 @@ O Framework do Foco Divino é esse essencialismo com um endereço: o *"uma coisa
 
 ---
 
-### Quando usar
+### A metodologia: o essencialismo, em três movimentos
 
-- **Quando chega mais um convite, projeto ou demanda** e a resposta automática seria "sim".
-- **Quando a lista de prioridades tem onze itens** e todos parecem urgentes.
-- **No começo da semana**, antes de o cardápio de demandas decidir por você.
-- **Quando você está cozinhando com os olhos no que falta** (o rosbife) em vez de no que tem (o frango).
-
----
-
-### Como usar: os três movimentos
-
-A Dona Valdete aplica os três movimentos centrais do essencialismo toda vez que abre a geladeira.
+O essencialismo é a metodologia do dia. Ela tem três movimentos, que a Dona Valdete aplica toda vez que abre a geladeira.
 
 **Movimento 1, Explorar: o que é essencial aqui?**
 Ela olha o que tem. Não o que falta: o que tem. *"Não tem rosbife. Não tem pepinos em conserva. Tem tomate e Catupiry."* Essa é a primeira pergunta do essencialismo: do que realmente preciso para preparar este prato? Não o ideal, não o que a receita manda. O que é essencial aqui, agora, com o que tenho?
@@ -50,22 +57,39 @@ A Dona Valdete não colocou o rosbife que não tinha, mas também não encheu o 
 
 Na vida: o inimigo do essencial não é sempre o inútil. Muitas vezes é o quase-essencial, o conveniente, o difícil de recusar. São Carlos era boa. Mas boa não é o mesmo que essencial.
 
-Para decidir o que fica e o que sai, use o **Filtro dos Três Pratos**, a hierarquia que a casa da minha mãe me devolve toda vez que eu entro por aquela porta: saúde, família, trabalho. Para cada item da sua lista, pergunte:
-
-1. Isso alimenta a minha **saúde** (corpo, mente, espírito)?
-2. Isso aproxima ou afasta a minha **família**?
-3. Isso é **desdobramento de quem eu sou**, e não fuga?
-
-Se a resposta for "sim" aos três, sirva. Se algum for "não", deixe na geladeira, sem culpa.
+Para decidir o que fica e o que sai, a ferramenta é o Filtro dos Três Pratos, logo abaixo.
 
 **Movimento 3, Executar: fazer menos, porém melhor.**
 Depois de identificar e eliminar, ela executa com presença total. Não está com o olho no celular enquanto o frango frita. A execução essencialista não é sobre velocidade, é sobre profundidade. Fazer uma coisa de cada vez, com atenção inteira. Como Paulo dizia: *"Uma coisa faço."*
 
 ---
 
-### Como usar: os quatro passos de domingo à noite
+### A ferramenta: o Filtro dos Três Pratos
 
-Os três movimentos viram rotina com quatro passos, uma vez por semana.
+**Quando usar**
+
+- **Quando chega mais um convite, projeto ou demanda** e a resposta automática seria "sim".
+- **Quando a lista de prioridades tem onze itens** e todos parecem urgentes.
+- **No começo da semana**, antes de o cardápio de demandas decidir por você.
+- **Quando você está cozinhando com os olhos no que falta** (o rosbife) em vez de no que tem (o frango).
+
+**Como usar**
+
+O filtro passa cada item da sua lista por três pratos, na hierarquia que a casa da minha mãe me devolve toda vez que eu entro por aquela porta: saúde, família e trabalho. Para cada item, pergunte:
+
+1. Isso alimenta a minha **saúde** (corpo, mente, espírito)?
+2. Isso aproxima ou afasta a minha **família**?
+3. Isso é **trabalho que importa**, desdobramento de quem eu sou, e não fuga?
+
+Se a resposta for "sim" aos três, sirva. Se algum for "não", deixe na geladeira, sem culpa.
+
+No caderno, o filtro vira o Cardápio do Essencial deste capítulo: um prato para cada área e uma geladeira para o que não entra.
+
+---
+
+### O ritual: os quatro passos de domingo à noite
+
+Os três movimentos viram rotina com quatro passos, uma vez por semana, no domingo à noite.
 
 **Passo 1, o Pão Francês da Semana.**
 Qual é o inegociável desta semana? A base que, se preservada, sustenta todo o resto. Escreva no caderno. Volte a ela toda vez que o cardápio de demandas tentar te desviar.
@@ -78,6 +102,14 @@ Uma entrega. Só uma. Feita com o que está disponível, com atenção inteira. 
 
 **Passo 4, o Catupiry da Graça.**
 Nem tudo vai sair perfeito. O pão vai queimar às vezes. A decisão vai parecer errada por um tempo. A graça, o Catupiry, é o que derrete sobre os erros e diz: *"ainda está bom. Ainda vale sentar à mesa."*
+
+---
+
+### A pedra do caminho: pouco é necessário
+
+A segunda pedra é a frase que a minha mãe me ensinou sem citar versículo nenhum, e que Jesus disse a Marta numa cozinha parecida. Ela não é regra de economia. É regra de atenção: quando você escolhe pouco, sobra presença para o que ficou.
+
+> **Pouco é necessário.**
 
 ---
 
@@ -107,15 +139,7 @@ Lembra dos três Baurus lá da receita? A versão clássica, a versão padaria e
 
 ---
 
-### Pedra do caminho
-
-A segunda pedra é a frase que a minha mãe me ensinou sem citar versículo nenhum, e que Jesus disse a Marta numa cozinha parecida:
-
-> **Pouco é necessário.**
-
----
-
-## A Caminho do Próximo Prato
+## Para Fechar a Quinta
 
 A Quinta nos ensinou que o essencial não é o mais caro, é o mais presente. Que a melhor refeição não é a mais elaborada, mas a mais intencional. Que às vezes Deus nos tira de uma cozinha cheia e nos coloca numa cozinha vazia, justamente para descobrirmos que sabemos cozinhar de verdade.
 
