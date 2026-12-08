@@ -1,5 +1,5 @@
 <!--
-PÓS-CONCLUSÃO. STATUS: RASCUNHO EM 06/12/2026, a pedido do autor. Ainda não está no cardápio nem no pacote de revisão.
+PÓS-CONCLUSÃO. STATUS: RASCUNHO EM 06/12/2026, a pedido do autor. Desde 08/12/2026 está no Cardápio (bloco "Para Viagem") e é a quinta peça de todo pacote de revisão, porque a IAí Chef é usada em cada capítulo.
 - Lugar sugerido: entre "A Sua Cozinha" e "Sobre o Autor", dentro de 08-conclusao-e-finais.md. Se preferir arquivo próprio, o nome 08c segue o padrão do jejum (04c).
 - Frase da IAí Chef, como você pediu: "Chamado: todo mundo é desenvolvedor. Então desenvolva-se." A pontuação é minha. Se a intenção for "todo mundo foi chamado a ser desenvolvedor", me diga. Se a frase soar a coach, e o livro pede o contrário, uma alternativa de cozinha: "Todo mundo é desenvolvedor da própria cozinha. Então cozinhe."
 - Identidade da IAí Chef: o Prólogo e a Sobre o Autor dizem que ela "não dá respostas; faz as perguntas certas". No prompt, ela pergunta antes e monta só com o que a pessoa disse. Não inventa prazo nem responsável.

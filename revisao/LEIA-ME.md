@@ -4,14 +4,15 @@
 
 ---
 
-## As quatro peças
+## As cinco peças
 
-Toda rodada revisa as mesmas três peças fixas e um dia:
+Toda rodada revisa as mesmas quatro peças fixas e um dia:
 
 1. **Cardápio** (`capitulos/00-cardapio.md`), o sumário
 2. **Prólogo e Introdução** (`capitulos/00-prologo-e-introducao.md`)
 3. **O dia:** o capítulo e o apêndice que vem depois dele (no Sábado, também o apêndice do jejum; na Quinta, também a ficha extra "Cuide da Cabeça")
 4. **Conclusão** (`capitulos/08-conclusao-e-finais.md`), com "O Caminho" e as listas
+5. **Pós-Conclusão** (`capitulos/08c-pos-conclusao-iai-chef.md`), o pedido que dá começo à IAí Chef. Entrou em 08/12/2026, a pedido do autor, porque a IAí Chef é usada em cada capítulo
 
 As peças fixas mudam a cada rodada (é para isso que a rodada existe). Por isso o pacote seguinte só se monta depois que a rodada anterior voltou e foi aplicada.
 
@@ -22,10 +23,10 @@ As peças fixas mudam a cada rodada (é para isso que a rodada existe). Por isso
 0. **Preparar o dia (o Claude faz).** O apêndice do dia passa para o modelo da ficha técnica, como o piloto da Sexta (`capitulos/03b-apendice-3-proposito.md`): na ficha, para que serve, a metodologia, a ferramenta, o ritual (quando houver), a pedra do caminho explicada, no caderno, ligação e ponte. E o capítulo passa a nomear a metodologia e a ferramenta em língua de cozinha. Regra do autor (06/12/2026): todo dia tem metodologia e ferramenta.
 1. **Montar o pacote.** No terminal, na pasta do repositório:
    `python revisao\montar-pacote.py sexta`
-   O script cria `revisao\rodada-01-sexta\` com as quatro peças em texto (`1-cardapio.txt`, `2-prologo-e-introducao.txt`, `3-sexta.txt`, `4-conclusao.txt`), sem as notas para o autor, e o `COLAR-NA-IA.txt`, o prompt já preenchido para o dia.
-2. **Revisar fora.** Abra a IA revisora, suba as quatro peças como fontes e cole o conteúdo do `COLAR-NA-IA.txt`.
+   O script cria `revisao\rodada-01-sexta\` com as cinco peças em texto (`1-cardapio.txt`, `2-prologo-e-introducao.txt`, `3-sexta.txt`, `4-conclusao.txt`, `5-pos-conclusao.txt`), sem as notas para o autor, e o `COLAR-NA-IA.txt`, o prompt já preenchido para o dia.
+2. **Revisar fora.** Abra a IA revisora, suba as cinco peças como fontes e cole o conteúdo do `COLAR-NA-IA.txt`.
 3. **Trazer a resposta.** Copie a tabela que a IA devolver e cole na conversa com o Claude, ou salve como `RESPOSTA.md` na pasta da rodada.
-4. **Aplicar e registrar.** O Claude confere cada achado no texto, aplica o que for aceito nas quatro peças, anota em `VOLTA.md` (na pasta da rodada) o que foi aceito, o que foi recusado e por quê, e registra a decisão em `docs/guia-do-autor.md`, seção 11.
+4. **Aplicar e registrar.** O Claude confere cada achado no texto, aplica o que for aceito nas cinco peças, anota em `VOLTA.md` (na pasta da rodada) o que foi aceito, o que foi recusado e por quê, e registra a decisão em `docs/guia-do-autor.md`, seção 11.
 5. **Só então a próxima.** Uma rodada por vez.
 
 Se a pasta da rodada já tiver `RESPOSTA.md`, o script não a sobrescreve: as peças são a foto do que foi revisado.
@@ -36,7 +37,7 @@ Se a pasta da rodada já tiver `RESPOSTA.md`, o script não a sobrescreve: as pe
 
 **Principal: NotebookLM** (Google). Ele responde só a partir das fontes que você sobe, e cada afirmação vem com o link para o trecho de onde saiu. Numa revisão cruzada isso é o que mais importa: quando ele disser "o Prólogo promete X e a Sexta não entrega", você clica e confere na hora. Suba cada `.txt` como uma fonte separada, para a citação dizer de qual peça veio.
 
-**Segunda opinião (opcional): ChatGPT ou Gemini**, com o modelo de raciocínio do seu plano, para a leitura de tom e de fé. O mesmo `COLAR-NA-IA.txt` funciona nos três; nesses dois, anexe os quatro arquivos à mensagem.
+**Segunda opinião (opcional): ChatGPT ou Gemini**, com o modelo de raciocínio do seu plano, para a leitura de tom e de fé. O mesmo `COLAR-NA-IA.txt` funciona nos três; nesses dois, anexe os cinco arquivos à mensagem.
 
 **Por que não o Claude:** o livro foi coescrito com o Claude. Uma IA de outra família não divide os mesmos pontos cegos, nem a mesma simpatia pelo próprio estilo. O Claude entra na volta, para aplicar o que você aceitar sem perder a sua voz.
 

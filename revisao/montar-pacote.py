@@ -5,7 +5,7 @@ Uso, na pasta do repositório:
 
     python revisao/montar-pacote.py sexta
 
-Cria revisao/rodada-NN-<dia>/ com as quatro peças em texto, sem as notas
+Cria revisao/rodada-NN-<dia>/ com as cinco peças em texto, sem as notas
 para o autor (comentários HTML), e o COLAR-NA-IA.txt, que é o prompt de
 revisao/PROMPT-REVISAO.md preenchido para o dia.
 
@@ -56,7 +56,7 @@ def limpo(caminho):
 
 def peca(numero, titulo, arquivos):
     cabecalho = (
-        f"MENU DA TRANSFORMAÇÃO · Fonte {numero} de 4 · {titulo}\n"
+        f"MENU DA TRANSFORMAÇÃO · Fonte {numero} de 5 · {titulo}\n"
         f"(arquivos: {', '.join(a.name for a in arquivos)})\n\n"
     )
     return cabecalho + "\n\n".join(limpo(a) for a in arquivos)
@@ -94,6 +94,9 @@ def main(argumentos):
         ),
         f"3-{chave}.txt": peca(3, nome, arquivos_do_dia),
         "4-conclusao.txt": peca(4, "Conclusão", [CAPITULOS / "08-conclusao-e-finais.md"]),
+        "5-pos-conclusao.txt": peca(
+            5, "Pós-Conclusão (o pedido da IAí Chef)", [CAPITULOS / "08c-pos-conclusao-iai-chef.md"]
+        ),
     }
     for nome_arquivo, texto in saidas.items():
         (destino / nome_arquivo).write_text(texto, encoding="utf-8")
@@ -105,7 +108,7 @@ def main(argumentos):
     print(f"Rodada {rodada} ({nome}) montada em {destino}")
     for nome_arquivo in list(saidas) + ["COLAR-NA-IA.txt"]:
         print(f"  {nome_arquivo}")
-    print("Suba as quatro fontes na IA revisora e cole o COLAR-NA-IA.txt.")
+    print("Suba as cinco fontes na IA revisora e cole o COLAR-NA-IA.txt.")
     return 0
 
 

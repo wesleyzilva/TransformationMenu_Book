@@ -343,6 +343,7 @@ Para o projeto evoluir sem a gente se perder:
 | `capitulos/NNb-apendice-N-*.md` | Os sete apêndices, entre os capítulos, com a mesma espinha e uma pedra do caminho cada |
 | `capitulos/02c-apendice-cuide-da-cabeca.md` | A ficha extra da Quinta (os olhos e a boca), sem pedra própria |
 | `capitulos/04c-apendice-jejum.md` | O apêndice da noite de sábado (o jejum), o único sem prato e sem pedra |
+| `capitulos/08c-pos-conclusao-iai-chef.md` | A Pós-Conclusão: o pedido (prompt) que dá começo à IAí Chef |
 | `revisao/` | A revisão cruzada, um dia por vez: o passo a passo (`LEIA-ME.md`), o prompt, o script que monta o pacote e uma pasta por rodada |
 | `audiobook/NN-*-roteiro.md` | Roteiros de gravação, com takes numerados e folha de notas |
 | `docs/mapa-agil-e-humanidade.md` | A tese do livro: como ágil, equipe, humanidade e melhora pessoal se ligam, dia a dia |
@@ -363,6 +364,7 @@ Registro das respostas dadas pelo autor às perguntas da revisão por áudio. As
 | Aplicativo "Be Chef for Do" | Esquecido. O foco é só a IAí Chef. | Entrou na instrução do projeto. No livro, o app ainda aparece na Terça (a história "a seis mãos"), que o autor vai ler antes de mexer. |
 | "Sim, Chef!" | Brincar com a resposta da cozinha profissional ao longo do livro. | Entrou na instrução do projeto, com três usos sugeridos (a confirmar). Ainda não aplicado ao texto. |
 | Receitas | As receitas importam: o ponto, as medidas e os tempos são o que faz o leitor entender a ideia. Não tratar a receita como enfeite. | Entrou na instrução do projeto (item 1). |
+| Pós-Conclusão nos pacotes | A Pós-Conclusão (IAí Chef) entra em toda revisão, porque a IAí Chef é usada em cada capítulo. | Quinta peça de todo pacote (`5-pos-conclusao.txt`), linha nova no Cardápio ("Para Viagem") e itens 10 (IAí Chef) e 11 (receita completa) no prompt da revisora. |
 | Instrução do projeto (claude.ai) | Recriada em 08/12 com as decisões acima. | Texto em `docs/instrucoes-do-projeto-colar.txt`; o autor cola em Project Instructions. |
 | Terça (tom comercial, parceria) | O autor vai fazer a leitura da Terça antes de decidir. | Pendente, na revisão da Terça. |
 | "Escrito por um engenheiro" (limite de 3 itens no fogo, Introdução) | Deixado de lado. | Nada a mudar agora. |

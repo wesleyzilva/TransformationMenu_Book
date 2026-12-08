@@ -7,6 +7,7 @@ AS PERGUNTAS DE CADA DIA são as mesmas da tabela do ciclo no README; a da noite
 MANTRA (06/12/2026): a entrada "Mantra Final · Coração Ensinável" saiu; o mantra agora fecha "A Sua Cozinha", dentro da Conclusão.
 FALTA: Dedicatória e Agradecimentos ainda estão só no rascunho original; entram aqui quando forem revisados.
 07/12/2026: o Prólogo ganhou "Quando a Resistência Quase Me Venceu" e a Quinta ganhou a ficha extra "Cuide da Cabeça" (02c, sem pedra própria: a da Quinta já está no Apêndice 2).
+08/12/2026: a Pós-Conclusão (08c, o pedido que dá começo à IAí Chef) entrou no Cardápio, a pedido do autor, porque a IAí Chef é usada em cada capítulo. SUGESTÕES MINHAS: o nome do bloco, "Para Viagem" (o pedido que o leitor leva com ele), a pergunta em itálico e o parágrafo novo de "Como ler este livro". O arquivo 08c vem depois das listas finais; se você quiser a Pós-Conclusão antes de "Sobre o Autor", me diga.
 -->
 
 # Cardápio
@@ -20,6 +21,8 @@ FALTA: Dedicatória e Agradecimentos ainda estão só no rascunho original; entr
 Dá para ler de capa a capa. A semana deste livro começa na Quarta e termina na Terça, e cada dia passa a panela para o seguinte.
 
 E dá para pedir à la carte: ler só o dia de que você precisa hoje. Nesse caso, leia o Prólogo, o dia escolhido e a Conclusão. O dia tem duas partes: o capítulo, que serve o prato, e o apêndice logo depois dele, a ficha técnica, que mostra a receita por dentro, na língua da tecnologia. Cada dia foi escrito para ficar de pé sozinho.
+
+Em todo dia há um exercício para fazer no caderno ou com a IAí Chef, a inteligência artificial deste livro. O pedido que dá começo a ela está no fim, na Pós-Conclusão, e você pode levá-lo com você desde o primeiro dia.
 
 Se não souber por onde começar, escolha pela pergunta.
 
@@ -84,3 +87,11 @@ As Sete Pedras · O Fecho das Sete · Mudar de Direção · O Mal Vem Sozinho ·
 ## Cafezinho
 
 Sobre o Autor · Lista de Receitas · Lista de Provérbios e Versículos · Lista de Livros · Contato com o Autor
+
+---
+
+## Para Viagem
+
+**Pós-Conclusão · O Pedido Certo**
+*Como pedir um plano que eu consigo ver?*
+O pedido que dá começo à IAí Chef, para usar em qualquer dia

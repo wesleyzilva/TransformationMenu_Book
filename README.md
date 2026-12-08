@@ -108,6 +108,7 @@ O Caminho ....... as sete pedras reunidas, a mensagem final e, no fim, o mantra 
 Sobre o Autor
 Material complementar
   Lista de Receitas, Provérbios e Versículos, Livros, Contato
+Pós-Conclusão ... O pedido certo: o prompt que dá começo à IAí Chef, usada em cada dia
 ```
 
 ---
@@ -249,7 +250,7 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 │   ├── LEIA-ME.md                  O passo a passo, a IA revisora, a ordem das rodadas
 │   ├── PROMPT-REVISAO.md           O prompt único da IA revisora
 │   ├── montar-pacote.py            Monta o pacote de um dia (python revisao/montar-pacote.py sexta)
-│   └── rodada-01-sexta/            As quatro fontes da Sexta e o COLAR-NA-IA.txt
+│   └── rodada-NN-dia/              As cinco fontes de cada dia e o COLAR-NA-IA.txt (sete rodadas)
 └── capitulos/                      Conteúdo do livro, em ordem de leitura
     ├── 00-cardapio.md              Cardápio: o sumário, com a leitura à la carte
     ├── 00-prologo-e-introducao.md  Prólogo e Introdução
@@ -269,10 +270,11 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
     ├── 06b-apendice-6-ordem.md     Apêndice 6: O Framework da Ordem
     ├── 07-terca-hamburguer.md      Cap. 7 (Terça)
     ├── 07b-apendice-7-companheiro.md   Apêndice 7: A Metodologia do Companheiro de Cozinha
-    └── 08-conclusao-e-finais.md    Conclusão, O Caminho (com o mantra no fim), Sobre o Autor, listas
+    ├── 08-conclusao-e-finais.md    Conclusão, O Caminho (com o mantra no fim), Sobre o Autor, listas
+    └── 08c-pos-conclusao-iai-chef.md   Pós-Conclusão: o pedido que dá começo à IAí Chef
 ```
 
-**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). Três exceções, que mantêm a ordem: `00-cardapio.md` (o "c" vem antes do "p" do Prólogo), `02c-apendice-cuide-da-cabeca.md` (a ficha extra da Quinta, que não tem número) e `04c-apendice-jejum.md` (o apêndice a mais do Sábado, que não tem número). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
+**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). Quatro exceções, que mantêm a ordem: `00-cardapio.md` (o "c" vem antes do "p" do Prólogo), `02c-apendice-cuide-da-cabeca.md` (a ficha extra da Quinta, que não tem número), `04c-apendice-jejum.md` (o apêndice a mais do Sábado, que não tem número) e `08c-pos-conclusao-iai-chef.md` (a Pós-Conclusão, depois das listas finais). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
 
 Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mudado ou inventado, para o autor conferir.
 
@@ -303,7 +305,7 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 
 ## Revisão cruzada, um dia por vez
 
-Para cumprir a promessa do Cardápio (cada dia se lê sozinho), o livro passa por uma revisão cruzada feita por uma IA de outra família, um dia por vez. Cada rodada junta sempre as mesmas quatro peças: o **Cardápio**, o **Prólogo e a Introdução**, **o dia** (capítulo e apêndice) e a **Conclusão**. A IA revisora não reescreve: devolve uma tabela de achados (trecho, problema, tipo, sugestão, gravidade). O autor traz a tabela para o Claude, que aplica o que for aceito nas quatro peças e registra o resto.
+Para cumprir a promessa do Cardápio (cada dia se lê sozinho), o livro passa por uma revisão cruzada feita por uma IA de outra família, um dia por vez. Cada rodada junta sempre as mesmas cinco peças: o **Cardápio**, o **Prólogo e a Introdução**, **o dia** (capítulo e apêndice), a **Conclusão** e a **Pós-Conclusão** (o pedido da IAí Chef, que é usada em cada capítulo). A IA revisora não reescreve: devolve uma tabela de achados (trecho, problema, tipo, sugestão, gravidade). O autor traz a tabela para o Claude, que aplica o que for aceito nas cinco peças e registra o resto.
 
 - **Revisora principal:** NotebookLM, porque responde só a partir das fontes e liga cada afirmação ao trecho. Segunda opinião, opcional: ChatGPT ou Gemini.
 - **Ordem:** o ciclo, a partir da Sexta: Sexta, Sábado (com o jejum), Domingo, Segunda, Terça, Quarta, Quinta.
