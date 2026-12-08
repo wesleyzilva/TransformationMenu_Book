@@ -62,7 +62,7 @@ Nas palavras do autor (06/12/2026):
 
 > **A vida é uma cozinha. Dá para fazer algo delicioso com o que se tem, desde que se escolha bem, se cozinhe com presença e se divida a mesa. E, em tudo, com fé.**
 
-As sete receitas do livro são exemplos, não exigências: o leitor troca o risoto pela pizza caseira, o tutu pelo arroz com ovo, a lasanha pela panqueca. O que ensina é fazer o prato com as próprias mãos, com o que tem na própria geladeira (ver "A Sua Cozinha", na Conclusão).
+As sete receitas do livro são exemplos, não exigências: o leitor troca o risoto pela pizza caseira, o tutu pelo arroz, feijão e ovo, a lasanha pela panqueca. O que ensina é fazer o prato com as próprias mãos, com o que tem na própria geladeira (ver "A Sua Cozinha", na Conclusão).
 
 E os métodos do livro (Scrum, Kanban, PDCA, Pomodoro) têm um limite dito na primeira página: eles organizam as ações, nunca a graça. O Prólogo ("Quando Eu Tentei Pesar Deus") conta a vez em que o autor, desenvolvedor e "eterno interpretador de dados", tentou aplicar a régua da profissão à fé e se afastou; a volta não veio por raciocínio ("eu não voltei, fui buscado"). Não se sistematiza o conhecimento de Deus, a graça nem o amor; sistematizam-se as nossas ações, para que se aproximem do divino.
 
@@ -285,7 +285,7 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 | Parte | Situação |
 |---|---|
 | Cardápio (sumário) | Escrito em 06/12; promete que cada dia se lê sozinho, com o Prólogo e a Conclusão |
-| Prólogo e Introdução | Escritos; o Prólogo traz "Quando Eu Tentei Pesar Deus" (**um [PREENCHER]:** como foi a volta) e, desde 07/12, "Quando a Resistência Quase Me Venceu" (a partir de um ditado; **dois [PREENCHER]:** por que "sorte" e o que fez continuar); a seção 2 explica por que um livro de cozinha fala de Scrum |
+| Prólogo e Introdução | Escritos; o Prólogo traz "Quando Eu Tentei Pesar Deus" (desde 08/12 com a mensagem no celular, contada pelo autor; **um [PREENCHER]:** os outros livros e "rebelde como"; **um [CONFIRMAR]:** o Salmo 139:6) e, desde 07/12, "Quando a Resistência Quase Me Venceu" (a partir de um ditado; **dois [PREENCHER]:** por que "sorte" e o que fez continuar); a seção 2 explica por que um livro de cozinha fala de Scrum. Revisados por áudio em 08/12 (a Introdução ganhou a carreira e o tombo, com **um [PREENCHER]**, e o "Prompt da Transformação") |
 | Cap. 1, Quarta | Escrito; Cotia em cena; nova seção "Por Que Mudar?" |
 | Cap. 2, Quinta | Escrito pelo autor, com a história de Pato Branco e, desde 07/12, a seção "A Porta que Eu Não Precisava Abrir" (a partir de um ditado). **Três [PREENCHER]:** onde estavam e estão os filhos (dois) e o que o autor pensou na conversa com a diretora |
 | Cap. 3, Sexta | Escrito, em tom de boteco, com a pimenta reduzida. Nomeia a metodologia (product thinking) e a ferramenta (a Pergunta Secreta). O Apêndice 3 é o **piloto da ficha técnica** |
@@ -297,7 +297,7 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 | Ficha extra da Quinta ("Cuide da Cabeça") | Escrita em 07/12 a partir do ditado do autor. A metodologia (entra lixo, sai lixo), a ferramenta (Lista de Convidados e Peneira), o ritual, o Tempo e o Rende são sugestão a aprovar. Sem pedra própria |
 | Apêndice da noite de sábado (o Jejum) | Escrito em 06/12. **Um [PREENCHER]:** a primeira lembrança de jejum. O aviso de saúde pede a leitura de um médico |
 | Revisão cruzada | Rodada 01 (Sexta) montada de novo em 06/12, à noite, com o piloto da ficha técnica e o prompt revisado; aguardando a resposta da IA revisora. Em 07/12 os sete pacotes foram refeitos, porque o Prólogo e o Cardápio mudaram e a Quinta ganhou a ficha extra |
-| Conclusão, O Caminho (com o mantra no fim), Sobre o Autor | Escritos. O mantra "Coração Ensinável" deixou de ser seção (06/12) e fecha "A Sua Cozinha". "O Caminho" pede leitura do pastor (ver nota no arquivo) |
+| Conclusão, O Caminho (com o mantra no fim), Sobre o Autor | Escritos; revisados por áudio em 08/12 (a família reunida em Pato Branco, as "pontes pequenas", o "Sim, Chef!"). O mantra "Coração Ensinável" deixou de ser seção (06/12) e fecha "A Sua Cozinha". "O Caminho" pede leitura do pastor (ver nota no arquivo) |
 | Listas complementares | Receitas, provérbios e versículos, livros: escritas. Músicas: a promessa foi retirada da Introdução. Contato: a preencher |
 | Roteiro de gravação (audiobook) | Quarta pronta; os outros seguem conforme a gravação avança |
 
@@ -318,7 +318,7 @@ Para cumprir a promessa do Cardápio (cada dia se lê sozinho), o livro passa po
 ## Pendências
 
 - **Rodar a revisão cruzada**, começando pela Sexta (rodada 01 montada em `revisao/rodada-01-sexta/`).
-- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Noite de sábado, Terça, Conclusão, Sobre o Autor): como foi a volta à fé e, na Resistência, por que "sorte" e o que fez continuar (Prólogo), a primeira lembrança de jejum (noite de sábado), onde estavam e estão os filhos e o que pensou na conversa com a diretora (Quinta), a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
+- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Noite de sábado, Terça, Conclusão, Sobre o Autor): os outros livros e "rebelde como" e, na Resistência, por que "sorte" e o que fez continuar (Prólogo), o que foi o tombo (Introdução), a primeira lembrança de jejum (noite de sábado), onde estavam e estão os filhos e o que pensou na conversa com a diretora (Quinta), a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
 - **Trocar as histórias-andaime pelas reais:** o almoço do Sábado, o "de novo" do Domingo, a cena da Terça. Cada arquivo lista no cabeçalho o que é invenção.
 - **Nome do narrador:** decidido em 08/12: só "Chef", nunca "Chef Do" no texto. Os capítulos e o guia já estão trocados.
 - **Pedir ao pastor (ou às tias) que leia "O Caminho"**, na Conclusão, e o apêndice do jejum: as duas mensagens (justificação e caminho; jejum como pedido de perdão) foram escritas com cuidado para não soar a justificação pelas obras, e merecem um segundo olhar.

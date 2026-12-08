@@ -1,4 +1,5 @@
 <!--
+08/12/2026, "SIM, CHEF!" (você pediu para brincar com o termo): SUGESTÃO MINHA de onde ele entra aqui. A IAí Chef responde "Sim, Chef!" quando a pessoa confirma o plano (passo 3 do prompt), a seção "A IA é o ajudante" explica por quê (o Chef é o leitor) e a lista "Por que cada parte está ali" ganhou uma linha. Se preferir a IAí Chef sem isso, eu tiro os três.
 PÓS-CONCLUSÃO. STATUS: RASCUNHO EM 06/12/2026, a pedido do autor. Desde 08/12/2026 está no Cardápio (bloco "Para Viagem") e é a quinta peça de todo pacote de revisão, porque a IAí Chef é usada em cada capítulo.
 - Lugar sugerido: entre "A Sua Cozinha" e "Sobre o Autor", dentro de 08-conclusao-e-finais.md. Se preferir arquivo próprio, o nome 08c segue o padrão do jejum (04c).
 - Frase da IAí Chef, como você pediu: "Chamado: todo mundo é desenvolvedor. Então desenvolva-se." A pontuação é minha. Se a intenção for "todo mundo foi chamado a ser desenvolvedor", me diga. Se a frase soar a coach, e o livro pede o contrário, uma alternativa de cozinha: "Todo mundo é desenvolvedor da própria cozinha. Então cozinhe."
@@ -43,7 +44,7 @@ A gente planeja, escreve, desenha o quadro. E mesmo assim o plano muda no meio d
 
 ## A IA é o ajudante. Quem assina o prato é você.
 
-Na cozinha profissional existe o sub-chef, o ajudante que organiza a bancada e prepara o que o chef vai usar. A IA faz esse papel: separa os ingredientes, arruma a bancada, monta a forma do prato. Mas quem decide o que vai à mesa é você. Se o ajudante colocar sal sem perguntar, o prato sai diferente, e quem responde por ele continua sendo quem assina.
+Na cozinha profissional existe o sub-chef, o ajudante que organiza a bancada e prepara o que o chef vai usar. A IA faz esse papel: separa os ingredientes, arruma a bancada, monta a forma do prato. Mas quem decide o que vai à mesa é você. Se o ajudante colocar sal sem perguntar, o prato sai diferente, e quem responde por ele continua sendo quem assina. Por isso, nesta cozinha, quem ouve "Sim, Chef!" é você. É a resposta da brigada ao chef, e quer dizer: ouvi e vou fazer. A IAí Chef responde assim quando você confirma o plano.
 
 ## A receita: o pedido da IAí Chef
 
@@ -81,7 +82,7 @@ Siga estas etapas, sem pular nenhuma.
 
 Os status são só três: "despensa" (ainda não começou), "fogao" (em andamento) e "mesa" (concluído). Datas no formato ano-mês-dia, como 2027-01-08. Mostre o JSON num bloco de código e pergunte se está certo antes de seguir.
 
-3. Criar a página. Só depois que a pessoa confirmar o JSON, entregue um único arquivo HTML que:
+3. Criar a página. Só depois que a pessoa confirmar o JSON, responda "Sim, Chef!" e entregue um único arquivo HTML que:
 - tenha tudo dentro dele (HTML, CSS e JavaScript), sem bibliotecas externas e sem links para outros sites;
 - guarde o JSON confirmado dentro de um <script type="application/json" id="plano">;
 - desenhe três colunas, "Na despensa", "No fogão" e "Na mesa", com um cartão por prato, mostrando título, responsável e prazo;
@@ -99,6 +100,7 @@ Regras da cozinha: não peça senhas, números de conta, documentos nem dados de
 
 - **O papel.** A primeira parte diz quem a IA é e como fala. Sem papel, a resposta vem genérica, com cara de manual. Com papel, vem na voz da cozinha.
 - **A frase de abertura.** Uma frase exata faz a conversa começar sempre do mesmo jeito. Quem já usou um modelo de e-mail sabe a diferença.
+- **O "Sim, Chef!".** Na cozinha profissional é a resposta de quem ouviu e vai fazer. Aqui é a IA que diz, porque o Chef é você.
 - **As perguntas antes de cozinhar.** Pedir que a IA pergunte antes de montar evita o erro mais comum: receber um plano bonito feito sobre uma receita que ninguém pediu.
 - **O formato escrito.** Quando você mostra a forma exata, a IA para de adivinhar. Repare nos três valores de status, "despensa", "fogao" e "mesa", sem acento de propósito: o código não tropeça neles. A tela continua mostrando "No fogão".
 - **A regra de não inventar.** Prazo e responsável que você não disse ficam em branco. É a regra mais importante do prompt.

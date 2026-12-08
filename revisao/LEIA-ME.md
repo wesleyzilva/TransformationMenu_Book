@@ -10,7 +10,7 @@ Toda rodada revisa as mesmas quatro peças fixas e um dia:
 
 1. **Cardápio** (`capitulos/00-cardapio.md`), o sumário
 2. **Prólogo e Introdução** (`capitulos/00-prologo-e-introducao.md`)
-3. **O dia:** o capítulo e o apêndice que vem depois dele (no Sábado, também o apêndice do jejum; na Quinta, também a ficha extra "Cuide da Cabeça")
+3. **O dia:** o capítulo e o apêndice que vem depois dele (no Sábado, também a ficha extra do jejum; na Quinta, também a ficha extra "Cuide da Cabeça")
 4. **Conclusão** (`capitulos/08-conclusao-e-finais.md`), com "O Caminho" e as listas
 5. **Pós-Conclusão** (`capitulos/08c-pos-conclusao-iai-chef.md`), o pedido que dá começo à IAí Chef. Entrou em 08/12/2026, a pedido do autor, porque a IAí Chef é usada em cada capítulo
 

@@ -118,7 +118,7 @@ Todo livro com pessoas recorrentes precisa de um documento que diga quem é quem
 
 | Quem | O que o livro diz | Voz | Aparece em |
 |---|---|---|---|
-| Chef (Wesley) | 40 anos, tecnologia, pai do Heitor e do Samuel, marido da Daiana, cozinha desde Cotia | Humor com ternura, digressão, confessa o que não sabe | Todos |
+| Chef (Wesley) | 42 anos, tecnologia, pai do Heitor e do Samuel, marido da Daiana, cozinha desde Cotia | Humor com ternura, digressão, confessa o que não sabe | Todos |
 | Daiana (Dai) | Sommelier de emoções, crítica construtiva e desconstrutiva, degustadora de vinho; hoje em Pato Branco | Curta, certeira, irônica | Dedicatória, Quarta, Quinta, Sexta, Sábado, Segunda |
 | Heitor | Filho mais velho; foi ao casamento dos pais | *A definir com ele* | Dedicatória, Sexta, Sábado |
 | Samuel | Filho mais novo | *A definir com ele* | Dedicatória, Sexta, Sábado |
@@ -268,11 +268,12 @@ Para o projeto evoluir sem a gente se perder:
 | 06/12/2026 | O mantra "Coração Ensinável" deixou de ser seção ("Mantra Final") e entrou no fim de "A Sua Cozinha", na Conclusão; a nota do Domingo que o citava virou uma linha para o leitor | Pedido do autor | Feito |
 | 06/12/2026 | O prompt da IA revisora apresenta o livro como "Menu / Prompt da Transformação", que usa a cozinha e os processos ágeis como linguagem | Linha do autor para o prompt | Feito no prompt; **a decidir:** se "Prompt da Transformação" vira título, subtítulo ou nome do ecossistema |
 | 07/12/2026 | Três peças novas, a partir de um ditado do autor. (1) Prólogo, "Quando a Resistência Quase Me Venceu" (depois de "Quando Eu Tentei Pesar Deus"): a Resistência de *A Guerra da Arte*, "não sou escritor", sem certificações caras, só um cargo de coordenação em tecnologia, a "sorte incontestável de nascer no Brasil". (2) Quinta, "A Porta que Eu Não Precisava Abrir" (antes de "O Paradoxo do Sucesso"), com uma sexta provocação: a adolescência (sexo, drogas e rock and roll, sem detalhar; trocado em 08/12, antes era só o álcool), a frase que a Daiana diz há quinze anos (não precisamos abrir a porta de certas oportunidades), os quarenta e dois anos, a diretora de uma cidade de menos de dois mil habitantes, as pinhas e a professora que nunca saiu de lá, a outra mãe, cansada e ansiosa. (3) Ficha extra da Quinta, "Cuide da Cabeça" (`02c-apendice-cuide-da-cabeca.md`), sobre os olhos e a boca: metodologia "entra lixo, sai lixo", ferramenta Lista de Convidados (olhos) e Peneira (boca), ritual da nota fiscal dos olhos, sem pedra própria (a da Quinta já está no Apêndice 2; uma oitava pedra mexeria em "As Sete Pedras"). O "Para Fechar a Quinta" foi para o fim da ficha extra, e o Apêndice 2 ganhou uma ponte curta. Cardápio, Conclusão (Lista de Livros: Pressfield; versículos: Salmo 141:3 e Mateus 6:22; ditado: em boca fechada não entra mosquito), README, LEIA-ME e os sete pacotes de revisão foram atualizados | Ditado do autor; a Quinta foi a escolha dele, a Quarta era a alternativa | Feito; **[PREENCHER] em três pontos** (por que "sorte"; o que fez continuar; o que pensou na conversa com a diretora); metodologia, ferramenta, ritual, Tempo e Rende da ficha extra são sugestão a aprovar; **a confirmar:** "oportunidade" entre aspas como ironia, "consome e não é consumido" lido como "consome a gente e nunca se esgota", "mestra" lido como mestrado, pinhas, o título brasileiro de *A Guerra da Arte*, "sou desenvolvedor" no Prólogo × "cargo de coordenação" |
+| 08/12/2026 | Revisão por áudio das pontas (Prólogo, Introdução, Cardápio, Conclusão), a partir da leitura em voz alta do autor. Prólogo: as anotações de três anos, a mensagem no celular (no lugar do [PREENCHER] da volta), as leituras e a rebeldia, o casamento em sprints, o Salmo 139:6. Introdução: a carreira e o tombo, "Prompt da Transformação" e a IA em 2026, o restaurante por quilo, a brigada explicada com o "Sim, Chef!", o porquê da pedra, o jejum como ficha extra do Sábado, o livro como jantar. Conclusão: abre sem depender da Quarta, a família reunida em Pato Branco e as "pontes pequenas", "como para o Senhor" e "troque o pote" explicados, a pedra achada no capítulo e olhada na ficha, Drummond lembrado, as mãos vazias do jejum, "Para Ouvir e Fazer" com o "Sim, Chef!" no lugar da massa da lasanha, "Sobre o Autor" atualizado. Pós-Conclusão: a IAí Chef responde "Sim, Chef!" | Método de revisão escolhido pelo autor em 08/12 | Feito nos arquivos; o que é do autor, o que é sugestão e o que falta confirmar está na nota do alto de cada arquivo |
 | — | Onde estavam e estão o Heitor e o Samuel | Parecer 1, trava 1 | **Em aberto (há [PREENCHER] na Quinta e na Conclusão)** |
 | — | Por que "sorte" e o que fez você continuar (Prólogo); o que você pensou na conversa com a diretora (Quinta) | Ditado de 07/12 | **Em aberto (há [PREENCHER] no Prólogo e na Quinta)** |
 | — | Uma lembrança real do seu pai (o Domingo inteiro é andaime) | Pergunta do autor em 02/12 | **Em aberto** |
 | — | Volume de palavrão da Sexta e quem é o leitor que se aceita perder | Parecer 1 | **Em aberto** |
-| — | Explicação do "Do" no Prólogo ("Chef do que der") | Conversa de 15/11 | **Em aberto** |
+| — | Explicação do "Do" no Prólogo ("Chef do que der") | Conversa de 15/11 | **Resolvido em 08/12:** o nome é só "Chef"; "Chef do quê?" continua no Prólogo como brincadeira |
 | — | Edição Jovem (Caminho A do Parecer 2) | Parecer 2 | **Adiada:** foco adulto primeiro |
 | — | Versão da Bíblia | README | **Em aberto** |
 | — | Música por capítulo: entregar ou cortar a promessa | Parecer 1 | **Em aberto** |
@@ -368,6 +369,21 @@ Registro das respostas dadas pelo autor às perguntas da revisão por áudio. As
 | Instrução do projeto (claude.ai) | Recriada em 08/12 com as decisões acima. | Texto em `docs/instrucoes-do-projeto-colar.txt`; o autor cola em Project Instructions. |
 | Terça (tom comercial, parceria) | O autor vai fazer a leitura da Terça antes de decidir. | Pendente, na revisão da Terça. |
 | "Escrito por um engenheiro" (limite de 3 itens no fogo, Introdução) | Deixado de lado. | Nada a mudar agora. |
-| Plágio e fontes | Citar as fontes das ideias de leitura. | Regra valendo nas próximas revisões; ainda não aplicada a um trecho específico. |
+| Plágio e fontes | Citar as fontes das ideias de leitura. | Aplicado nas pontas: a Introdução promete dizer de quem é cada ideia, a Lista de Livros ganhou Rodrigo Bibo e Drummond, e a nota da Conclusão responde à dúvida do mantra. Continua valendo para cada dia. |
 | Essencialismo e minimalismo | Ficam para as próximas revisões. | Pendente. |
 | Método | Cada dia da semana é revisado e editado por áudio, com transcrição guardada na pasta. | Em uso a partir de agora. |
+
+### Pendências que saíram da leitura em voz alta (08/12/2026)
+
+Coisas que o autor disse durante a leitura das pontas e que pertencem a outro dia. Cada uma entra quando o dia for revisado.
+
+| Dia | O que ficou | Onde o autor falou |
+|---|---|---|
+| Terça | A voz "comercial" e o "dia de pensar em parcerias" soaram estranhos; o autor vive agora uma equipe nova em que as pessoas ainda cozinham sozinhas, e isso pode virar matéria do capítulo | Introdução (leitura) |
+| Sábado | O queijo ralado "precisa ser explorado"; o jejum como apêndice do Sábado: o que é, para que serve, o que faz ao organismo, e uma oração no fim, no domingo à noite | Conclusão e Introdução (leitura) |
+| Domingo | Ainda não revisado; a linha do Domingo no resumo da Conclusão fica como está até lá | Conclusão (leitura) |
+| Quarta | O capítulo estava comprido; pede revisão por áudio. A pergunta do Cardápio pode confundir com a Terça | Conclusão e Cardápio (leitura) |
+| Quinta | "A Situação Agora: O Chef de Dois Endereços" ficou desatualizada: a família está reunida em Pato Branco. A história da mudança de casa e o tema essencialismo e minimalismo estão guardados na transcrição da Conclusão | Conclusão (leitura) |
+| Conclusão | O resumo da semana é atualizado a cada dia revisado. O livro sobre genes entra em "Aceitar o que você é" depois que o autor ler | Conclusão (leitura) |
+| Prólogo | Confirmar o versículo "sobre ciência"; alinhar os números (três anos de anotações, cinco anos na bancada) | Prólogo (leitura) |
+| Domingo, Quinta e Jejum | Ditado "Quero ser como meus filhos" (08/12, 13:20), com o plano aceito pelo autor ("do resto seguir"): cada parte entra quando ele ler o dia dela. Os comentários dos filhos entram no Domingo (a correção que vem de baixo, espelho do pai que ensina sem falar), a alfinetada do jejum entra na ficha do jejum, e o apartamento com a saída do bairro entra na Quinta, no lugar de "O Chef de Dois Endereços" | `revisao/transcricoes-autor/05-ditado-quero-ser-como-meus-filhos.txt` |

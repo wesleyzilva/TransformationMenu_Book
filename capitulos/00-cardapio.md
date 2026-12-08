@@ -8,6 +8,7 @@ MANTRA (06/12/2026): a entrada "Mantra Final · Coração Ensinável" saiu; o ma
 FALTA: Dedicatória e Agradecimentos ainda estão só no rascunho original; entram aqui quando forem revisados.
 07/12/2026: o Prólogo ganhou "Quando a Resistência Quase Me Venceu" e a Quinta ganhou a ficha extra "Cuide da Cabeça" (02c, sem pedra própria: a da Quinta já está no Apêndice 2).
 08/12/2026: a Pós-Conclusão (08c, o pedido que dá começo à IAí Chef) entrou no Cardápio, a pedido do autor, porque a IAí Chef é usada em cada capítulo. SUGESTÕES MINHAS: o nome do bloco, "Para Viagem" (o pedido que o leitor leva com ele), a pergunta em itálico e o parágrafo novo de "Como ler este livro". O arquivo 08c vem depois das listas finais; se você quiser a Pós-Conclusão antes de "Sobre o Autor", me diga.
+REVISÃO POR ÁUDIO de 08/12/2026: o jejum deixou de aparecer como se fosse um capítulo ("Noite de sábado · sem prato") e virou ficha extra do Sábado, como você pediu na leitura ("a ideia é ele ser um apêndice do sábado"). A pergunta "Do que você anda se alimentando?" saiu do Cardápio junto com a entrada; ela continua no apêndice. AS PERGUNTAS DE CADA DIA, que você pediu para conferir: seis batem com o verbo do dia. A da Quarta ("Será que consigo cozinhar sozinho?") pode confundir com a Terça, que ensina a não cozinhar sozinho; uma saída é "Será que consigo começar com o que eu tenho?". Não troquei: você ainda vai reler a Quarta.
 -->
 
 # Cardápio
@@ -56,10 +57,7 @@ Apêndice 3 · A Ferramenta do Propósito
 **Capítulo 4 · Sábado: Macarronada da Mama**
 *Prato perfeito ou cozinheiro em paz?*
 Apêndice 4 · A Ferramenta do Lar Tranquilo
-
-**Noite de sábado · sem prato**
-*Do que você anda se alimentando?*
-O Jejum: de Uma Tarde a Outra Tarde
+Ficha extra · O Jejum: de Uma Tarde a Outra Tarde (da noite de sábado à noite de domingo, sem prato)
 
 **Capítulo 5 · Domingo: Lasanha**
 *Faço de novo, só que melhor?*

@@ -6,7 +6,7 @@ O LIVRO
 O QUE VOCÊ RECEBEU (5 fontes)
 1. Cardápio: o sumário do livro.
 2. Prólogo e Introdução.
-3. Sábado (Macarronada da Mama) e a noite de sábado: o capítulo 4, o Apêndice 4 (a ficha técnica do dia) e o apêndice da noite de sábado (o Jejum).
+3. Sábado (Macarronada da Mama) e a noite de sábado: o capítulo 4, o Apêndice 4 (a ficha técnica do dia) e a ficha extra do Sábado (o Jejum, da noite de sábado à noite de domingo).
 4. Conclusão: inclui "O Caminho" e as listas finais.
 5. Pós-Conclusão: o pedido (prompt) que dá começo à IAí Chef, a inteligência artificial do livro. Todo dia tem um exercício "no caderno ou com a IAí Chef"; esta fonte mostra o que ela é e como trabalha.
 

@@ -27,7 +27,7 @@ DIAS = {
     "sexta": ("01", "03", "Sexta-feira (Risoto de Cogumelos)",
               "o capítulo 3 e o Apêndice 3, a ficha técnica do dia"),
     "sabado": ("02", "04", "Sábado (Macarronada da Mama) e a noite de sábado",
-               "o capítulo 4, o Apêndice 4 (a ficha técnica do dia) e o apêndice da noite de sábado (o Jejum)"),
+               "o capítulo 4, o Apêndice 4 (a ficha técnica do dia) e a ficha extra do Sábado (o Jejum, da noite de sábado à noite de domingo)"),
     "domingo": ("03", "05", "Domingo (Lasanha)",
                 "o capítulo 5 e o Apêndice 5, a ficha técnica do dia"),
     "segunda": ("04", "06", "Segunda-feira (A Marmita)",

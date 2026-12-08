@@ -1,4 +1,5 @@
 <!--
+08/12/2026 (revisão por áudio do Cardápio e da Introdução): o título passou de "Apêndice da Noite de Sábado" para "Apêndice Extra do Sábado", porque você disse que o jejum é um apêndice do Sábado, não uma noite a mais. FICA PARA A REVISÃO DO SÁBADO, a seu pedido: explorar o que é o jejum, para que serve e o que faz ao organismo, e ligar o fim do jejum, no domingo à noite, a uma oração.
 APÊNDICE DA NOITE DE SÁBADO: O JEJUM (entre o Apêndice 4 e o Domingo). NOTAS PARA O AUTOR (apague ao finalizar)
 CRIADO em 06/12/2026, a pedido do autor: um apêndice sobre jejum, ligado ao Sábado, com um jejum que começa no sábado à noite, atravessa o domingo e termina ouvindo a Palavra no domingo à noite (24 horas se alimentando da Palavra). Na mesma conversa o autor acrescentou: para a alma, o jejum é como pedir perdão a Deus, uma conciliação; para o corpo (a "silhueta"), depois dele a gente não consegue mais comer no exagero de antes.
 VEM DO AUTOR: o horário (sábado à noite até domingo à noite), as 24 horas, a Palavra no domingo à noite, "alimentar-se da Palavra", o perdão e a conciliação, o efeito no corpo e o propósito do livro (quem vive conectado e se sente sozinho e minimizado), que aqui vira o "jejum de feed".
@@ -13,7 +14,7 @@ ANDAIME: a lasanha montada na véspera é sugestão de cozinha (funciona; confir
 TAMANHO: ~2.000 palavras, mais que os outros apêndices (930 a 1.350). Deixei assim porque ele carrega quatro coisas que você pediu (alma, corpo, Palavra, propósito) e o aviso de saúde; a rodada 02 da revisão cruzada (Sábado) tem o item "corte" para decidir.
 -->
 
-# Apêndice da Noite de Sábado
+# Apêndice Extra do Sábado
 ## O Jejum: de Uma Tarde a Outra Tarde
 
 *A ficha técnica da noite de sábado: o que está por dentro do prato vazio.*
