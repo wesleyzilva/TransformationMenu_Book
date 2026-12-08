@@ -1,14 +1,12 @@
 <!--
-NOTAS PARA REVISÃO DO AUTOR (apague ao finalizar)
-- Tom deste capítulo: COMERCIAL. Linguagem de negócios, proposta de valor, cliente, margem, entrega, parceria, com chamadas à ação. É o capítulo que mais "vende" a metodologia e o ecossistema (livro + canal + app).
-- O prato (hambúrguer smash) foi escolhido por mim, porque a Terça estava vazia no manuscrito. Troque se preferir outro (ex.: pastel de feira, coxinha).
-- Todos os números de custo e preço são ILUSTRATIVOS. Substitua por valores reais da sua praça antes de publicar.
-- A história do app Be Chef for Do ("a seis mãos") usa só o que está nos Agradecimentos. Detalhes de rotina, divisão de papéis e conflitos são sugestões minhas.
-- Eclesiastes 4:9-10 e Provérbios 27:17 na versão Almeida Revista e Atualizada. Confira.
-- REESTRUTURAÇÃO de 02/12/2026: o Apêndice 7 e a "Chamada Para a Ação" saíram deste arquivo e estão em 07b-apendice-7-companheiro.md. "Para Quem Tem Pressa" continua aqui. O capítulo termina com a passagem para o apêndice.
-- RECONSTRUÇÃO de 15/11/2026 (parecer-de-leitura.md, trava 7; publico-alvo.md): o capítulo ganhou uma CENA (seção 5: a brigada em ação, com a Dai, o Heitor e o Samuel num sábado de encontro). A cena é INVENÇÃO minha, andaime para a sua: os postos, o smash que grudou, a mostarda do Samuel, o pão frio e a frase da Dai ("nunca tinha comido isso nesta casa") precisam virar a história real; há um [PREENCHER] no começo dela. O "Resumo Executivo" saiu do topo e virou "Para Quem Tem Pressa", antes do apêndice. Das seis tabelas do corpo, ficou uma (os postos); as outras viraram listas ou uma frase. "Estudo de caso" virou "a noite em que a IAí Chef nasceu", com um [PREENCHER] para a conversa real com o Fabio e o Aziz. O app deixou de ser assumido ("no caderno ou com a IAí Chef", sem badge). O ditado "sozinho você vai rápido" agora é apresentado como ditado. O fecho aponta para a Conclusão nova ("Ainda na Ponte").
-- PREPARO PARA A RODADA 05 (06/12/2026): o parágrafo de método antes da seção 7 nomeia o Companheiro de Cozinha (metodologia) e o Quadro da Brigada com o Contrato de Cozinha (ferramenta), e leva a pedra do Apêndice 7 ("Sozinho vai rápido. Junto vai longe."). O fecho nomeia a ferramenta.
-- DECISÃO PARA O AUTOR (ditado da Terça, quatro formas): na seção 1 (linha 45), "sozinho você vai rápido; acompanhado, você vai longe". Na pedra do Apêndice 7 (linha 98) e na lista de pedras da Conclusão (linha 63), "Sozinho vai rápido. Junto vai longe.". Na ponte do Apêndice 7 (linha 140), "Sozinho você vai rápido. Acompanhado você vai longe.". Na tabela da Conclusão (linha 198), "Sozinho vai rápido; acompanhado, longe". A lista da Conclusão (linha 247) repete a forma da seção 1. Escolha uma e eu uniformizo capítulo, apêndice e Conclusão.
+REVISÃO APLICADA EM 08/12/2026 — rodada 05, RESPOSTA.md e VOLTA.md.
+Autor autorizou corrigir o parecer. Mudanças editoriais: definição de brigada, receita detalhada, desafio adaptável, relato do estágio da IAí Chef, coerência da cena, pedra e passagens.
+A cena da seção 5 usa o relato do autor nesta sessão: terça sem tanta correria, São Carlos, cozinha integrada à sala, vontade de variar o arroz e feijão, conversa e vídeos de "Tente não rir". A redação é editorial. Foram retirados os postos atribuídos à família, o pão frio, a mostarda, os diálogos e os dezoito minutos inventados. Não se afirma quem executou cada tarefa; a operação seguinte é proposta prática.
+A seção 3 também exige confirmação dos acontecimentos e da primeira entrega concreta. Não foram publicados dados das transcrições internas.
+RECEITA: medidas e sequência revisadas documentalmente. O conjunto 125 g / cerca de 16 cm / 6 mm e os tempos precisam de teste culinário; não declarar receita testada. Itens 1 e 2 parciais em VOLTA.md; pendência teste-receita no estado.
+Referência de ponto: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures ; técnica consultada: https://www.weber.com/CA/en/recipes/red-meat/classic-smash-burger/weber-2304875.html . As medidas desta versão são proposta editorial a testar, não reprodução dessa receita.
+ARA conferida: https://www.bible.com/pt/bible/1608/ECC.4.9-10.ARA e https://www.bible.com/pt/bible/1608/PRO.27.17.ARA . O corte do primeiro trecho é indicado por [...].
+História da brigada: Fundação Escoffier / BnF, https://ccfr.bnf.fr/portailccfr/ark:/16871/004b80364125 .
 -->
 
 # Capítulo 7
@@ -16,22 +14,22 @@ NOTAS PARA REVISÃO DO AUTOR (apague ao finalizar)
 
 *Ninguém monta um negócio sozinho. Nem uma vida.*
 
-> "Melhor é serem dois do que um, porque têm melhor paga do seu trabalho. Porque, se um cair, o outro levanta o seu companheiro."
-> — Eclesiastes 4:9-10
+> "Melhor é serem dois do que um, porque têm melhor paga do seu trabalho. Porque se caírem, um levanta o companheiro; [...]"
+> — Eclesiastes 4:9-10, ARA (trecho)
 
 ---
 
-## 1. O Mercado: Todo Mundo Quer Ser o Chef, Ninguém Quer Ser Brigada
+## 1. A Brigada: Quem Divide o Trabalho Com Você?
 
-Vamos falar de negócios.
+Brigada é a equipe da cozinha, com funções combinadas. O chef também faz parte dela.
 
-Se você olhar com atenção para qualquer cozinha profissional (restaurante, hotel, food truck, a barraca de pastel da feira), vai perceber uma coisa que o livro de autoajuda mediano jamais te contará: **cozinha boa não é cozinha de um herói. É cozinha de uma brigada.**
+Numa cozinha profissional, alguém cuida do molho, outro da grelha, outro do acabamento. O prato depende de essas pessoas conversarem: de pouco adianta a carne pronta se ninguém avisou quem está tostando o pão. Em casa, a equipe pode começar com você e mais uma pessoa.
 
-A palavra vem do francês, *brigade de cuisine*, e foi criada no século XIX pelo chef Auguste Escoffier. A ideia era simples e continua sendo a base de todo restaurante sério do mundo: **cada profissional é responsável por uma estação**, e a soma das estações entrega o prato. Um cuida do molho, outro da grelha, outro dos legumes, outro do acabamento. Ninguém faz tudo. Todo mundo faz bem uma coisa.
+O nome vem do francês, *brigade de cuisine*. Auguste Escoffier organizou e difundiu esse sistema de postos na cozinha profissional. Aqui vamos aproveitar a divisão de responsabilidades: **combinar quem faz o quê e ajudar quando o trabalho pedir.** Uma pessoa pode assumir mais de um posto, e os postos podem mudar.
 
 E aqui está o ponto que interessa à sua vida:
 
-> **O problema da maioria das pessoas não é falta de talento. É excesso de função.**
+> **Às vezes, o que está faltando é alguém com quem dividir as funções.**
 
 Pensa no seu dia. Você é, ao mesmo tempo:
 
@@ -44,7 +42,9 @@ Pensa no seu dia. Você é, ao mesmo tempo:
 
 Na Quarta-feira eu te fiz uma pergunta: *"Será que consigo cozinhar sozinho?"* A resposta honesta era **"sim, consegue."** Mas faltou terminar a frase:
 
-> **Como diz o ditado: sozinho você vai rápido; acompanhado, você vai longe.**
+Como diz o ditado:
+
+> **Sozinho vai rápido. Junto vai longe.**
 
 E Terça-feira é o dia de aprender a ir longe.
 
@@ -54,151 +54,112 @@ E Terça-feira é o dia de aprender a ir longe.
 
 Chegamos ao último prato da semana, e é por isso que ele é decisivo. O Menu da Transformação nunca foi uma linha reta; é um **ciclo**:
 
-- **Quarta, começar:** você atravessou a ponte e cozinhou com o que tinha.
-- **Quinta, escolher:** priorizou o essencial (menos, porém melhor).
-- **Sexta, celebrar:** preparou a recompensa e entregou como oferta.
-- **Sábado, pacificar:** cuidou do clima antes do prato.
-- **Domingo, aprimorar:** repetiu até virar maestria.
-- **Segunda, organizar:** colocou a casa em ordem.
-- **Terça, unir:** chamou companhia para ir mais longe.
+- **Quarta, começar:** atravessar a ponte e cozinhar com o que se tem.
+- **Quinta, escolher:** priorizar o essencial (menos, porém melhor).
+- **Sexta, celebrar:** preparar a recompensa e entregar como oferta.
+- **Sábado, pacificar:** cuidar do clima antes do prato.
+- **Domingo, aprimorar:** repetir e aprender com a prática.
+- **Segunda, organizar:** colocar a casa em ordem.
+- **Terça, unir:** chamar companhia para ir mais longe.
 
 Repare no desenho: **a Terça fecha o ciclo e abre a próxima Quarta.** Quando você chama alguém para cozinhar junto, a travessia da ponte deixa de ser um ato solitário de coragem e passa a ser um caminho dividido. É por isso que, na semana seguinte, atravessar a ponte é mais fácil.
 
-A parceria é o que faz a transformação **durar.**
+A parceria ajuda a transformação a **durar.** Pode ser com um amigo, alguém da família ou uma pessoa do trabalho: alguém com quem combinar uma responsabilidade e conversar depois sobre como foi.
 
 ---
 
-## 3. A Noite em Que a IAí Chef Nasceu
+## 3. A IAí Chef, a Seis Mãos
 
-Vou contar uma história de bastidores, porque este capítulo é sobre coisas que só aconteceram porque alguém não estava sozinho.
+A **IAí Chef**, a inteligência que aparece neste livro e que ainda está sendo construída, é um projeto com os meus amigos **Fabio Peixe** e **Aziz Nanico Indiano**. Três pessoas, seis mãos. [PREENCHER: conte a conversa que deu origem ao projeto — onde aconteceu, quando e o que cada um trouxe.]
 
-A **IAí Chef**, a inteligência que eu venho citando ao longo deste livro e que ainda está sendo construída, **não nasceu de um plano de negócios.** Nasceu de uma conversa de madrugada, com os meus amigos **Fabio Peixe** e **Aziz Nanico Indiano**, entre desafios e risadas. Três pessoas, seis mãos. [PREENCHER: onde foi, que horas eram, quem disse o quê. Essa cena é sua e ainda não está aqui.]
+Enquanto desenvolvemos essa ideia, quero levar três cuidados para a parceria:
 
-Se você olhasse aquela mesa de fora, veria três caras sem estrutura nenhuma: sem investidor, sem equipe, sem prazo. E, mesmo assim, **três coisas aconteceram que explicam por que o projeto saiu do papel:**
+**1. Abrir espaço para ingredientes diferentes.**
+Se os três trouxerem só a mesma ideia, podem sobrar as mesmas lacunas. Quero escutar o que cada um percebe e eu ainda não enxerguei.
 
-**1. Cada um trouxe um ingrediente diferente.**
-Nenhum de nós era igual ao outro. Isso parece um problema, mas é exatamente a vantagem de qualquer parceria. Se os três fossem iguais, teríamos três vezes a mesma ideia e as mesmas lacunas. Sendo diferentes, cada um cobria o ponto cego do outro.
+**2. Não precisar estar certo o tempo todo.**
+Uma proposta precisa poder ser questionada sem que a conversa vire uma disputa pessoal. É um combinado para renovar sempre que o ego resolver entrar na cozinha.
 
-**2. Ninguém precisava estar certo o tempo todo.**
-A gente discutia. Muito. Mas a regra silenciosa era: *"a melhor ideia ganha, não a mais barulhenta."* Isso economizou meses de ego.
+**3. Manter o objetivo maior que a vaidade.**
+O que queremos é que a IAí Chef seja útil para quem a usar. Esse objetivo precisa orientar as decisões, inclusive quando discordamos.
 
-**3. O objetivo era maior que a vaidade de cada um.**
-Ninguém queria "ser o dono do app". Queríamos que a ideia funcionasse na vida de quem usasse. Quando o propósito é maior que o ego, o trabalho flui.
+**Até aqui:** uma ideia que estamos desenvolvendo juntos. [PREENCHER: qual foi a primeira entrega concreta da IAí Chef e quando aconteceu, se já houve.]
 
-**Resultado:** um produto que nenhum de nós conseguiria fazer sozinho, com a velocidade e a qualidade que fizemos juntos.
-
-**A lição:** *parceria não é soma, é multiplicação. Um mais um, bem combinados, não dá dois: dá o que nenhum dos dois teria alcançado.*
+Ter companhia também é ter alguém para questionar a ideia antes de a gente se apaixonar demais por ela.
 
 ---
 
 ## 4. A Receita: Hambúrguer Smash a Quatro Mãos
 
-O prato de hoje é barato, rápido e perfeito para ser feito em equipe: o mesmo que você encontra na hamburgueria da esquina e na cozinha da sua casa num sábado à noite.
+O prato de hoje tem poucas etapas e permite dividir o preparo: o mesmo que você encontra na hamburgueria da esquina e na cozinha da sua casa num sábado à noite.
 
 Por que o hambúrguer? Por três motivos:
 
-1. **Cardápio enxuto vende mais.** Lembra do *Weniger, aber besser*, "menos, porém melhor", lá da Quinta? As hamburguerias que mais crescem têm poucos itens, muito bem feitos. Foco vende, e alimenta.
-2. **Divisão natural de tarefas.** Cada etapa do hambúrguer tem um dono claro. Dá para praticar a brigada em 20 minutos.
+1. **Poucos componentes facilitam o combinado.** Carne, pão, queijo e acompanhamentos dão tarefas claras para quem está começando a cozinhar junto. É o "menos, porém melhor", de Dieter Rams, que aparece na Quinta.
+2. **Divisão natural de tarefas.** Uma pessoa cuida da chapa, outra prepara o molho e os pães; vocês ajustam os postos ao tamanho da equipe.
 3. **Resultado imediato.** Em pouco tempo você tem o produto pronto na mão do "cliente" (que pode ser seu filho, seu parceiro ou você mesmo depois de um dia ruim).
 
 ### Ingredientes, e o que cada um carrega
 
-*(rende 4 hambúrgueres)*
+*(Rende 4 hambúrgueres. O tempo total varia com o aquecimento e o número de levas; os tempos abaixo são referências, e o ponto precisa ser conferido.)*
 
 - **500 g de carne moída (80% carne, 20% gordura), em 4 bolinhas de 125 g.** *O seu trabalho:* a entrega central. Sem ela, não há prato.
-- **4 pães de hambúrguer (tipo brioche).** *Como você se apresenta ao mundo.* O pão frio estraga o melhor recheio (eu aprendi, e você vai ver).
+- **4 pães de hambúrguer (tipo brioche).** *Como você se apresenta ao mundo.* O pão também merece atenção: tostar perto da montagem ajuda a servir o lanche quente.
 - **4 fatias de queijo (prato ou cheddar).** *O que une e derrete as arestas.*
 - **1 cebola pequena em fatias finas.** *O detalhe que o outro nota sem saber por quê.*
 - **4 colheres (sopa) de molho da casa.** *A sua identidade:* o que ninguém mais tem.
-- **Sal e manteiga para os pães.** *O capricho final.*
+- **1/2 colher (chá) rasa de sal fino, distribuída entre as quatro carnes.** Ajuste ao seu gosto numa próxima leva, depois de provar a carne pronta.
+- **1 colher (sopa) de manteiga, cerca de 15 g, para as faces cortadas dos quatro pães.** *O capricho final.*
 
-**Molho da casa (a sua "marca"):** 3 colheres de maionese, 1 de ketchup, 1 colher de chá de mostarda, 1 colher de picles picado e uma pitada de páprica. Misture. Pronto: um molho que ninguém mais tem, porque é **o seu.**
+**Molho da casa:** 3 colheres (sopa) de maionese, 1 colher (sopa) de ketchup, 1 colher (chá) de mostarda, 1 colher (sopa) de picles picado e uma pitada de páprica. Misture. Rende cerca de 5 colheres (sopa); use 1 colher em cada lanche e reserve o restante na geladeira. Provar e ajustar o molho também é parte do trabalho.
 
-Uma conta rápida, para quem gosta de número: o hambúrguer que custa uns R$ 9 em ingredientes sai por quase R$ 30 numa hamburgueria. A diferença não é só margem. É o valor de algo bem feito, com cuidado e em equipe. Isso vale para lanche, para atendimento e para relacionamento: **o que você investe com atenção volta multiplicado.** *(Valores ilustrativos; troque pelos da sua cidade.)*
+**Na bancada:** chapa ou frigideira de ferro, espátula metálica firme, termômetro culinário e uma frigideira separada para os pães. Para entregar os quatro lanches juntos, é preciso espaço para as quatro carnes, sem sobrepor; numa frigideira pequena, combinem servir por levas.
+
+Uma conta para quem pensa em vender: **se**, num exemplo, os ingredientes consumirem 30% do preço, os outros 70% ainda precisam pagar trabalho, energia, embalagem, impostos, perdas e demais despesas; só o que restar poderá ser lucro. Essa proporção é hipotética, não uma média de mercado. Fazer bem também é conhecer o custo e combinar como o trabalho será dividido.
 
 ---
 
-## 5. A Cena: Quatro Pessoas, Uma Chapa, Vinte Minutos
+## 5. Uma Terça na Cozinha de São Carlos
 
-Teoria é bonita. Deixa eu te contar o dia em que ela quase queimou.
+Era uma terça-feira em São Carlos. O dia não tinha sido tão corrido, mas a fome tinha chegado com uma condição: a gente queria comer alguma coisa diferente de arroz e feijão.
 
-Foi num sábado em que a gente estava, enfim, todo mundo na mesma cozinha: eu, a Dai, o Heitor e o Samuel. [PREENCHER: onde e quando foi esse encontro de verdade.] Eu tinha prometido hambúrguer e tinha planejado tudo sozinho, como sempre: a carne, o molho, os pães, a chapa. Na minha cabeça, eu era o chef, e os outros eram a plateia.
+Estávamos em casa, eu, a Daiana, o Heitor e o Samuel. A cozinha era integrada à sala, e aquele era um lugar onde gostávamos de ficar conversando e assistindo a vídeos de "Tente não rir". O nome do vídeo era uma provocação que durava pouco. Vinham os risos altos, sem muita noção, e a conversa continuava entre a cozinha e a sala.
 
-Aí a Dai olhou a bancada e fez a pergunta que ela faz quando quer derrubar um castelo com uma palavra:
+É dessa cozinha que eu lembro quando penso em companhia. Tinha fome para resolver, mas tinha também gente querendo ficar perto, falar alguma bobagem e rir junto. O encontro não precisava esperar uma ocasião especial.
 
-— "E a gente faz o quê?"
+O hambúrguer cabe numa noite assim. A carne, os pães e o molho dão pequenas tarefas que podem ser combinadas entre as pessoas que já estão ali. Quem começa não precisa assumir tudo; quem está por perto pode participar do preparo e da decisão sobre o que vai à mesa.
 
-Eu ia responder "nada, senta aí". Não respondi. Lembrei da Quarta, da pergunta inteira: *será que consigo cozinhar sozinho?* Conseguia. Mas estava prestes a fazer quatro hambúrgueres para quatro pessoas enquanto as quatro pessoas me olhavam. Eu era chef, gerente, comprador, atendente e faxineiro, e às onze da noite seria o crítico.
-
-— "Vocês fazem tudo. Eu só monto."
-
-Dois minutos de alinhamento, de pé, em volta da bancada. Objetivo: quatro hambúrgueres quentes, saindo ao mesmo tempo, em vinte minutos. O Heitor na chapa (chapeiro). O Samuel no molho e na cebola (molheiro). A Dai na expedição, que é quem serve, prova e fala a verdade (expedidor). Eu nos pães e na montagem (montador).
-
-— "Por que eu fico com o molho?" (Samuel)
-
-— "Porque sem o molho não tem hambúrguer, e ninguém vê quem fez." (eu)
-
-— "Então é o pior posto."
-
-— "É o posto do cara que segura o show. Pergunta pra qualquer cozinha."
-
-Ele pensou. Pegou a colher.
-
-O primeiro smash do Heitor grudou na chapa. Ele olhou para mim com cara de quem ia pedir para trocar de posto. Eu tive que segurar a mão para não pegar a espátula: o reflexo de quem faz tudo sozinho é tomar a tarefa de volta no primeiro erro. Em vez disso:
-
-— "Chapa mais quente. Amassa de uma vez e não mexe mais."
-
-O segundo saiu com crosta. O terceiro, perfeito. No quarto, ele já estava dando instrução para o irmão: "molho, rápido, que esse aqui tá saindo."
-
-Enquanto isso, o Samuel tinha colocado mostarda demais no molho e resolvido sozinho, com mais maionese. Ninguém pediu. Ele provou, achou forte, consertou. Eu só vi depois, e não disse nada, que é a coisa mais difícil que um pai aprende a não dizer.
-
-Aos dezoito minutos, quatro hambúrgueres saíram juntos, quentes, na mesa. A Dai, no posto dela, deu a primeira mordida, mastigou com a seriedade de um júri e fez a pergunta que fecha qualquer ciclo:
-
-— "Como ficou? O que vocês mudariam?"
-
-— "O pão tá frio." (Heitor, direto, olhando para mim)
-
-Tinha razão. Eu, o montador, o único posto que eu guardei para mim, tinha tostado os pães cedo demais. O erro do dia era meu.
-
-— "Eu mudaria o pão." (eu)
-
-— "Eu mudaria a mostarda." (Samuel, que já tinha mudado)
-
-— "Eu não mudaria nada." (Dai) "Comi um hambúrguer que quatro pessoas fizeram. Nunca tinha comido isso nesta casa."
-
-Repara no que aconteceu em vinte minutos. Um errou e aprendeu na segunda tentativa. Outro consertou sozinho o que ninguém viu. A terceira deu o retorno que ninguém queria ouvir, e o único que estava fazendo tudo sozinho uma semana antes foi exatamente quem errou. Não porque eu cozinho mal. Porque **quem faz tudo sozinho não tem quem avise que o pão esfriou.**
-
-E a frase que a Dai disse, "nunca tinha comido isso nesta casa", eu guardei. Não era sobre o hambúrguer. Era sobre uma casa em que, durante anos, um só cozinhou para todos, e os outros comeram em silêncio. A brigada não melhorou o lanche. Melhorou a mesa.
+O quadro a seguir é uma proposta para experimentar essa divisão na sua casa. Conversem antes de escolher os postos. E deixem espaço para a risada: ninguém precisa transformar a terça numa reunião de condomínio.
 
 ---
 
 ## 6. A Operação: O Quadro da Brigada em Ação
 
-Agora, a receita do que você acabou de ler. Reúna **quatro pessoas** (ou três, ou duas: em casa, quem sabe, serão os filhos, a(o) parceira(o), uma visita). Cada uma assume um **posto:**
+Agora, uma forma de dividir o preparo. Convide pelo menos **outra pessoa**: pode ser um filho, a pessoa com quem você vive, uma visita. São quatro funções, não quatro pessoas obrigatórias; combinem quem assume cada uma e quem ajuda quando necessário:
 
 | Posto | Função na cozinha | O que ele ensina na vida |
 |---|---|---|
 | **1. Chapeiro** (o da chapa quente) | Amassa as bolinhas de carne na chapa e doura | **Execução:** fazer o que precisa ser feito, agora |
 | **2. Molheiro** | Prepara o molho, fatia a cebola e os acompanhamentos | **Preparação:** o bom resultado nasce antes da ação |
 | **3. Montador** | Tosta os pães e monta o hambúrguer na ordem certa | **Qualidade:** cuidar do que o cliente realmente vê |
-| **4. Expedidor (o "caixa")** | Confere o pedido, serve, pergunta como ficou | **Relacionamento:** fechar o ciclo com feedback |
+| **4. Expedidor** | Confere o pedido, serve, pergunta como ficou | **Relacionamento:** fechar o ciclo com feedback |
 
 ### O Passo a Passo (com a linguagem de quem está operando)
 
-**Antes de tudo: o alinhamento (2 minutos).**
-Todos em volta da bancada. O objetivo é claro: *"Entregar 4 hambúrgueres quentes, no mesmo momento, em 20 minutos."* Quem faz o quê? Alguma dúvida? Sem alinhamento, a brigada vira bagunça.
+**Antes de tudo: o alinhamento (cerca de 2 minutos).**
+Todos em volta da bancada. O objetivo é preparar quatro lanches e servi-los quentes. Quem faz o quê? A chapa comporta as quatro carnes? Se couberem só uma ou duas, combinem as levas e sirvam cada uma assim que ficar pronta. O relógio ajuda a conversar; não decide se a carne está pronta.
 
 **Passo 1: Molheiro prepara o molho e fatia a cebola.**
-É a etapa "invisível", mas todo o resto depende dela. *(Lembre dos cogumelos que cresceram no escuro, lá da Sexta. Aqui, o trabalho de bastidor é o que sustenta o show.)*
+Misture o molho nas medidas da receita e corte a cebola em fatias finas; ela entra crua na montagem. Deixe os acompanhamentos separados da carne crua. É o trabalho de bastidor que permite montar o lanche na hora certa.
 
-**Passo 2: Chapeiro aquece a chapa ou frigideira de ferro em fogo alto, bem quente.**
-Coloca a bolinha de carne e **amassa com firmeza** com uma espátula, até ficar fina, de uns 8 a 10 cm. É isso que dá nome ao *smash*: a pressão faz a crosta dourada. Tempere com sal **depois** de amassar. Dois minutos de um lado.
+**Passo 2: Chapeiro aquece a chapa ou frigideira de ferro em fogo médio-alto.**
+Deixe aquecer por cerca de 5 minutos, ajustando ao fogão e ao utensílio. Mantenha as bolinhas de carne refrigeradas até usar. Coloque uma porção de 125 g e pressione logo no início com a espátula firme: procure um disco de aproximadamente 16 cm de diâmetro e 6 mm de espessura, com bordas finas. Deixe espaço entre os discos. Tempere com parte do sal depois de amassar e não volte a apertar. O contato da carne com a superfície quente ajuda a formar a crosta.
 
-**Passo 3: Chapeiro vira, coloca o queijo, e passa a bola.**
-Mais um minuto. O queijo derrete. **Aqui entra uma regra de ouro da brigada: ninguém fica parado esperando; todo mundo já está pronto para o próximo passo.**
+**Passo 3: Chapeiro vira e confere o ponto.**
+Deixe a primeira face formar crosta, cerca de 2 a 3 minutos, sem ficar mexendo. Solte-a com a espátula, vire e cozinhe a segunda face; comece a conferir depois de mais 1 a 2 minutos. São estimativas: antes de servir, a carne moída deve atingir **pelo menos 71 °C no centro**, medidos com termômetro culinário inserido pela lateral. Se ainda não atingiu, continue cozinhando; cor e tempo sozinhos não confirmam o ponto. Coloque o queijo perto do fim para derreter. Avise quem está com os pães.
 
-**Passo 4: Montador, que já tostou os pães na manteiga, monta.**
-Pão de baixo, molho, cebola, carne com queijo, mais molho, pão de cima. A ordem importa. Ele não corre; ele cuida.
+**Passo 4: Montador tosta e monta cada leva.**
+Enquanto a carne termina, espalhe a manteiga nas faces cortadas dos pães e toste-as numa frigideira separada, em fogo médio, por cerca de 1 a 2 minutos, até dourarem levemente. Faça isso perto da montagem, para o pão não esfriar enquanto espera a carne. Divida uma colher de molho entre as duas faces de cada lanche: pão de baixo, parte do molho, cebola, carne com queijo, restante do molho, pão de cima. Use prato e utensílios limpos para a carne pronta.
 
 **Passo 5: Expedidor serve na mesa e faz a pergunta que muda tudo:**
 > *"Como ficou? O que você mudaria?"*
@@ -207,9 +168,9 @@ Esse é o **feedback**. E o feedback, como todo empresário sabe, é de graça e
 
 ### Entrega: Resultados Esperados
 
-Quatro hambúrgueres. Vinte minutos. Quatro pessoas que **construíram juntas algo que cada uma, sozinha, levaria quarenta minutos e muito mais estresse para fazer.**
+Quatro hambúrgueres e tarefas compartilhadas. Talvez vocês precisem de mais tempo ou de mais levas. O que vale observar é se cada pessoa conseguiu participar, pedir ajuda e dizer o que mudaria.
 
-E o mais importante: **todo mundo comeu com a sensação de que "isso é nosso".** A Dai disse melhor: "nunca tinha comido isso nesta casa". Esse sentimento nenhum delivery entrega.
+Na conversa final, incluam quem preparou o molho e quem ajudou a organizar a bancada. O que cada pessoa percebeu? O próximo lanche pode nascer dessa conversa.
 
 ---
 
@@ -224,22 +185,22 @@ Para ser honesto, parceria também dá errado. Eu já vi, já vivi e já errei. 
 - **Papéis confusos.** "Eu achei que você ia fazer isso." *Remédio:* combinar os postos antes de acender o fogo.
 - **Ego acima do objetivo.** A discussão vira sobre quem tem razão, não sobre o que funciona. *Remédio:* voltar sempre ao objetivo comum.
 - **Falta de retorno.** O incômodo vira ressentimento. *Remédio:* um momento fixo para conversar (veja o Apêndice 7).
-- **Sobrecarga.** Um faz por três e ninguém percebe. *Remédio:* revisar a divisão toda semana. (Eu era esse um. Perguntem ao pão frio.)
+- **Sobrecarga.** Um faz por três e ninguém percebe. *Remédio:* voltar à divisão na frequência combinada e perguntar quem precisa de ajuda.
 
 A Bíblia, que entende de gente mais do que qualquer manual de gestão, já avisava:
 
-> *"Como o ferro com o ferro se afia, assim o homem afia o rosto do seu amigo."*
-> — Provérbios 27:17
+> *"Como o ferro com o ferro se afia, assim, o homem, ao seu amigo."*
+> — Provérbios 27:17, ARA
 
 Atrito produz brilho. Mas atrito sem cuidado produz faísca e incêndio. A diferença está no **respeito** e na **intenção.**
 
 ---
 
-## 8. A Semana Inteira em Retrospectiva
+## 8. A Parceria em Retrospectiva
 
 Chegou a hora de fazer o que toda boa cozinha faz no fim do serviço: **a retrospectiva.** (Quem trabalha com metodologia ágil conhece bem esse momento; aqui ele ganha tempero.)
 
-Olhe para os sete dias que você percorreu e responda:
+Olhe para o último ciclo que você viveu, mesmo que tenha começado por esta Terça. Pode ser uma refeição, uma tarefa ou uma semana. Responda:
 
 1. **O que funcionou?** (O que eu repito na próxima semana.)
 2. **O que não funcionou?** (O que eu ajusto ou abandono.)
@@ -247,7 +208,7 @@ Olhe para os sete dias que você percorreu e responda:
 4. **Quem esteve comigo?** (Quem eu preciso agradecer.)
 5. **Quem eu deveria ter chamado?** (Quem eu preciso convidar para a próxima.)
 
-**A pergunta 5 é a mais importante.** Quase sempre, quem está travado não precisa de mais esforço, precisa de mais companhia.
+**Demore um pouco na pergunta 5.** Talvez exista uma ajuda que você ainda não pediu, ou uma pessoa que precisa saber que pode participar.
 
 ---
 
@@ -266,36 +227,36 @@ Antes de agir, alinhe o corpo.
 
 ## 10. Seu Desafio Desta Terça
 
-**Meta:** cozinhar o hambúrguer smash com pelo menos **duas pessoas** nesta semana, usando o Quadro da Brigada.
+**Meta:** combinar e realizar uma tarefa com pelo menos **outra pessoa**, usando o Quadro da Brigada. Pode ser este hambúrguer, fazer arroz, lavar a louça ou organizar uma entrega de trabalho. Escolham algo que caiba na rotina de vocês.
 
 **Indicadores de sucesso:**
 
-- ✔ Papéis combinados **antes** de acender o fogo
-- ✔ Hambúrgueres entregues juntos, quentes
+- ✔ Papéis combinados **antes** de começar
+- ✔ Um resultado combinado e conferido juntos; na cozinha, o prato pronto e servido no ponto
 - ✔ Pelo menos **um feedback** dado e **um** recebido
 - ✔ Uma conversa final sobre o que repetir
 
-**Prazo:** esta semana.
+**Prazo:** uma data combinada por vocês; pode ser neste mês. Depois, escolham quando repetir.
 
-**Responsável:** você.
+**Responsáveis:** quem aceitou participar, com uma parte clara para cada pessoa.
 
 ### No caderno (ou com a IAí Chef): O Quadro da Brigada
 
-Monte o seu **Quadro da Brigada**, a lista das pessoas que tornam a sua jornada possível. Quatro linhas numa folha; a IAí Chef monta com você, quando estiver na sua mão:
+Monte o seu **Quadro da Brigada**, a lista das pessoas que tornam a sua jornada possível. Quatro linhas numa folha, uma por função; a mesma pessoa pode ocupar mais de uma. O pedido da Pós-Conclusão também ajuda a montar esse quadro: escolha a modalidade **parceria** e use apelidos para as pessoas:
 
 - **Meu Chapeiro:** quem me ajuda a executar? (Quem faz comigo, na prática?)
 - **Meu Molheiro:** quem me ajuda nos bastidores? (Quem prepara o terreno?)
 - **Meu Montador:** quem cuida da qualidade do que eu entrego? (Quem revisa, quem questiona?)
 - **Meu Expedidor:** quem me dá feedback sincero? (Quem fala o que eu preciso ouvir?)
 
-Ao lado de cada nome, uma **ação de reconhecimento** para esta semana: uma mensagem, um café, um abraço. Depois, faça a ação. O quadro só vale preenchido e cumprido.
+Ao lado de cada nome, escreva uma **ação de reconhecimento** e quando pretende realizá-la: uma mensagem, um café, um abraço. Combine também a conversa de retorno. No papel ou na página gerada pela IA, é você quem volta ao quadro e faz a ação; o pedido não envia lembretes automáticos.
 
 ---
 
 ## 11. Provocações Para a Sua Terça
 
 1. **Em quais áreas da minha vida eu estou fazendo todas as funções?** O que eu poderia dividir?
-2. **Quem é o meu "ponto cego"?** Que pessoa enxerga o que eu não enxergo?
+2. **Quem enxerga os meus pontos cegos?** Que pessoa enxerga o que eu não enxergo?
 3. **Quando foi a última vez que eu pedi ajuda** sem me sentir fraco?
 4. **Quem depende de mim e eu ainda não deleguei** por orgulho ou por medo?
 5. **Que parceria eu estou adiando** por achar que "não é hora"?
@@ -306,19 +267,18 @@ Ao lado de cada nome, uma **ação de reconhecimento** para esta semana: uma men
 
 Se você pulou direto para cá (e quem tem tempo, hoje em dia?), o capítulo em 30 segundos:
 
-| | |
-|---|---|
-| **O prato** | Hambúrguer smash: 5 ingredientes, 4 pessoas, 20 minutos |
-| **O problema** | Você está tentando fazer tudo sozinho e entregando menos do que poderia |
-| **A solução** | Dividir a cozinha: cada um no seu posto, todos no mesmo objetivo |
-| **A ferramenta** | O **Quadro da Brigada** e o **Contrato de Cozinha** (Apêndice 7) |
-| **O resultado** | Mais entrega, menos desgaste, relações mais fortes e a jornada fechando o ciclo |
-| **Tempo de leitura** | 15 minutos. Tempo de aplicação: a partir de hoje |
+**O prato:** quatro hambúrgueres, com funções divididas; o tempo depende da chapa e das levas.
 
-Agora volte e leia a cena. Ela vale os vinte minutos.
+**A pergunta:** o que você está carregando que poderia combinar com alguém?
+
+**A ferramenta:** o Quadro da Brigada e o Contrato de Cozinha, explicados no Apêndice 7.
+
+**O próximo passo:** escolher uma pessoa, uma tarefa possível e uma data. Fazer juntos e conversar depois.
+
+Se puder, volte à cena: uma cozinha integrada à sala também pode abrir espaço para dividir o trabalho.
 
 ---
 
 ## Antes de Fechar o Livro
 
-A metodologia de quem não cozinha sozinho está no Apêndice 7: **a Metodologia do Companheiro de Cozinha**, com o **Quadro da Brigada** como ferramenta. E, depois dela, me dá mais algumas páginas.
+Agora vem o **Apêndice 7**, com a Metodologia do Companheiro de Cozinha, o Quadro da Brigada e os combinados para usá-lo. Depois da ficha técnica, me acompanha até a **Conclusão, "Ainda na Ponte"**: é onde juntamos as sete pedras do caminho.

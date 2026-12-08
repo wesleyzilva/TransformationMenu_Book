@@ -10,6 +10,8 @@
 
 **Idiomas:** Português (este arquivo) · [English](README.en.md)
 
+**Para trabalhar com qualquer IA:** comece por [AGENTS.md](AGENTS.md), siga o [processo único](revisao/LEIA-ME.md) e retome o [estado atual](revisao/ESTADO.json). Para colar em outra ferramenta, use [INICIAR-AQUI.txt](revisao/INICIAR-AQUI.txt).
+
 > Este repositório guarda o manuscrito de *Menu da Transformação*. Os capítulos e apêndices ficam em [`capitulos/`](capitulos/), em ordem de leitura; os roteiros de gravação do audiobook, em [`audiobook/`](audiobook/); os pareceres e guias de trabalho, em [`docs/`](docs/); a revisão cruzada, dia a dia, em [`revisao/`](revisao/). O rascunho original, intocado, está em [`manuscrito/rascunho-original.md`](manuscrito/rascunho-original.md).
 
 ---
@@ -168,7 +170,7 @@ Um autor, sete humores. A Introdução avisa o leitor logo de início que cada d
 | **Sábado** | Mesa grande e barulhenta | Um almoço de catorze pessoas que quase explode às 12h47; marcadores de relógio; o queijo ralado |
 | **Domingo** | Mestre-artesão silencioso | Sete camadas, uma por seção; o pai que só diz "de novo"; humor seco |
 | **Segunda** | Treinador prático | 6h41, a fome das 12h40, checklists, o pote coringa, uma conversa com a IAí Chef |
-| **Terça** | De negócios, com cena | A brigada em ação numa cozinha de verdade; o "para quem tem pressa" vai para o fim |
+| **Terça** | Prática, com conversa de família | A cozinha integrada à sala em São Carlos; funções combinadas, humor e parceria |
 
 **O que nunca muda:** a espinha do capítulo, as metáforas de cozinha, a fé como fogo baixo, o convite à crítica e o carinho com o leitor.
 
@@ -181,7 +183,7 @@ Os mesmos elementos voltam ao longo dos capítulos para que o livro se leia como
 | Fio | Nasce em | Volta em |
 |---|---|---|
 | A **cebola** (camadas, lágrimas, honestidade) | Quarta | Quinta, Sexta, Domingo, Segunda |
-| **"Será que consigo cozinhar sozinho?"** | Quarta | Terça ("sozinho você vai rápido, acompanhado vai longe") |
+| **"Será que consigo cozinhar sozinho?"** | Quarta | Terça ("Sozinho vai rápido. Junto vai longe.") |
 | O **francês chato** de Cotia e o alho do vampiro | Quarta | Sexta, Domingo |
 | A **Dona Valdete**, mãe do autor | Quarta | Quinta, Sexta, Sábado, Conclusão |
 | **"Menos, porém melhor"** (*Weniger, aber besser*, de Dieter Rams) | Quinta | Sábado, Segunda, Terça |
@@ -206,7 +208,7 @@ O livro é o coração de um sistema maior:
 
 - **Livro** (impresso, e-book e audiobook, com um material de apoio de receitas e pausas)
 - **Canal do YouTube "Menu da Transformação":** demonstrações práticas, discussões aprofundadas das metodologias e muito bom humor
-- **IAí Chef:** uma inteligência artificial em construção, "a seis mãos", pelo autor e dois amigos. Ela não dá respostas: faz as perguntas certas, lembra do que o leitor escreveu e ajuda a cozinhar com o que tem na geladeira. A primeira pergunta de cada manhã é "você já bebeu água?".
+- **IAí Chef:** uma inteligência artificial em construção, "a seis mãos", pelo autor e dois amigos. A proposta é fazer perguntas e ajudar a organizar. O pedido da Pós-Conclusão já pode ser usado numa IA para tarefas ou parcerias; ele não implementa lembretes automáticos nem garante memória entre conversas.
 
 **Regra do livro:** nenhum exercício depende do app. Tudo se faz no caderno; quando a IAí Chef estiver na mão do leitor, ela faz as perguntas. Exercícios já desenhados: o Cardápio da Coragem (Quarta), o Cardápio do Essencial (Quinta), o Cardápio da Recompensa (Sexta), o Termômetro da Mesa (Sábado), o Caderno de Camadas (Domingo), o Quadro da Semana (Segunda) e o Quadro da Brigada (Terça).
 
@@ -247,10 +249,12 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 ├── audiobook/
 │   └── 01-quarta-tutu-roteiro.md   Roteiro de gravação da Quarta (takes numerados, folha de notas)
 ├── revisao/                        Revisão cruzada, um dia por vez
-│   ├── LEIA-ME.md                  O passo a passo, a IA revisora, a ordem das rodadas
+│   ├── LEIA-ME.md                  O processo único, independente da IA
 │   ├── PROMPT-REVISAO.md           O prompt único da IA revisora
 │   ├── montar-pacote.py            Monta o pacote de um dia (python revisao/montar-pacote.py sexta)
-│   └── rodada-NN-dia/              As cinco fontes de cada dia e o COLAR-NA-IA.txt (sete rodadas)
+│   ├── ESTADO.json                Rodada ativa e pendências
+│   ├── verificar.py               Confere versões e registros
+│   └── rodada-NN-dia/              Parecer, volta e versões preservadas das cinco fontes
 └── capitulos/                      Conteúdo do livro, em ordem de leitura
     ├── 00-cardapio.md              Cardápio: o sumário, com a leitura à la carte
     ├── 00-prologo-e-introducao.md  Prólogo e Introdução
@@ -292,11 +296,11 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 | Cap. 4, Sábado | Escrito. **O almoço é andaime:** espera a história real da mesa da família |
 | Cap. 5, Domingo | Escrito. **O "de novo" do pai é andaime:** espera uma lembrança real |
 | Cap. 6, Segunda | Escrito, na voz do treinador; a marmita em videochamada com a Daiana |
-| Cap. 7, Terça | Escrito, com a cena da brigada. **Dois [PREENCHER]:** a noite em que a IAí Chef nasceu e o encontro da cena |
+| Cap. 7, Terça | Corrigido a partir dos 26 apontamentos; cena de São Carlos fornecida pelo autor. Faltam teste culinário e confirmação da origem/primeira entrega da IAí Chef; ver [VOLTA](revisao/rodada-05-terca/VOLTA.md) |
 | Apêndices 1 a 7 | Escritos, em arquivo próprio, com pedra do caminho e ponte |
 | Ficha extra da Quinta ("Cuide da Cabeça") | Escrita em 07/12 a partir do ditado do autor. A metodologia (entra lixo, sai lixo), a ferramenta (Lista de Convidados e Peneira), o ritual, o Tempo e o Rende são sugestão a aprovar. Sem pedra própria |
 | Apêndice da noite de sábado (o Jejum) | Escrito em 06/12. **Um [PREENCHER]:** a primeira lembrança de jejum. O aviso de saúde pede a leitura de um médico |
-| Revisão cruzada | Rodada 01 (Sexta) montada de novo em 06/12, à noite, com o piloto da ficha técnica e o prompt revisado; aguardando a resposta da IA revisora. Em 07/12 os sete pacotes foram refeitos, porque o Prólogo e o Cardápio mudaram e a Quinta ganhou a ficha extra |
+| Revisão cruzada | A rodada ativa e as pendências ficam em [ESTADO.json](revisao/ESTADO.json). Os pacotes anteriores são preservados; qualquer IA segue o mesmo processo |
 | Conclusão, O Caminho (com o mantra no fim), Sobre o Autor | Escritos; revisados por áudio em 08/12 (a família reunida em Pato Branco, as "pontes pequenas", o "Sim, Chef!"). O mantra "Coração Ensinável" deixou de ser seção (06/12) e fecha "A Sua Cozinha". "O Caminho" pede leitura do pastor (ver nota no arquivo) |
 | Listas complementares | Receitas, provérbios e versículos, livros: escritas. Músicas: a promessa foi retirada da Introdução. Contato: a preencher |
 | Roteiro de gravação (audiobook) | Quarta pronta; os outros seguem conforme a gravação avança |
@@ -305,21 +309,17 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 
 ## Revisão cruzada, um dia por vez
 
-Para cumprir a promessa do Cardápio (cada dia se lê sozinho), o livro passa por uma revisão cruzada feita por uma IA de outra família, um dia por vez. Cada rodada junta sempre as mesmas cinco peças: o **Cardápio**, o **Prólogo e a Introdução**, **o dia** (capítulo e apêndice), a **Conclusão** e a **Pós-Conclusão** (o pedido da IAí Chef, que é usada em cada capítulo). A IA revisora não reescreve: devolve uma tabela de achados (trecho, problema, tipo, sugestão, gravidade). O autor traz a tabela para o Claude, que aplica o que for aceito nas cinco peças e registra o resto.
+Cada rodada lê cinco fontes: Cardápio, Prólogo e Introdução, capítulo com apêndice do dia, Conclusão e Pós-Conclusão. Os mesmos onze critérios valem para qualquer IA; o pedido do autor define se ela revisa ou corrige. Os números dos apontamentos são preservados e cada decisão fica na volta.
 
-- **Revisora principal:** NotebookLM, porque responde só a partir das fontes e liga cada afirmação ao trecho. Segunda opinião, opcional: ChatGPT ou Gemini.
-- **Ordem:** o ciclo, a partir da Sexta: Sexta, Sábado (com o jejum), Domingo, Segunda, Terça, Quarta, Quinta.
-- **Regra:** uma rodada por vez; as peças fixas mudam a cada volta, e a próxima rodada já sai com elas.
-- **Antes de cada rodada:** o apêndice do dia passa para o modelo da ficha técnica (metodologia, ferramenta, pedra explorada), como o piloto da Sexta, e o capítulo passa a nomear as duas.
-- **Como montar:** `python revisao/montar-pacote.py <dia>`. Passo a passo em [`revisao/LEIA-ME.md`](revisao/LEIA-ME.md).
+Siga o [processo único](revisao/LEIA-ME.md) e o [estado atual](revisao/ESTADO.json). Os comandos são `python revisao/montar-pacote.py <dia>` para criar outra versão e `python revisao/verificar.py` para conferir integridade e registros. O teste culinário e a confirmação de histórias continuam sendo verificações humanas.
 
 ---
 
 ## Pendências
 
-- **Rodar a revisão cruzada**, começando pela Sexta (rodada 01 montada em `revisao/rodada-01-sexta/`).
-- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Noite de sábado, Terça, Conclusão, Sobre o Autor): os outros livros e "rebelde como" e, na Resistência, por que "sorte" e o que fez continuar (Prólogo), o que foi o tombo (Introdução), a primeira lembrança de jejum (noite de sábado), onde estavam e estão os filhos e o que pensou na conversa com a diretora (Quinta), a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
-- **Trocar as histórias-andaime pelas reais:** o almoço do Sábado, o "de novo" do Domingo, a cena da Terça. Cada arquivo lista no cabeçalho o que é invenção.
+- **Continuar a revisão cruzada** pela rodada indicada em [ESTADO.json](revisao/ESTADO.json). Na Terça, testar a receita e confirmar a origem/primeira entrega da IAí Chef; as outras rodadas não foram encerradas por esta correção.
+- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Noite de sábado, Terça, Conclusão, Sobre o Autor): os outros livros e "rebelde como" e, na Resistência, por que "sorte" e o que fez continuar (Prólogo), o que foi o tombo (Introdução), a primeira lembrança de jejum (noite de sábado), onde estavam e estão os filhos e o que pensou na conversa com a diretora (Quinta), a origem e a primeira entrega da IAí Chef (Terça), formação e contato.
+- **Trocar as histórias-andaime pelas reais:** o almoço do Sábado e o "de novo" do Domingo. A cena de família da Terça já foi substituída pelo relato de São Carlos. Cada arquivo lista no cabeçalho o que é invenção.
 - **Nome do narrador:** decidido em 08/12: só "Chef", nunca "Chef Do" no texto. Os capítulos e o guia já estão trocados.
 - **Pedir ao pastor (ou às tias) que leia "O Caminho"**, na Conclusão, e o apêndice do jejum: as duas mensagens (justificação e caminho; jejum como pedido de perdão) foram escritas com cuidado para não soar a justificação pelas obras, e merecem um segundo olhar.
 - **Pedir a um médico de confiança que leia o aviso de saúde** do apêndice do jejum.
@@ -327,7 +327,7 @@ Para cumprir a promessa do Cardápio (cada dia se lê sozinho), o livro passa po
 - Confirmar a **versão da Bíblia** e unificar (quase tudo segue a *Almeida Revista e Atualizada*; Mateus 6:34 está em outra redação).
 - Obter autorização das pessoas reais que aparecem como personagens (esposa, filhos, pais, tias, amigos).
 - Limpar a ficha catalográfica e os campos de ISBN, que têm resíduos de LaTeX colados.
-- Trocar os números ilustrativos (custo do hambúrguer, conta da marmita) por valores reais.
+- Conferir os números ilustrativos ainda usados em outros dias, como a conta da marmita. Na Terça, a conta do hambúrguer agora é uma hipótese percentual identificada, sem promessa de lucro.
 - Simplificar as tabelas que restaram para o e-book e o audiobook.
 - Atualizar `docs/guia-de-sinergia.md` e `docs/formato-e-estrutura.md`, anteriores à reestruturação dos apêndices.
 - Apagar os comentários HTML do topo dos arquivos na versão final.

@@ -1,18 +1,14 @@
 #!/usr/bin/env python3
-"""Monta o pacote de revisão cruzada de um dia do Menu da Transformação.
+"""Exporta as cinco fontes em uma nova versão, sem regravar pacotes anteriores.
 
-Uso, na pasta do repositório:
-
-    python revisao/montar-pacote.py sexta
-
-Cria revisao/rodada-NN-<dia>/ com as cinco peças em texto, sem as notas
-para o autor (comentários HTML), e o COLAR-NA-IA.txt, que é o prompt de
-revisao/PROMPT-REVISAO.md preenchido para o dia.
-
-Se a pasta da rodada já tiver RESPOSTA.md, o script não mexe nela: as peças
-são a foto do que foi revisado. Para montar de novo assim mesmo, use --forcar.
+Uso: python revisao/montar-pacote.py <dia>. Requer Python 3.10 ou posterior.
+O processo e o estado ficam em LEIA-ME.md e ESTADO.json.
 """
 import re
+import hashlib
+import json
+import subprocess
+from datetime import datetime, timezone
 import sys
 import unicodedata
 from pathlib import Path
@@ -62,53 +58,150 @@ def peca(numero, titulo, arquivos):
     return cabecalho + "\n\n".join(limpo(a) for a in arquivos)
 
 
-def main(argumentos):
-    forcar = "--forcar" in argumentos
-    resto = [a for a in argumentos if a != "--forcar"]
-    if len(resto) != 1 or sem_acento(resto[0]) not in DIAS:
-        print("Uso: python revisao/montar-pacote.py <dia> [--forcar]")
-        print("Dias, na ordem das rodadas: " + ", ".join(DIAS))
-        return 1
 
-    chave = sem_acento(resto[0])
-    rodada, prefixo, nome, descricao = DIAS[chave]
-    destino = REVISAO / f"rodada-{rodada}-{chave}"
+def texto(caminho):
+    return caminho.read_text(encoding="utf-8")
 
-    if (destino / "RESPOSTA.md").exists() and not forcar:
-        print(f"A rodada {rodada} já tem RESPOSTA.md; nada foi alterado.")
-        print("Para montar de novo assim mesmo: acrescente --forcar.")
-        return 1
 
-    arquivos_do_dia = sorted(CAPITULOS.glob(f"{prefixo}-*.md")) + sorted(
-        p for p in CAPITULOS.glob(f"{prefixo}[a-z]-*.md")
+def resumo(conteudo):
+    normalizado = conteudo.replace("\r\n", "\n").replace("\r", "\n")
+    return hashlib.sha256(normalizado.encode("utf-8")).hexdigest()
+
+
+def json_texto(dados):
+    return json.dumps(dados, ensure_ascii=False, indent=2) + "\n"
+
+
+def seguro(base, relativo):
+    if not isinstance(relativo, str) or not relativo or Path(relativo).is_absolute():
+        raise ValueError(f"Caminho relativo inválido: {relativo!r}")
+    destino = (base / relativo).resolve()
+    if not destino.is_relative_to(base.resolve()):
+        raise ValueError(f"Caminho fora da pasta permitida: {relativo}")
+    return destino
+
+
+def ler_estado(raiz):
+    estado = json.loads(texto(raiz / "revisao/ESTADO.json"))
+    dia = estado["dia"]
+    if estado.get("versao_processo") != 1 or dia not in DIAS:
+        raise ValueError("Versão de processo ou dia inválido no estado.")
+    if estado["rodada_ativa"] != f"rodada-{DIAS[dia][0]}-{dia}":
+        raise ValueError("Dia e rodada ativa não correspondem.")
+    for campo in ("pacote_atual", "resposta", "volta"):
+        if estado.get(campo) is not None:
+            seguro(raiz / "revisao", estado[campo])
+    return estado
+
+
+def fontes(raiz, dia):
+    capitulos = raiz / "capitulos"
+    _, prefixo, nome, _ = DIAS[dia]
+    arquivos = sorted(capitulos.glob(f"{prefixo}-*.md")) + sorted(
+        capitulos.glob(f"{prefixo}[a-z]-*.md")
     )
-    if not arquivos_do_dia:
-        print(f"Nenhum arquivo encontrado para {prefixo}-*.md em capitulos/.")
-        return 1
-
-    destino.mkdir(parents=True, exist_ok=True)
-    saidas = {
-        "1-cardapio.txt": peca(1, "Cardápio (sumário)", [CAPITULOS / "00-cardapio.md"]),
-        "2-prologo-e-introducao.txt": peca(
-            2, "Prólogo e Introdução", [CAPITULOS / "00-prologo-e-introducao.md"]
-        ),
-        f"3-{chave}.txt": peca(3, nome, arquivos_do_dia),
-        "4-conclusao.txt": peca(4, "Conclusão", [CAPITULOS / "08-conclusao-e-finais.md"]),
-        "5-pos-conclusao.txt": peca(
-            5, "Pós-Conclusão (o pedido da IAí Chef)", [CAPITULOS / "08c-pos-conclusao-iai-chef.md"]
-        ),
+    if len(arquivos) < 2:
+        raise ValueError("O pacote precisa do capítulo e do apêndice do dia.")
+    return {
+        "1-cardapio.txt": ("Cardápio (sumário)", [capitulos / "00-cardapio.md"]),
+        "2-prologo-e-introducao.txt": ("Prólogo e Introdução", [capitulos / "00-prologo-e-introducao.md"]),
+        f"3-{dia}.txt": (nome, arquivos),
+        "4-conclusao.txt": ("Conclusão", [capitulos / "08-conclusao-e-finais.md"]),
+        "5-pos-conclusao.txt": ("Pós-Conclusão (o pedido da IAí Chef)", [capitulos / "08c-pos-conclusao-iai-chef.md"]),
     }
-    for nome_arquivo, texto in saidas.items():
-        (destino / nome_arquivo).write_text(texto, encoding="utf-8")
 
-    prompt = (REVISAO / "PROMPT-REVISAO.md").read_text(encoding="utf-8")
-    prompt = prompt.replace("{{DIA}}", nome).replace("{{PECA3}}", descricao)
-    (destino / "COLAR-NA-IA.txt").write_text(prompt, encoding="utf-8")
 
-    print(f"Rodada {rodada} ({nome}) montada em {destino}")
-    for nome_arquivo in list(saidas) + ["COLAR-NA-IA.txt"]:
-        print(f"  {nome_arquivo}")
-    print("Suba as cinco fontes na IA revisora e cole o COLAR-NA-IA.txt.")
+def preparar(raiz, estado, conteudo_estado):
+    """Calcula entradas e saídas antes de criar qualquer arquivo."""
+    revisao = raiz / "revisao"
+    grupos = fontes(raiz, estado["dia"])
+    entradas = {}
+    saidas = {}
+    for numero, (nome, (titulo, arquivos)) in enumerate(grupos.items(), 1):
+        for arquivo in arquivos:
+            entradas[arquivo.relative_to(raiz).as_posix()] = texto(arquivo)
+        saidas[nome] = peca(numero, titulo, arquivos)
+
+    contexto = []
+    for nome in ("AGENTS.md", "revisao/LEIA-ME.md", "docs/instrucoes-do-projeto-colar.txt"):
+        entradas[nome] = texto(raiz / nome)
+        contexto.append(f"ARQUIVO: {nome}\n\n{entradas[nome]}")
+    entradas["revisao/ESTADO.json"] = conteudo_estado
+    contexto.append("ESTADO DESTA VERSÃO\n\n" + conteudo_estado)
+    for campo in ("resposta", "volta"):
+        if estado.get(campo):
+            arquivo = seguro(revisao, estado[campo])
+            nome = arquivo.relative_to(raiz).as_posix()
+            entradas[nome] = texto(arquivo)
+            contexto.append(f"REGISTRO ANTERIOR: {nome}\n\n{entradas[nome]}")
+
+    nome_prompt = "revisao/PROMPT-REVISAO.md"
+    entradas[nome_prompt] = texto(raiz / nome_prompt)
+    _, _, dia_completo, descricao = DIAS[estado["dia"]]
+    prompt = entradas[nome_prompt].replace("{{DIA}}", dia_completo).replace("{{PECA3}}", descricao)
+    contexto.append("PEDIDO DE REVISÃO — OS MESMOS ONZE CRITÉRIOS\n\n" + prompt)
+    saidas["COLAR-NA-IA.txt"] = (
+        "MENU DA TRANSFORMAÇÃO — CONTINUIDADE ENTRE IAs\n"
+        f"Pacote: {estado['pacote_atual']}\n"
+        "As instruções e os registros abaixo acompanham as cinco fontes do livro.\n"
+        "O estado é uma fotografia desta versão; confira o estado atual ao retomar pelo repositório.\n\n"
+        + "\n\n---\n\n".join(contexto).rstrip() + "\n"
+    )
+    return entradas, saidas
+
+
+def montar(raiz, dia):
+    raiz = raiz.resolve()
+    estado = ler_estado(raiz)
+    if dia != estado["dia"]:
+        raise ValueError("O dia pedido não está ativo. Atualize ESTADO.json conforme a escolha do autor.")
+    revisao = raiz / "revisao"
+    rodada = seguro(revisao, estado["rodada_ativa"])
+    numeros = [int(p.name[7:]) for p in rodada.glob("versao-*")
+               if p.is_dir() and re.fullmatch(r"versao-\d+", p.name)]
+    legado = 1 if any(rodada.glob("*.txt")) else 0
+    numero = max([legado] + numeros) + 1
+    destino = rodada / f"versao-{numero:02d}"
+    estado["pacote_atual"] = destino.relative_to(revisao).as_posix()
+    novo_estado = json_texto(estado)
+    entradas, saidas = preparar(raiz, estado, novo_estado)
+    resultado = subprocess.run(
+        ["git", "rev-parse", "HEAD"], cwd=raiz, capture_output=True, text=True, check=False
+    )
+    base = resultado.stdout.strip() if resultado.returncode == 0 else None
+    manifesto = {
+        "versao_manifesto": 1,
+        "gerado_em": datetime.now(timezone.utc).isoformat(),
+        "dia": dia,
+        "commit_base": base,
+        "origem": "Arquivos de trabalho; os hashes abaixo identificam o conteúdo, inclusive alterações ainda não commitadas.",
+        "normalizacao": "UTF-8, quebras de linha LF",
+        "entradas": {nome: resumo(valor) for nome, valor in entradas.items()},
+        "saidas": {nome: resumo(valor) for nome, valor in saidas.items()},
+    }
+    # mkdir exclusivo e abertura em x impedem sobrescrever uma versão existente.
+    rodada.mkdir(parents=True, exist_ok=True)
+    destino.mkdir(exist_ok=False)
+    for nome, conteudo in {**saidas, "MANIFESTO.json": json_texto(manifesto)}.items():
+        with (destino / nome).open("x", encoding="utf-8", newline="\n") as arquivo:
+            arquivo.write(conteudo)
+    (revisao / "ESTADO.json").write_text(novo_estado, encoding="utf-8", newline="\n")
+    return destino
+
+
+def main(argumentos):
+    if len(argumentos) != 1 or sem_acento(argumentos[0]) not in DIAS:
+        print("Uso: python revisao/montar-pacote.py <dia>")
+        print("Cada montagem cria outra versão. --forcar não é permitido.")
+        return 1
+    try:
+        destino = montar(RAIZ, sem_acento(argumentos[0]))
+    except (OSError, ValueError, KeyError, TypeError) as erro:
+        print(f"Não foi possível montar: {erro}")
+        return 1
+    print(f"Nova versão: {destino}")
+    print("Entregue as cinco fontes e COLAR-NA-IA.txt desta pasta à IA.")
+    print("Confira com: python revisao/verificar.py")
     return 0
 
 

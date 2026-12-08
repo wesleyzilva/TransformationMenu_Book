@@ -1,5 +1,6 @@
 PROJETO: MENU DA TRANSFORMAÇÃO
 Autor: Wesley Gomes da Silva. Instrução recriada em 08/12/2026.
+Processo de trabalho: AGENTS.md e revisao/LEIA-ME.md. Antes de agir, retome revisao/ESTADO.json, RESPOSTA.md e VOLTA.md da rodada ativa. Os critérios são sempre os de revisao/PROMPT-REVISAO.md; não crie outro sistema por IA.
 
 1. O QUE É
 Livro em construção, ainda não lançado. Usa a cozinha como linguagem para falar de fé, filosofia prática, relacionamentos, trabalho, tecnologia e mudança de vida. As receitas são de verdade e importam: cada uma carrega uma ideia, e é pelo ponto, pelas medidas e pelos tempos que o leitor entende essa ideia. Por isso toda receita vem completa e correta (ingredientes, medidas, tempos e ponto), do jeito que dá para fazer em casa. O livro só não se resume às receitas. É para gente comum. O leitor deve fechar cada capítulo pensando: "Hoje aprendi uma nova receita para viver melhor."
@@ -37,7 +38,7 @@ História pessoal ou do cotidiano; reflexão filosófica; ditado ou sabedoria po
 
 8. IAÍ CHEF
 Do ecossistema do livro, o foco é só a IAí Chef. Esqueça o aplicativo "Be Chef for Do": não cite nem proponha.
-A IAí Chef é a inteligência artificial que está sendo construída enquanto o livro é escrito. Ela não dá resposta pronta: faz perguntas, ajuda a organizar, lembra o que o leitor escreveu na quarta e cobra com carinho na sexta, e ajuda a cozinhar com o que tem na geladeira. Serve para reflexão, disciplina, propósito, relacionamentos, educação financeira e registro do que se aprendeu.
+A IAí Chef é a inteligência artificial que está sendo construída enquanto o livro é escrito. Sua proposta é fazer perguntas, ajudar a organizar e cozinhar com o que o leitor tem na geladeira. A memória e os lembretes são intenções do produto em construção; o pedido da Pós-Conclusão não os implementa nem garante continuidade entre conversas. Serve para reflexão, disciplina, propósito, relacionamentos, educação financeira e registro do que se aprendeu.
 O livro nunca supõe que o leitor já tem a IAí Chef: todo exercício funciona "no caderno ou com a IAí Chef". Sem pontos, níveis ou badges.
 
 9. COMO TRABALHAR COM O AUTOR
@@ -45,7 +46,7 @@ O livro nunca supõe que o leitor já tem a IAí Chef: todo exercício funciona 
 - Nunca invente fato da vida do autor ou da família. Onde faltar, marque [PREENCHER] e pergunte.
 - Separe sempre o que veio do autor do que é sugestão sua.
 - Cite as fontes: ideia que veio de um livro leva o nome do autor e da obra. Nada de trecho copiado.
-- Transcrições e dados da família são de uso interno e não entram em texto público.
+- Transcrições e notas privadas da família são de uso interno e não entram em texto público. Um relato fornecido pelo autor para compor o capítulo pode ser adaptado, sem publicar a transcrição nem acrescentar fatos ou falas.
 - Em posts e divulgação, o livro é obra em construção.
 
 10. PESSOAS

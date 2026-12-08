@@ -1,4 +1,5 @@
 <!--
+08/12/2026 — correção da rodada 05: leitor de uma ou sete receitas acolhido; lembrança da Terça acompanha o relato de São Carlos, sem pão frio inventado; resumo do hambúrguer e pedra uniformizados. Rastreio em revisao/rodada-05-terca/VOLTA.md.
 CONCLUSÃO E PARTES FINAIS. STATUS: ESCRITO EM 15/11/2026 (parecer-de-leitura.md, seção 12)
 O Sumário prometia Conclusão, Mantra Final, Sobre o Autor e listas; nada disso existia. Aqui está um primeiro texto de cada um.
 - A Conclusão ("Ainda na Ponte") usa só o que o livro já disse de você: dois endereços, Pato Branco, a ponte da Quarta, a Terça. Nenhum fato novo. Há um [PREENCHER] para os meninos, igual ao da Quinta.
@@ -36,7 +37,7 @@ Pensei em esperar. Terminar a travessia, chegar do outro lado, e aí sim escreve
 
 E foi atravessando que eu entendi o que a semana inteira estava tentando me dizer.
 
-Na **Quarta**, aprendi que coragem não é esperar a despensa perfeita. É cortar o alho torto todo dia até a faca acertar sozinha. Na **Quinta**, minha mãe me ensinou que pouco é necessário, e que o pão fresco é o único inegociável: o resto a gente resolve com o que tem na geladeira. Na **Sexta**, descobri para quem eu cozinho, e que a diferença entre obrigação e oferta é o endereço da entrega: para quem a gente está cozinhando. No **Sábado**, vi um pote de queijo ralado salvar um almoço, e entendi que paz não é ausência de briga, é alguém disposto a protegê-la. No **Domingo**, meu pai me estendeu um prato vazio e eu finalmente entendi o que ele dizia há quarenta anos: de novo, só que melhor. Na **Segunda**, uma etiqueta numa tampa de pote me lembrou que quem decide hoje é livre amanhã. E na **Terça**, um pão frio me ensinou que quem faz tudo sozinho não tem quem avise que o pão esfriou.
+Na **Quarta**, aprendi que coragem não é esperar a despensa perfeita. É cortar o alho torto todo dia até a faca acertar sozinha. Na **Quinta**, minha mãe me ensinou que pouco é necessário, e que o pão fresco é o único inegociável: o resto a gente resolve com o que tem na geladeira. Na **Sexta**, descobri para quem eu cozinho, e que a diferença entre obrigação e oferta é o endereço da entrega: para quem a gente está cozinhando. No **Sábado**, vi um pote de queijo ralado salvar um almoço, e entendi que paz não é ausência de briga, é alguém disposto a protegê-la. No **Domingo**, meu pai me estendeu um prato vazio e eu finalmente entendi o que ele dizia há quarenta anos: de novo, só que melhor. Na **Segunda**, uma etiqueta numa tampa de pote me lembrou que quem decide hoje é livre amanhã. E na **Terça**, a cozinha integrada à sala, em São Carlos, me lembrou da companhia no meio da rotina: vontade de variar o jantar, conversa e risada. Dali vem o convite para também dividir o preparo.
 
 Sete pratos. Nenhum perfeito. Todos servidos.
 
@@ -140,7 +141,7 @@ Ouvir é ler a receita. Ninguém mata a fome lendo receita.
 
 Na cozinha profissional, quando o chef canta o pedido, a brigada responde alto: "Sim, Chef!". Não quer dizer "concordo". Quer dizer "ouvi e vou fazer". O segundo filho daquela parábola também respondeu bonito, "sim, senhor", e não foi. "Sim, Chef!" só vale quando o prato sai.
 
-Você leu sete receitas. Agora você sabe. E saber, nesta cozinha, nunca foi o ponto. A maestria não está no saber. Está no fazer.
+Talvez você tenha lido as sete receitas. Talvez tenha escolhido só a de que precisava hoje. De qualquer forma, já tem um primeiro passo para experimentar. E saber, nesta cozinha, nunca foi o ponto. A maestria não está no saber. Está no fazer.
 
 Filho, vai hoje trabalhar na vinha.
 
@@ -209,7 +210,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 | Noite de sábado | Receita do Prato Vazio (de uma tarde a outra tarde: água, a Palavra e uma mensagem de paz) | Não só de pão |
 | Domingo | Lasanha da Maestria (sete camadas, quinze minutos de descanso) | De novo, só que melhor |
 | Segunda | Marmita da Semana (cinco potes, cinco prioridades, um coringa) | Quem decide hoje é livre amanhã |
-| Terça | Hambúrguer Smash da Brigada (quatro postos, vinte minutos) | Sozinho vai rápido; acompanhado, longe |
+| Terça | Hambúrguer a Quatro Mãos (smash, quatro funções compartilhadas) | Sozinho vai rápido. Junto vai longe. |
 
 *Variações que aparecem no livro: o Bauru do Que Tem (Quinta), o Mexido à la Cozinheiro da Vida (Quarta), o Risoto do Quase (Sexta), o Almoço do Bocado Seco (Sábado) e o Tutu em Poke (Quarta).*
 
@@ -260,7 +261,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - Jejum postado é jejum quebrado (noite de sábado).
 - Melhor prevenir do que remediar (Segunda).
 - Quem decide hoje o que vai comer amanhã é livre (Segunda).
-- Sozinho você vai rápido; acompanhado, você vai longe (Terça).
+- Sozinho vai rápido. Junto vai longe. (Terça).
 - Dois ouvidos, uma boca (Apêndice 1 e Conclusão).
 - Sim, Chef! (Introdução, Conclusão e Pós-Conclusão): a resposta da brigada, que quer dizer "ouvi e vou fazer".
 - Comida parada estraga (Quarta, Dona Valdete). [CONFIRMAR: é dela?]

@@ -1,0 +1,364 @@
+MENU DA TRANSFORMAÇÃO — CONTINUIDADE ENTRE IAs
+Pacote: rodada-05-terca/versao-03
+As instruções e os registros abaixo acompanham as cinco fontes do livro.
+O estado é uma fotografia desta versão; confira o estado atual ao retomar pelo repositório.
+
+ARQUIVO: AGENTS.md
+
+# Entrada para qualquer IA
+
+Este repositório contém o manuscrito de **Menu da Transformação**, de Wesley Gomes da Silva. Trabalhe em português do Brasil. O processo pertence ao projeto, não a uma ferramenta ou modelo.
+
+Antes de revisar ou corrigir:
+
+1. Leia [`revisao/LEIA-ME.md`](revisao/LEIA-ME.md), o processo único.
+2. Leia [`revisao/ESTADO.json`](revisao/ESTADO.json), que aponta a rodada, o pacote e as pendências atuais.
+3. Leia [`docs/instrucoes-do-projeto-colar.txt`](docs/instrucoes-do-projeto-colar.txt), as regras editoriais, e os arquivos `RESPOSTA.md` e `VOLTA.md` indicados no estado.
+4. Consulte as cinco fontes da rodada e use somente os critérios de [`revisao/PROMPT-REVISAO.md`](revisao/PROMPT-REVISAO.md).
+
+O pedido do autor define a função: **revisar** produz apontamentos; **corrigir** aplica as mudanças e registra as decisões. Um pedido explícito de correção já autoriza as alterações pertinentes. Continue o trabalho existente; não crie outro sistema de notas, outra numeração de achados ou um processo por IA.
+
+Preserve os pareceres e pacotes anteriores. Use `python revisao/montar-pacote.py <dia>` para criar uma nova versão e `python revisao/verificar.py` para conferir os registros. Os scripts conferem integridade e rastreabilidade; não substituem leitura crítica, confirmação de fatos ou teste culinário.
+
+Não invente memórias, falas, resultados ou validações. Um relato dado pelo autor para compor o capítulo pode ser adaptado sem acrescentar fatos. Transcrições e notas privadas continuam fora dos pacotes públicos. Registre dúvidas e prossiga com o que não depende delas.
+
+Ao concluir, informe o que mudou, o que foi conferido, as pendências e se houve envio ao remoto. Não declare uma rodada encerrada enquanto houver pendências obrigatórias.
+
+
+---
+
+ARQUIVO: revisao/LEIA-ME.md
+
+# Processo único de revisão e correção
+
+Versão 1, consolidada em 08/12/2026 a pedido do autor. Este documento continua a revisão cruzada iniciada em 06/12; vale para qualquer IA. Os onze critérios editoriais continuam no mesmo `PROMPT-REVISAO.md`.
+
+## Onde cada informação mora
+
+| Arquivo | Responsabilidade |
+|---|---|
+| `../AGENTS.md` | Entrada para os agentes, com a ordem de leitura |
+| `LEIA-ME.md` | Este processo, único para todas as ferramentas |
+| `ESTADO.json` | Rodada ativa, etapa, pacote atual e pendências |
+| `PROMPT-REVISAO.md` | Os onze critérios e o formato do parecer |
+| `../docs/instrucoes-do-projeto-colar.txt` | Voz, verdade dos relatos e regras editoriais |
+| `rodada-NN-dia/RESPOSTA.md` | Parecer recebido, preservado com sua numeração |
+| `rodada-NN-dia/VOLTA.md` | Decisão e evidência para cada apontamento |
+| `rodada-NN-dia/versao-NN/MANIFESTO.json` | Arquivos e hashes da versão entregue à IA |
+| `../docs/guia-do-autor.md`, seção 11 | Histórico das decisões do autor |
+
+`CLAUDE.md` e `.github/copilot-instructions.md` são apenas atalhos para estas instruções. Não duplique critérios nesses arquivos. O histórico do guia explica decisões passadas; o estado atual fica em `ESTADO.json`.
+
+## As mesmas cinco fontes
+
+1. Cardápio: `capitulos/00-cardapio.md`.
+2. Prólogo e Introdução: `capitulos/00-prologo-e-introducao.md`.
+3. O capítulo e o apêndice do dia; no Sábado, também a ficha do jejum; na Quinta, também Cuide da Cabeça.
+4. Conclusão: `capitulos/08-conclusao-e-finais.md`.
+5. Pós-Conclusão: `capitulos/08c-pos-conclusao-iai-chef.md`.
+
+O leitor deve conseguir ler esse conjunto isoladamente. Cada dia tem metodologia, ferramenta e pedra do caminho; seu apêndice segue a ficha técnica. As peças fixas corrigidas passam às próximas rodadas, sem alterar os pacotes históricos.
+
+## Retomar, revisar, corrigir e conferir
+
+1. **Retomar.** Leia o estado, o parecer e a volta antes de editar. O pedido do autor define a função. “Revisar” pede apontamentos; “corrigir” autoriza aplicar as correções pertinentes e registrá-las. Essa autorização não precisa ser pedida outra vez. Quando ele pedir ambos, revise antes de corrigir.
+2. **Preparar.** Confirme o dia e as cinco fontes. Use os critérios existentes, sem criar notas, pesos, selos ou um segundo checklist editorial. Se faltar um fato, marque a dúvida; prossiga no que não depende dela. O autor pode escolher outra rodada sem declarar concluídas as anteriores.
+3. **Preservar a versão.** Execute `python revisao/montar-pacote.py terca` (ou o dia ativo). Cada execução cria uma pasta `versao-NN`, nunca regrava um pacote. O script só monta o dia indicado no estado; para trocar de dia por pedido do autor, atualize primeiro a rodada, a etapa e os caminhos no estado. Use `null` em resposta e volta enquanto esses registros ainda não existirem.
+4. **Revisar.** Entregue à IA as cinco fontes e o `COLAR-NA-IA.txt` da versão atual. Ele reúne o mesmo processo, as regras editoriais, o estado, os registros existentes e o prompt. A função revisora aponta e sugere; não reescreve sem pedido de correção.
+5. **Registrar o parecer.** Preserve o `RESPOSTA.md` recebido. Na primeira revisão, ele fica na raiz da rodada. Pareceres seguintes ficam na pasta da versão que avaliaram. Achados já existentes conservam seus números; novos achados usam números seguintes, nunca reiniciam a contagem. Um parecer de conferência deve retomar todos os números anteriores, indicando resolvido ou pendente, para que nada desapareça. Atualize o caminho `resposta` no estado quando houver novo parecer.
+6. **Aplicar.** Confira cada achado no manuscrito e corrija também seus reflexos nas peças fixas. Não transforme hipótese em lembrança, nem promessa de produto em funcionalidade entregue. Relatos fornecidos pelo autor podem compor o livro; não acrescente falas, tempos ou ações pessoais não confirmados.
+7. **Registrar a volta.** Use `Nº | Estado | Alteração ou decisão | Evidência / pendência`, com uma linha para cada número do parecer, sem renumerar. Registre também decisões relevantes no guia do autor. Atualize as pendências e a etapa em `ESTADO.json`.
+8. **Conferir.** Após as alterações e seus registros, monte uma nova versão e execute `python revisao/verificar.py`. Leia o conjunto novamente pelos mesmos onze critérios. Registre quais verificações ocorreram e quais dependem de pessoa, execução ou cozinha.
+9. **Entregar e continuar.** Informe o que mudou, onde conferir, as pendências e a situação do remoto. Envie quando autorizado pelo autor. A troca de IA não abre outra revisão do zero: a próxima começa pelo estado e pela volta.
+
+## Estados e pendências
+
+Na volta, use apenas:
+
+- `aplicado`: a correção descrita foi realizada e há evidência compatível com o alcance declarado.
+- `parcial`: parte foi corrigida, mas resta uma confirmação ou teste; registre a pendência no estado.
+- `pendente`: ainda depende de trabalho ou informação; registre a pendência no estado.
+- `nao_aplicado`: decisão explícita e justificada de não adotar a sugestão.
+
+Etapas da rodada: `preparacao`, `em_revisao`, `em_correcao`, `corrigida_com_pendencias`, `pronta_para_conferencia`, `encerrada`. Não use as duas últimas enquanto houver pendência obrigatória. Encerrar exige conferir a versão corrigida e registrar a evidência na volta; executar um script sozinho não encerra a revisão.
+
+Cada pendência tem identificador, descrição, tipo, números dos achados envolvidos (ou lista vazia se não veio do parecer) e indicação de obrigatoriedade. Ausência de resposta do autor não resolve uma pendência.
+
+## Versões preservadas e conferência técnica
+
+Os `.txt`, `COLAR-NA-IA.txt` e pareceres antigos na raiz das rodadas ficam preservados como legado. A primeira nova pasta de uma rodada com pacote legado é `versao-02`. A opção antiga `--forcar` foi retirada: corrigir gera outra versão.
+
+O manifesto registra o commit-base disponível e hashes SHA-256 das entradas e saídas, normalizados em UTF-8 com quebras LF. O conteúdo exportado vem dos arquivos de trabalho: pode incluir alterações posteriores ao commit-base. Não apresente o hash do commit como prova de que ele já contém essas alterações.
+
+`verificar.py` confere integridade dos arquivos exportados, correspondência com as fontes atuais, cobertura dos números na volta e coerência das pendências. O script não avalia qualidade literária, verdade das memórias, exatidão de uma fonte externa ou funcionamento de uma receita. Se o manuscrito ou os registros mudarem depois da montagem, gere nova versão antes de entregar.
+
+Os pacotes removem comentários HTML do manuscrito. Transcrições do autor, áudios e notas privadas não fazem parte da exportação; mantenha-os fora do repositório público ou na pasta ignorada `revisao/transcricoes-autor/`.
+
+## Como começar em outra IA
+
+Com acesso ao repositório, cole `revisao/INICIAR-AQUI.txt` e acrescente seu pedido. Sem acesso, anexe as cinco fontes indicadas pelo estado e cole o `COLAR-NA-IA.txt` da mesma versão. Não misture arquivos de versões diferentes. Nenhum modelo garante que seguirá as instruções; os registros permitem conferir o que ele fez e retomar o trabalho.
+
+A numeração das rodadas permanece: 01 Sexta, 02 Sábado, 03 Domingo, 04 Segunda, 05 Terça, 06 Quarta e 07 Quinta. A Terça está ativa por escolha do autor; isso não encerra as anteriores.
+
+
+---
+
+ARQUIVO: docs/instrucoes-do-projeto-colar.txt
+
+PROJETO: MENU DA TRANSFORMAÇÃO
+Autor: Wesley Gomes da Silva. Instrução recriada em 08/12/2026.
+Processo de trabalho: AGENTS.md e revisao/LEIA-ME.md. Antes de agir, retome revisao/ESTADO.json, RESPOSTA.md e VOLTA.md da rodada ativa. Os critérios são sempre os de revisao/PROMPT-REVISAO.md; não crie outro sistema por IA.
+
+1. O QUE É
+Livro em construção, ainda não lançado. Usa a cozinha como linguagem para falar de fé, filosofia prática, relacionamentos, trabalho, tecnologia e mudança de vida. As receitas são de verdade e importam: cada uma carrega uma ideia, e é pelo ponto, pelas medidas e pelos tempos que o leitor entende essa ideia. Por isso toda receita vem completa e correta (ingredientes, medidas, tempos e ponto), do jeito que dá para fazer em casa. O livro só não se resume às receitas. É para gente comum. O leitor deve fechar cada capítulo pensando: "Hoje aprendi uma nova receita para viver melhor."
+Responda sempre em português do Brasil.
+
+2. O NARRADOR
+O narrador é o Chef. Escreva só "Chef", nunca "Chef Do".
+Ele é humano, imperfeito, engraçado, observador e curioso. É pai, marido, profissional de tecnologia e aprendiz. Nunca fala como guru nem como coach: conta erros, histórias e perguntas. A autoridade dele é a de quem ainda está atravessando, não a de quem já chegou.
+
+3. "SIM, CHEF!"
+Na cozinha profissional, a brigada responde "Sim, Chef!" para dizer "ouvi e vou fazer". Brinque com essa resposta ao longo do livro, sem exagero:
+- o leitor é o Chef da própria cozinha, e quem responde "Sim, Chef!" a ele é a IAí Chef;
+- "Sim, Chef!" só vale quando vira prato: ouvir e fazer;
+- em casa, com humor, o narrador também responde "Sim, Chef!" a quem manda de verdade na cozinha.
+Nunca use a expressão como obediência cega ao narrador.
+
+4. PILARES
+Fé: cristã, acolhedora e prática, nunca imposta nem condenatória. Versículos na ARA (Almeida Revista e Atualizada), sempre conferidos na fonte, nunca citados de memória. Os métodos organizam as mãos do leitor; não medem Deus.
+Filosofia aplicada: estoicismo, virtudes, responsabilidade pessoal, escolhas, perseverança e gratidão, sempre em exemplo do dia a dia.
+Cozinha como linguagem: a vida é uma cozinha, os problemas são ingredientes, as decisões são receitas, os hábitos são o fogo e os resultados são pratos servidos. Use ingredientes, temperos, panelas, fogão e banquetes para explicar.
+Tecnologia e gestão: Scrum, Kanban, Agile, OKR, PDCA, Kaizen, gestão visual, product thinking e melhoria contínua, cada termo explicado em palavras simples na primeira vez. Metodologia é o porquê, framework é o passo a passo, ferramenta é o utensílio do dia.
+
+5. TOM DE VOZ
+Conversa entre amigos na cozinha, com café passado na hora. Humor leve, reflexão, histórias pessoais e de família, ditados populares brasileiros, interior, almoço de domingo, sabedoria dos pais, aprendizado pelo erro. Frases curtas e concretas.
+
+6. ESTRUTURA DO LIVRO
+Cardápio, Prólogo, Introdução, sete dias e Conclusão. A semana começa na quarta e termina na terça:
+Quarta, Tutu à Mineira (começar). Quinta, Bauru de Frango (escolher). Sexta, Risoto de Cogumelos (celebrar). Sábado, Macarronada da Mama (pacificar). Domingo, Lasanha (aprimorar). Segunda, a Marmita (organizar). Terça, Hambúrguer a Quatro Mãos (unir).
+Cada dia tem duas partes: o capítulo, servido como um prato, e o apêndice logo depois dele, a ficha técnica do dia (metodologia, ferramenta, ritual e a pedra do caminho, que é uma frase curta). Há duas fichas extras, sem pedra: "Cuide da Cabeça" (Quinta) e o jejum (noite de sábado).
+As pedras são sete: Bebe água. Começa com o que tem. / Pouco é necessário. / Como para o Senhor. / Paz antes do prato. / De novo, só que melhor. / O mal vem sozinho. O bem, você busca. / Sozinho vai rápido. Junto vai longe.
+A volta ("Saiu do caminho? Volta. O caminho é a volta.") é o fecho das sete. Não existe oitava pedra.
+
+7. ESPINHA DE UM CAPÍTULO NOVO
+História pessoal ou do cotidiano; reflexão filosófica; ditado ou sabedoria popular; referência bíblica; metáfora culinária; ferramenta prática; exercício de reflexão; desafio para o leitor; "no caderno ou com a IAí Chef".
+
+8. IAÍ CHEF
+Do ecossistema do livro, o foco é só a IAí Chef. Esqueça o aplicativo "Be Chef for Do": não cite nem proponha.
+A IAí Chef é a inteligência artificial que está sendo construída enquanto o livro é escrito. Sua proposta é fazer perguntas, ajudar a organizar e cozinhar com o que o leitor tem na geladeira. A memória e os lembretes são intenções do produto em construção; o pedido da Pós-Conclusão não os implementa nem garante continuidade entre conversas. Serve para reflexão, disciplina, propósito, relacionamentos, educação financeira e registro do que se aprendeu.
+O livro nunca supõe que o leitor já tem a IAí Chef: todo exercício funciona "no caderno ou com a IAí Chef". Sem pontos, níveis ou badges.
+
+9. COMO TRABALHAR COM O AUTOR
+- O autor revisa por áudio: lê um dia em voz alta, comenta, e manda a transcrição. A transcrição tem erros de reconhecimento de voz: interprete pelo contexto e avise quando a leitura for duvidosa. O que ele disser que ainda não leu fica pendente.
+- Nunca invente fato da vida do autor ou da família. Onde faltar, marque [PREENCHER] e pergunte.
+- Separe sempre o que veio do autor do que é sugestão sua.
+- Cite as fontes: ideia que veio de um livro leva o nome do autor e da obra. Nada de trecho copiado.
+- Transcrições e notas privadas da família são de uso interno e não entram em texto público. Um relato fornecido pelo autor para compor o capítulo pode ser adaptado, sem publicar a transcrição nem acrescentar fatos ou falas.
+- Em posts e divulgação, o livro é obra em construção.
+
+10. PESSOAS
+Daiana, a esposa (a Dai). Heitor e Samuel, os filhos. Dona Valdete, a mãe. Seu Francisco, o pai. Fabio Peixe, amigo. A travessia do livro é real: a mudança da família de São Carlos (SP) para Pato Branco (PR).
+
+11. O QUE EVITAR
+Tom de coach. Frase motivacional vazia. Promessa de sucesso fácil ou fórmula mágica. Linguagem religiosa pesada ou condenatória. Jargão técnico sem explicação. Manual corporativo, texto acadêmico, texto frio ou genérico.
+
+
+---
+
+ESTADO DESTA VERSÃO
+
+{
+  "versao_processo": 1,
+  "rodada_ativa": "rodada-05-terca",
+  "dia": "terca",
+  "etapa": "corrigida_com_pendencias",
+  "pacote_atual": "rodada-05-terca/versao-03",
+  "resposta": "rodada-05-terca/RESPOSTA.md",
+  "volta": "rodada-05-terca/VOLTA.md",
+  "base_do_parecer": "1546eb9e7757143fcbe7ff2706b8d94c03fb8857",
+  "escolha_do_autor": "Retomar a Terça e padronizar a continuidade entre IAs. Isso não declara encerradas as outras rodadas.",
+  "pendencias": [
+    {
+      "id": "teste-receita",
+      "itens": [
+        1,
+        2
+      ],
+      "tipo": "teste_culinario",
+      "descricao": "Testar os quatro discos de 125 g: registrar diâmetro, espessura, equipamento, calor, tempo por face e por leva, temperatura no centro e sincronização do pão. Ajustar a receita com o resultado.",
+      "obrigatoria": true
+    },
+    {
+      "id": "origem-iai-chef",
+      "itens": [],
+      "tipo": "relato_autor",
+      "descricao": "Confirmar a história de origem da IAí Chef na seção 3 da Terça: conversa inicial, cronologia e primeira entrega concreta, se houve. Os marcadores PREENCHER permanecem.",
+      "obrigatoria": true
+    }
+  ]
+}
+
+
+---
+
+REGISTRO ANTERIOR: revisao/rodada-05-terca/RESPOSTA.md
+
+| Nº | Fonte (1 a 5) | Trecho | Problema | Tipo | Sugestão | Gravidade |
+|---|---|---|---|---|---|---|
+| 1 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L198) | "Mais um minuto." | Na operação (§6), o ponto da carne depende apenas de dois minutos de um lado e um do outro; não há verificação interna. Tempo e crosta não bastam para confirmar o cozimento de carne moída. | receita | Trate os minutos como estimativa e inclua a conferência de 71 °C no centro com termômetro, conforme a [orientação para carne moída](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Valide a receita com a espessura e a frigideira propostas. | alta |
+| 2 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L195) | "até ficar fina, de uns 8 a 10 cm" | A medida não informa se é diâmetro ou espessura; combinada com porções de 125 g, deixa duvidoso o resultado descrito como smash fino. A revisão documental não resolve essa dúvida de execução. | receita | Especifique diâmetro e espessura e teste a combinação de peso, tamanho e tempo. Ajuste a receita pelos resultados desse teste, preservando o rendimento de quatro lanches. | média |
+| 3 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L200) | "Montador, que já tostou os pães na manteiga, monta." | A receita não corrige operacionalmente o erro que sustenta a cena: o pão foi tostado cedo demais. Também permite frigideira sem explicar como terminar quatro carnes juntas ou lidar com levas. | receita | Indique quando tostar os pães, perto da montagem, e qual espaço de chapa é necessário. Para frigideira pequena, explique o serviço por levas e adapte a meta de simultaneidade. | média |
+| 4 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L115) | "3 colheres de maionese, 1 de ketchup" | As colheres de maionese, ketchup e picles não têm unidade; a manteiga e o sal também não têm quantidade ou indicação de ajuste. Isso enfraquece a promessa de receita com medidas completas da Introdução. | receita | Informe se são colheres de sopa e indique a quantidade de manteiga e como ajustar o sal. Diferencie o rendimento do molho da porção usada nos quatro lanches. | média |
+| 5 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L19) | "Porque, se um cair, o outro levanta o seu companheiro." | A redação é repetida na epígrafe do apêndice, mas não corresponde à ARA indicada nas notas e na lista final. A [ARA consultada](https://www.bible.com/pt/bible/1608/ECC.4.9-10.ARA) traz outra construção no versículo 10. | versículo | Confira e substitua as duas ocorrências pela redação da tradução escolhida. Se citar só parte do versículo, sinalize a omissão. | média |
+| 6 | [3 apêndice](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07b-apendice-7-companheiro.md#L49) | "assim o homem afia o rosto do seu amigo." | O mesmo trecho aparece no capítulo; a [ARA de Provérbios 27:17](https://www.bible.com/pt/bible/1608/PRO.27.17.ARA) não contém a expressão sobre o rosto. A referência está correta, mas a redação não é a tradução declarada. | versículo | Uniformize capítulo e apêndice com a ARA conferida ou identifique a versão efetivamente usada. Mantenha a lista final consistente com essa escolha. | média |
+| 7 | [5](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/08c-pos-conclusao-iai-chef.md#L88) | "desenhe três colunas" | O pedido final gera tarefas em despensa/fogão/mesa; não coleta os quatro postos, as ações de reconhecimento ou o Contrato de Cozinha prometidos na terça. O leitor que seguir somente esse pedido não obtém o Quadro da Brigada descrito na fonte 3. | ia | Inclua uma modalidade de parceria que pergunte pelos postos, combinados e reconhecimento e os represente na saída. Separe a ajuda disponível por esse pedido dos lembretes futuros do produto, que o prompt atual não implementa. | alta |
+| 8 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L269) | "cozinhar o hambúrguer smash com pelo menos duas pessoas nesta semana" | O desafio fixa prato e semana, enquanto Introdução e Conclusão autorizam substituir receitas e avançar no próprio ritmo. O fecho do apêndice já admite qualquer prato, mas mantém a exigência semanal. | regra | Peça uma tarefa compartilhada com pelo menos outra pessoa, escolhendo prato e data que caibam na rotina. Mantenha combinar papéis, fazer juntos e conversar depois como critérios, também no fecho do apêndice. | alta |
+| 9 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L242) | "Olhe para os sete dias que você percorreu" | A retrospectiva pressupõe que o leitor leu ou praticou todos os dias, contrariando a leitura à la carte. A Conclusão repete essa suposição em «Você leu sete receitas». | isolada | Use «Olhe para o último ciclo que você viveu, mesmo que tenha começado por esta terça». Na Conclusão, acolha também quem leu apenas uma receita. | média |
+| 10 | [3 apêndice](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07b-apendice-7-companheiro.md#L90) | "sentem à mesa e comam juntos. Sem tela." | O ritual exige presença física e associa não comer junto a esfriar a parceria, embora se destine também a relações profissionais. Não oferece uma forma de participação a quem trabalha ou vive à distância. | método | Permita um encontro por chamada quando houver distância, com atenção compartilhada e sem outras distrações. Preserve a refeição como possibilidade de encontro, sem torná-la condição para uma parceria funcionar. | média |
+| 11 | [3 apêndice](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07b-apendice-7-companheiro.md#L41) | "Na vida de duas ou mais pessoas, ela vira cinco princípios" | O apêndice apresenta a brigada e cinco princípios próprios, mas não explica sua relação com equipes ágeis, prometida na Introdução. A equivalência entre postos de cozinha e equipe multifuncional fica apenas sugerida. | método | Apresente o Companheiro de Cozinha como adaptação autoral e explique como habilidades complementares, autonomia e retrospectiva ajudam a parceria. Apoie essa ligação no [Guia do Scrum](https://scrumguides.org/scrum-guide.html), sem tratar postos fixos ou hierarquia de cozinha como regras do Scrum. | média |
+| 12 | [3 apêndice](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07b-apendice-7-companheiro.md#L113) | "A IAí Chef vai lembrar você das quatro pessoas" | O capítulo permite duas, três ou quatro pessoas, mas o apêndice passa a pressupor quatro pessoas distintas. Quatro funções podem ser distribuídas entre menos participantes. | método | Diga que são quatro funções e que uma pessoa pode assumir mais de uma, por acordo. Use «pessoas e combinados» no lugar de «quatro pessoas». | média |
+| 13 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L88) | "um produto que nenhum de nós conseguiria fazer sozinho" | Dúvida de estágio: a mesma seção diz que a IAí Chef ainda está sendo construída, mas o resultado é narrado como produto já realizado, com qualidade e velocidade comprovadas. A Pós-Conclusão também a apresenta em construção. | fato | Nomeie o que de fato já existia naquele momento, como ideia, plano ou protótipo, se confirmado pelo autor. Evite atribuir resultado final ao que ainda está sendo desenvolvido. | média |
+| 14 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L117) | "o hambúrguer que custa uns R$ 9 em ingredientes" | A diferença entre ingredientes e preço de venda é ligada a valor e margem sem explicar os demais custos. O aviso de valores ilustrativos não resolve a possível leitura de que quase toda a diferença vira lucro. | fato | Use uma hipótese percentual explícita: se os ingredientes representam 30% do preço, os outros 70% ainda precisam cobrir os demais custos e eventual lucro. Não apresente essa proporção como média de mercado. | média |
+| 15 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L210) | "cada uma, sozinha, levaria quarenta minutos" | A comparação afirma um tempo individual sem medição apresentada e sugere ganho garantido de produtividade. Isso enfraquece o relato de aprendizagem pelo erro e transforma uma experiência em promessa. | voz | Retire a comparação de quarenta minutos ou identifique uma medição real. Concentre o resultado no que a cena mostra: divisão de tarefas, aprendizado e conversa. | média |
+| 16 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L100) | "As hamburguerias que mais crescem têm poucos itens, muito bem feitos." | É uma afirmação de mercado sem fonte, diferente da defesa de foco que o exemplo precisa sustentar. A simplicidade do cardápio, sozinha, não demonstra crescimento comercial. | fato | Troque a alegação de crescimento por uma vantagem concreta da receita: poucos componentes facilitam combinar o trabalho. Se quiser manter a comparação de mercado, apresente evidência específica. | média |
+| 17 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L169) | "A terceira deu o retorno que ninguém queria ouvir" | O texto atribui à terceira participante, Dai, a crítica difícil, mas quem aponta o pão frio é Heitor. Dai pede a avaliação e depois valoriza a experiência coletiva. | fato | Atribua a crítica ao Heitor e à Dai a abertura da conversa. Preserve os papéis distintos dos dois no aprendizado da cena. | média |
+| 18 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L131) | "enquanto as quatro pessoas me olhavam" | A cena tem quatro pessoas ao todo, incluindo o narrador, portanto apenas três poderiam observá-lo. A frase cria um quinto participante involuntário. | fato | Troque «quatro pessoas» por «os outros três». | baixa |
+| 19 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L30) | "A palavra vem do francês, brigade de cuisine, e foi criada" | A frase atribui a Escoffier a criação da palavra; a documentação da [Fundação Escoffier, no catálogo da BnF](https://ccfr.bnf.fr/portailccfr/ark:/16871/004b80364125), sustenta o desenvolvimento do conceito e a organização da cozinha, não essa invenção lexical. A universalização a todo restaurante sério também excede a fonte. | fato | Atribua a Escoffier a organização e difusão do sistema de brigada. Substitua a afirmação universal por uma descrição do modelo de divisão de responsabilidades. | média |
+| 20 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L24) | "Todo Mundo Quer Ser o Chef, Ninguém Quer Ser Brigada" | A abertura usa o termo antes de explicá-lo e contrapõe chef e brigada sem esclarecer que o chef integra a equipe. A Introdução já apresenta o conceito, mas o capítulo pode reapresentá-lo em uma linha. | isolada | Acrescente: «Brigada é a equipe da cozinha, com funções combinadas; o chef também faz parte dela». Ajuste a chamada para concentrar a crítica em querer comandar sem compartilhar o trabalho. | baixa |
+| 21 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L311) | "Hambúrguer smash: 5 ingredientes, 4 pessoas, 20 minutos" | A receita lista sete componentes principais quando sal e manteiga são contados separadamente, além dos componentes do molho. O resumo também transforma o exemplo de quatro participantes em requisito aparente. | receita | Use «quatro hambúrgueres, funções divididas e tempo estimado de preparo». Informe o tempo após validar a receita. | baixa |
+| 22 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L298) | "Quem é o meu "ponto cego"?" | A pergunta identifica uma pessoa como o problema, enquanto a explicação seguinte quer encontrar quem percebe aquilo que o narrador não vê. | voz | Use «Quem enxerga os meus pontos cegos?». | baixa |
+| 23 | [4](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/08-conclusao-e-finais.md#L212) | "Sozinho vai rápido; acompanhado, longe" | A pedra tem formulações diferentes na lista de receitas, na lista de ditados, no capítulo e no fecho do apêndice. O significado se mantém, mas a frase que deve funcionar como marca de memória varia. | conclusão | Uniformize as ocorrências que funcionam como pedra para «Sozinho vai rápido. Junto vai longe.». Preserve variações somente quando forem fala ou comentário, sem apresentá-las como a fórmula da pedra. | baixa |
+| 24 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L192) | "Lembre dos cogumelos que cresceram no escuro, lá da Sexta." | O parêntese chama uma imagem de outro capítulo que não é necessária para entender a preparação do molho. A frase seguinte já explica o trabalho de bastidor. | corte | Corte o parêntese dos cogumelos e mantenha a explicação concreta sobre preparar o molho. | baixa |
+| 25 | [3 apêndice](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07b-apendice-7-companheiro.md#L52) | "Atrito produz brilho. Mas atrito sem cuidado produz faísca e incêndio." | O parágrafo repete literalmente o capítulo, depois do mesmo versículo, sem acrescentar procedimento à ficha técnica. | corte | Corte essa repetição e use o espaço para um exemplo breve de como discordar sem tomar a tarefa de volta. | baixa |
+| 26 | [3 capítulo](https://github.com/wesleyzilva/TransformationMenu_Book/blob/1546eb9e7757143fcbe7ff2706b8d94c03fb8857/capitulos/07-terca-hamburguer.md#L324) | "E, depois dela, me dá mais algumas páginas." | O pronome pode retomar metodologia ou ferramenta, embora a passagem pretendida seja do apêndice para a Conclusão. O destino fica pouco claro no fechamento do capítulo. | isolada | Nomeie a sequência: depois do Apêndice 7, vem a Conclusão, «Ainda na Ponte». Mantenha o convite pessoal do Chef em torno dessa orientação. | baixa |
+
+1. **O que já funciona para quem lê só este dia:** o prato demonstra divisão de tarefas, o narrador admite seu erro, a pergunta da Quarta reaparece explicada, e metodologia, ferramenta e pedra estão nomeadas; o exercício funciona em papel e fecha o ciclo da parceria.
+2. **As três mudanças mais importantes, em ordem:** completar e validar a receita; tornar o desafio acessível a diferentes pratos, ritmos e formas de encontro; alinhar o Quadro da Brigada ao pedido final da IAí Chef.
+3. **Uma pergunta para o autor:** qual episódio real com Daiana, Heitor e Samuel você quer usar como centro da terça, e o que cada um efetivamente fez ou disse nele?
+
+
+---
+
+REGISTRO ANTERIOR: revisao/rodada-05-terca/VOLTA.md
+
+# Volta da rodada 05 — Terça
+
+Correção de 08/12/2026, solicitada pelo autor. Parecer preservado: [RESPOSTA.md](RESPOSTA.md), 26 apontamentos. Resultado: **24 aplicados e 2 parciais**. A rodada permanece `corrigida_com_pendencias`; não é liberação para publicar.
+
+O parecer cita o manuscrito do commit `1546eb9e7757143fcbe7ff2706b8d94c03fb8857` e foi enviado no commit `b8ff4b67181dee89b00241c504302c974a382603`. Os `.txt` legados da raiz desta rodada não reproduzem integralmente aquela versão; foram preservados, sem serem usados para apagar ou reinterpretar as evidências do parecer. O pacote corrigido vigente é sempre o indicado em [ESTADO.json](../ESTADO.json). A `versao-02` registra a primeira montagem desta correção; a seguinte ajusta o término do arquivo de instruções e este registro, preservando a primeira.
+
+## Base autoral e limites
+
+O autor forneceu a lembrança para substituir a cena: uma terça sem tanta correria em São Carlos, vontade de comer algo diferente de arroz e feijão, cozinha integrada à sala, conversa e vídeos de “Tente não rir”, com risos altos. Esse relato sustenta a seção 5. A redação é editorial; não se afirmou que houve preparo de hambúrguer, nem quem assumiu cada posto. Foram retirados os diálogos, o pão frio, a mostarda, os dezoito minutos e as atribuições pessoais inventadas. A operação da receita aparece como proposta ao leitor.
+
+Na seção 3, a origem detalhada da IAí Chef e sua primeira entrega continuam com marcadores para o autor. Os três cuidados da parceria passaram a intenções, sem inventar o comportamento dos amigos. A IAí Chef segue em construção.
+
+Neste registro, `aplicado` confirma a alteração descrita, com o alcance da evidência informado. Não significa que houve teste culinário, lançamento de produto ou validação de todas as memórias do livro.
+
+Textos: [capítulo da Terça](../../capitulos/07-terca-hamburguer.md), [Apêndice 7](../../capitulos/07b-apendice-7-companheiro.md), [Introdução](../../capitulos/00-prologo-e-introducao.md), [Conclusão](../../capitulos/08-conclusao-e-finais.md) e [pedido da IAí Chef](../../capitulos/08c-pos-conclusao-iai-chef.md).
+
+## Decisão por apontamento
+
+| Nº | Estado | Alteração ou decisão | Evidência / pendência |
+|---|---|---|---|
+| 1 | parcial | Carne moída com conferência de pelo menos 71 °C no centro, termômetro pela lateral e tempos tratados como estimativas. | Capítulo, §6, passo 3; orientação FoodSafety.gov. Falta o teste culinário da receita completa: `teste-receita`. |
+| 2 | parcial | Peso, diâmetro e espessura separados: quatro porções de 125 g; proposta de cerca de 16 cm e 6 mm. | Capítulo, §§4 e 6. Dimensões e tempos são proposta editorial, ainda sem ensaio: `teste-receita`. |
+| 3 | aplicado | Pães tostados em frigideira separada perto da montagem; espaço para quatro carnes ou serviço por levas. | Capítulo, bancada e §6, alinhamento e passo 4. Sequência textual explícita; execução culinária ainda abrangida pelos itens 1 e 2. |
+| 4 | aplicado | Unidades das colheres, sal e manteiga informados; rendimento do molho separado da porção usada. | Capítulo, §4: cerca de cinco colheres de molho, quatro usadas, restante refrigerado. Conferência das medidas escritas. |
+| 5 | aplicado | Eclesiastes 4:9-10 conferido na ARA, com omissão marcada; apêndice remete ao trecho e explica a ideia. | Epígrafe do capítulo e abertura do apêndice; fonte ARA abaixo. A explicação não é apresentada como citação literal. |
+| 6 | aplicado | Provérbios 27:17 na ARA; retirada a expressão sobre o rosto. | Capítulo, §7; apêndice usa referência e exemplo prático. Lista final mantém a mesma referência. |
+| 7 | aplicado | Pedido final com modalidade parceria, quatro funções, reconhecimento com data e contrato; saída visual contempla esses dados. | Pós-Conclusão, etapas 1–5. Três estruturas JSON analisadas; sem alegar execução do produto ou lembretes automáticos. |
+| 8 | aplicado | Desafio aceita outra tarefa, outra pessoa e data combinada. | Capítulo, §10, e apêndice, Para Fechar a Terça. Hambúrguer e semana deixaram de ser exigências. |
+| 9 | aplicado | Retrospectiva aceita qualquer ciclo, inclusive quem começa pela Terça; resumo da semana descreve possibilidades. | Capítulo, §§2 e 8; Conclusão acolhe quem leu uma ou sete receitas. |
+| 10 | aplicado | Ritual aceita café, refeição ou chamada à distância, com atenção compartilhada. | Apêndice, O ritual. Comer junto deixou de ser condição para a parceria funcionar. |
+| 11 | aplicado | Companheiro de Cozinha identificado como adaptação autoral; explicadas habilidades complementares, autonomia e retrospectiva. | Apêndice, A metodologia, com referência ao Guia do Scrum; Introdução ajustada. Postos não apresentados como regras ou hierarquia do Scrum. |
+| 12 | aplicado | Quatro funções podem ser distribuídas entre menos pessoas, com acúmulo combinado. | Capítulo, §§6 e 10; apêndice, ferramenta e caderno; pedido final com postos, sem exigir quatro nomes distintos. |
+| 13 | aplicado | Resultado descrito como ideia em desenvolvimento, sem qualidade ou velocidade de produto final comprovadas. | Capítulo, §3; primeira entrega concreta segue PREENCHER e pendência `origem-iai-chef`. A promessa indevida foi retirada. |
+| 14 | aplicado | Conta percentual explicitamente hipotética; demais custos separados de eventual lucro. | Capítulo, §4. A proporção não é apresentada como média de mercado. |
+| 15 | aplicado | Comparação de quarenta minutos e resultado cronometrado inventado retirados. | Capítulo, §§5 e 6. A proposta observa participação e conversa, sem prometer ganho de produtividade. |
+| 16 | aplicado | Alegação de crescimento das hamburguerias substituída por vantagem concreta de organizar poucos componentes. | Capítulo, §4, motivo 1; nenhuma estatística comercial alegada. |
+| 17 | aplicado | Cena reconstruída substituída pelo relato do autor; retirada a atribuição de crítica à Dai ou ao Heitor. | Capítulo, §5. Não se transferiu uma fala inventada de um personagem para outro. |
+| 18 | aplicado | Retirada a frase que criava um quinto participante; contexto apresenta narrador, Daiana, Heitor e Samuel. | Capítulo, §5, sem atribuir ações individuais de preparo. |
+| 19 | aplicado | Escoffier associado à organização e difusão do sistema, sem invenção lexical ou universalização aos restaurantes. | Capítulo, §1; documentação Fundação Escoffier/BnF abaixo. |
+| 20 | aplicado | Brigada definida na primeira linha; chef incluído na equipe; chamada centrada em dividir o trabalho. | Capítulo, §1. |
+| 21 | aplicado | Resumo informa quatro hambúrgueres e funções compartilhadas; retirados cinco ingredientes, quatro pessoas obrigatórias e vinte minutos. | Capítulo, Para Quem Tem Pressa; lista de receitas da Conclusão. Tempo total permanece dependente das levas e do teste. |
+| 22 | aplicado | Pergunta passou a “Quem enxerga os meus pontos cegos?”. | Capítulo, §11, pergunta 2. |
+| 23 | aplicado | Pedra uniformizada como “Sozinho vai rápido. Junto vai longe.”. | Capítulo, apêndice e ocorrências da pedra na Conclusão; README acompanha a forma adotada. |
+| 24 | aplicado | Cortada a referência aos cogumelos da Sexta no preparo do molho. | Capítulo, §6, passo 1, compreensível isoladamente. |
+| 25 | aplicado | Repetição literal sobre atrito retirada do apêndice; entrou exemplo de discordância sem tomar a tarefa de volta. | Apêndice, fim da metodologia. A frase permanece apenas no capítulo. |
+| 26 | aplicado | Sequência nomeada: Apêndice 7 e depois Conclusão, “Ainda na Ponte”. | Fecho do capítulo e ponte final do apêndice. |
+
+## Conferências desta entrega
+
+- Leitura das alterações nas cinco fontes, confrontadas com os mesmos onze critérios do parecer. Cardápio preservado; Introdução, Conclusão e pedido final ajustados onde a Terça os afeta.
+- **12 testes automatizados aprovados**, incluindo preservação de versões e parecer, detecção de fonte ou pacote alterado, cobertura da volta, pendências, caminhos e remoção dos comentários do manuscrito. Comando: `python -m unittest discover -s revisao -p "test_*.py"` (Python 3.12).
+- Os três objetos JSON do pedido final foram analisados: modelo de tarefas, modelo de parceria e exemplo preenchido. Isso confere a documentação; não é teste de uma página gerada nem do produto IAí Chef.
+- A primeira versão corrigida passou em `python revisao/verificar.py`: hashes normalizados, fontes, registros e pendências coerentes. Executar novamente depois de cada nova montagem. Essa conferência não reavalia os fatos ou o sabor do prato.
+
+## Pendências para continuar
+
+1. **`teste-receita`, itens 1 e 2:** cozinhar os quatro discos e registrar peso, diâmetro, espessura, utensílio, intensidade do fogo, tempos por face e por leva, temperatura no centro e momento de tostar os pães. Só então confirmar ou ajustar medidas e estimativas.
+2. **`origem-iai-chef`:** o autor completar a origem do projeto e informar a primeira entrega, se houve. Até lá, manter os marcadores e não converter intenções em resultados.
+
+Essas pendências são obrigatórias para encerrar esta rodada. A confirmação da cena familiar foi atendida pelo relato de São Carlos; não é necessário pedir ao autor que confirme novamente o que já informou.
+
+## Fontes consultadas
+
+- [FoodSafety.gov — temperaturas internas mínimas](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures): ponto da carne moída; não valida os tempos desta receita.
+- [Weber — Classic Smash Burger](https://www.weber.com/CA/en/recipes/red-meat/classic-smash-burger/weber-2304875.html): consulta de técnica. As medidas e os tempos propostos aqui não são apresentados como reprodução ou teste dessa receita.
+- [Eclesiastes 4:9-10, ARA](https://www.bible.com/pt/bible/1608/ECC.4.9-10.ARA) e [Provérbios 27:17, ARA](https://www.bible.com/pt/bible/1608/PRO.27.17.ARA): conferência da redação citada.
+- [Guia do Scrum, Ken Schwaber e Jeff Sutherland](https://scrumguides.org/scrum-guide.html): equipe multifuncional, autogestão e retrospectiva; os cinco princípios do livro são adaptação autoral.
+- [Fundação Escoffier — catálogo BnF/CCFr](https://ccfr.bnf.fr/portailccfr/ark:/16871/004b80364125): desenvolvimento e organização da brigada de cozinha.
+
+
+---
+
+PEDIDO DE REVISÃO — OS MESMOS ONZE CRITÉRIOS
+
+Você é leitor crítico e editor de desenvolvimento de livros de não ficção em português do Brasil.
+
+CONTINUIDADE DO PROJETO
+Siga o processo único de revisao/LEIA-ME.md e retome o estado, o parecer e a volta fornecidos com o pacote. Os onze critérios abaixo são os mesmos para qualquer IA. Preserve os números de achados existentes; numa conferência, retome todos eles e identifique resolvido ou pendente na coluna Problema. Acrescente achados novos depois do maior número existente, sem reabrir uma decisão registrada sem explicar a nova evidência. Se o autor pediu correção, aplique depois da análise e registre a VOLTA conforme o processo; a regra de não reescrever abaixo vale para a função de revisão.
+
+O LIVRO
+"Menu / Prompt da Transformação" (no texto, "Menu da Transformação"), de Wesley Gomes da Silva: um livro cristão de desenvolvimento pessoal que usa a cozinha e os processos ágeis como linguagem. A semana do livro vai de Quarta a Terça. Cada dia tem um prato, um capítulo e, logo depois, um apêndice: a ficha técnica do dia, mais técnica, com a metodologia, a ferramenta e a "pedra do caminho" (uma frase curta) explicada por dentro. Público: adultos de 30 a 45 anos, muitos da área de tecnologia, com fé ou sem.
+
+O QUE VOCÊ RECEBEU (5 fontes)
+1. Cardápio: o sumário do livro.
+2. Prólogo e Introdução.
+3. Terça-feira (Hambúrguer a Quatro Mãos): o capítulo 7 e o Apêndice 7, a ficha técnica do dia.
+4. Conclusão: inclui "O Caminho" e as listas finais.
+5. Pós-Conclusão: o pedido (prompt) que dá começo à IAí Chef, a inteligência artificial do livro. Todo dia tem um exercício "no caderno ou com a IAí Chef"; esta fonte mostra o que ela é e como trabalha.
+
+A fonte 3 é uma peça só: o capítulo e o apêndice do dia, um depois do outro, na ordem do livro. Avalie os dois juntos.
+
+A PERGUNTA CENTRAL
+O Cardápio promete que cada dia se lê sozinho, com o Prólogo e a Conclusão. Um leitor que lê só estas cinco fontes, nesta ordem, tem uma experiência completa e coerente? O que falta, o que sobra e o que se contradiz?
+
+VERIFIQUE, SEMPRE CITANDO O TRECHO
+1. Leitura isolada: o dia depende de algo explicado só em outro dia (personagem, apelido, piada, ferramenta, frase)? Para cada caso, diga se basta uma linha de reapresentação e escreva essa linha.
+2. Metodologia e ferramenta: o dia tem uma metodologia (o porquê) e uma ferramenta (o como)? As duas aparecem no capítulo, usadas em língua de cozinha, e no apêndice, explicadas em língua técnica (ágil, produto, gestão) de um jeito que quem não é da tecnologia entende? A pedra do caminho nasce no capítulo e é explorada no apêndice? A ponte do capítulo leva ao apêndice, e o apêndice devolve ao capítulo?
+3. Promessas: o que o Cardápio, o Prólogo e a Introdução dizem deste dia (prato, verbo, pergunta, metodologia, ferramenta, voz, pedra), o dia entrega? E o contrário: o dia traz algo importante que as outras fontes não preparam?
+4. Conclusão: o que ela diz deste dia (resumo, pedra, receita, versículos, ditados) bate com o dia? Aponte nome, fato ou frase diferente.
+5. Fatos: nomes, idades, cidades, tempos, quem disse o quê. Tudo igual nas cinco fontes?
+6. As duas regras do livro: (a) "as receitas são exemplos, não exigências"; (b) "não se sistematiza a graça; sistematizam-se as ações". Algum trecho soa a fórmula, a mérito ou a coach?
+7. Versículos: referência certa e citação compatível com a Almeida Revista e Atualizada? Aponte só dúvidas concretas. Não escreva texto bíblico de memória.
+8. Voz: cada dia tem um tom próprio, de propósito (a Sexta, por exemplo, é de boteco), e o apêndice é mais técnico do que o capítulo, também de propósito. Aponte só o que quebra o tom do próprio dia ou do próprio apêndice. Não uniformize.
+9. Corte: até 3 trechos que o leitor isolado pularia sem perder nada.
+10. IAí Chef: o exercício "no caderno ou com a IAí Chef" deste dia combina com o que a fonte 5 diz que ela faz (pergunta antes, organiza, não inventa, não promete)? O dia supõe que o leitor já tem a IAí Chef na mão?
+11. Receita: a receita do dia vem completa (ingredientes, medidas, tempos e ponto), de modo que dá para cozinhar? O ponto, a medida ou o tempo ajudam a entender a ideia do dia?
+
+REGRAS
+- Não reescreva o texto. Cada sugestão tem no máximo duas frases.
+- Marcadores [PREENCHER] indicam informação ainda não confirmada: não trate o marcador em si como erro. Cenas reconstruídas continuam provisórias; não as use como comprovação de fatos nem acrescente falas ou ações não fornecidas pelo autor. Mantenha a pendência visível ao corrigir.
+- Não avalie os outros dias do livro; só o que estas cinco fontes dizem deles.
+- Se não tiver certeza, escreva "dúvida" e explique. Não afirme o que não está nas fontes.
+
+FORMATO DA RESPOSTA (obrigatório)
+Uma tabela com as colunas:
+Nº | Fonte (1 a 5; na 3, escreva "3 capítulo" ou "3 apêndice") | Trecho (até 15 palavras, entre aspas) | Problema | Tipo (isolada, método, promessa, conclusão, fato, regra, versículo, voz, corte, ia, receita) | Sugestão | Gravidade (alta, média, baixa)
+
+Depois da tabela, três linhas:
+1. O que já funciona para quem lê só este dia.
+2. As três mudanças mais importantes, em ordem.
+3. Uma pergunta para o autor.

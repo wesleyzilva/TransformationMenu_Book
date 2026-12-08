@@ -1,1 +1,3 @@
 revisao/transcricoes-autor/
+__pycache__/
+*.pyc

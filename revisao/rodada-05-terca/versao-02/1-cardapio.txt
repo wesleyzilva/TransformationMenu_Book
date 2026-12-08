@@ -1,0 +1,85 @@
+MENU DA TRANSFORMAÇÃO · Fonte 1 de 5 · Cardápio (sumário)
+(arquivos: 00-cardapio.md)
+
+# Cardápio
+
+*O sumário deste livro, do jeito que se lê num restaurante: escolha por onde começar.*
+
+---
+
+## Como ler este livro
+
+Dá para ler de capa a capa. A semana deste livro começa na Quarta e termina na Terça, e cada dia passa a panela para o seguinte.
+
+E dá para pedir à la carte: ler só o dia de que você precisa hoje. Nesse caso, leia o Prólogo, o dia escolhido e a Conclusão. O dia tem duas partes: o capítulo, que serve o prato, e o apêndice logo depois dele, a ficha técnica, que mostra a receita por dentro, na língua da tecnologia. Cada dia foi escrito para ficar de pé sozinho.
+
+Em todo dia há um exercício para fazer no caderno ou com a IAí Chef, a inteligência artificial deste livro. O pedido que dá começo a ela está no fim, na Pós-Conclusão, e você pode levá-lo com você desde o primeiro dia.
+
+Se não souber por onde começar, escolha pela pergunta.
+
+---
+
+## Entrada
+
+**Prólogo · O Cardápio da Confusão**
+Quando Eu Tentei Pesar Deus · Quando a Resistência Quase Me Venceu · Para quem é este livro
+
+**Introdução**
+Do Prólogo ao Cardápio · Por Que um Livro de Cozinha Fala de Scrum · Um Dia, Uma Receita, Uma Vida · O Que Mais Vem em Cada Capítulo · Um Ecossistema Para a Sua Transformação
+
+---
+
+## Os Pratos da Semana
+
+**Capítulo 1 · Quarta-feira: Mais tutu de feijão do que emoção**
+*Será que consigo cozinhar sozinho?*
+Apêndice 1 · IAágua: o Algoritmo da Sede
+
+**Capítulo 2 · Quinta-feira: O Dia do Bauru Acolhedor**
+*Estou sofrendo pelo rosbife que falta?*
+Apêndice 2 · O Framework do Foco Divino
+Ficha extra · Cuide da Cabeça
+
+**Capítulo 3 · Sexta-feira: Do caos ao Risoto da recompensa**
+*Pra quem eu estou realmente cozinhando?*
+Apêndice 3 · A Ferramenta do Propósito
+
+**Capítulo 4 · Sábado: Macarronada da Mama**
+*Prato perfeito ou cozinheiro em paz?*
+Apêndice 4 · A Ferramenta do Lar Tranquilo
+Ficha extra · O Jejum: de Uma Tarde a Outra Tarde (da noite de sábado à noite de domingo, sem prato)
+
+**Capítulo 5 · Domingo: Lasanha**
+*Faço de novo, só que melhor?*
+Apêndice 5 · A Metodologia do Bom Obreiro
+
+**Capítulo 6 · Segunda-feira: A Marmita**
+*Onde coloco as coisas para a semana caber?*
+Apêndice 6 · O Framework da Ordem
+
+**Capítulo 7 · Terça-feira: Hambúrguer a Quatro Mãos**
+*Com quem eu vou mais longe?*
+Apêndice 7 · A Metodologia do Companheiro de Cozinha
+
+---
+
+## Sobremesa
+
+**Conclusão · Ainda na Ponte**
+
+**O Caminho**
+As Sete Pedras · O Fecho das Sete · Mudar de Direção · O Mal Vem Sozinho · A Volta · Para Ouvir e Fazer · A Sua Cozinha
+
+---
+
+## Cafezinho
+
+Sobre o Autor · Lista de Receitas · Lista de Provérbios e Versículos · Lista de Livros · Contato com o Autor
+
+---
+
+## Para Viagem
+
+**Pós-Conclusão · O Pedido Certo**
+*Como pedir um plano que eu consigo ver?*
+O pedido que dá começo à IAí Chef, para usar em qualquer dia

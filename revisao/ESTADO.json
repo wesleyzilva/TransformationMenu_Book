@@ -1,0 +1,30 @@
+{
+  "versao_processo": 1,
+  "rodada_ativa": "rodada-05-terca",
+  "dia": "terca",
+  "etapa": "corrigida_com_pendencias",
+  "pacote_atual": "rodada-05-terca/versao-03",
+  "resposta": "rodada-05-terca/RESPOSTA.md",
+  "volta": "rodada-05-terca/VOLTA.md",
+  "base_do_parecer": "1546eb9e7757143fcbe7ff2706b8d94c03fb8857",
+  "escolha_do_autor": "Retomar a Terça e padronizar a continuidade entre IAs. Isso não declara encerradas as outras rodadas.",
+  "pendencias": [
+    {
+      "id": "teste-receita",
+      "itens": [
+        1,
+        2
+      ],
+      "tipo": "teste_culinario",
+      "descricao": "Testar os quatro discos de 125 g: registrar diâmetro, espessura, equipamento, calor, tempo por face e por leva, temperatura no centro e sincronização do pão. Ajustar a receita com o resultado.",
+      "obrigatoria": true
+    },
+    {
+      "id": "origem-iai-chef",
+      "itens": [],
+      "tipo": "relato_autor",
+      "descricao": "Confirmar a história de origem da IAí Chef na seção 3 da Terça: conversa inicial, cronologia e primeira entrega concreta, se houve. Os marcadores PREENCHER permanecem.",
+      "obrigatoria": true
+    }
+  ]
+}

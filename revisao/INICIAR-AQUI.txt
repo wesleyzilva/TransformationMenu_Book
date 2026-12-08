@@ -1,0 +1,7 @@
+Você vai trabalhar no repositório https://github.com/wesleyzilva/TransformationMenu_Book.
+Leia primeiro AGENTS.md, revisao/LEIA-ME.md e revisao/ESTADO.json na versão atual do repositório.
+Retome a rodada indicada no estado, lendo RESPOSTA.md e VOLTA.md antes de agir.
+Use os mesmos 11 critérios de revisao/PROMPT-REVISAO.md e preserve os números dos apontamentos.
+Meu pedido define se você vai revisar ou corrigir. Não crie outro sistema de verificação.
+Não invente cenas, falas, fatos nem resultados de testes. Registre as pendências.
+Se não conseguir acessar o repositório, peça o COLAR-NA-IA.txt e as cinco fontes do pacote atual indicado no estado.

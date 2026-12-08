@@ -10,6 +10,8 @@
 
 **Languages:** [Português](README.md) · English (this file)
 
+**Editorial workflow, updated December 8, 2026:** every AI starts at [AGENTS.md](AGENTS.md), follows the [single process](revisao/LEIA-ME.md), and resumes the [current state](revisao/ESTADO.json). Tuesday’s correction record is [VOLTA.md](revisao/rodada-05-terca/VOLTA.md). The overview below predates the manuscript restructuring; use the Portuguese README and current state for status.
+
 > This repository holds the manuscript of *Menu da Transformação*. The revised and new chapters live in [`capitulos/`](capitulos/). The untouched original draft is in [`manuscrito/rascunho-original.md`](manuscrito/rascunho-original.md) (Portuguese).
 
 ---
@@ -137,7 +139,7 @@ One author, seven moods. The Introduction tells the reader up front that each da
 | **Saturday** | Big, noisy family table | Many characters, loving chaos |
 | **Sunday** | Silent master craftsman | Few words, dry humor, layers |
 | **Monday** | Practical coach | Lists, checklists, Scrum and Pomodoro in action |
-| **Tuesday** | **Commercial, business-minded** | Executive summary, value proposition, action plan, call to action |
+| **Tuesday** | Practical, with family conversation | The integrated kitchen and living room in São Carlos; shared roles, humor and partnership |
 
 **What never changes:** the chapter skeleton, the kitchen metaphors, faith as a low flame, the invitation to criticism, and the affection for the reader.
 
@@ -216,7 +218,7 @@ Example in-app activities already designed: the **Life Onion** visualizer and **
 | Ch. 4, Saturday (+ App. 4) | **Outline, opening and appendix only.** Original body text not in the repo |
 | Ch. 5, Sunday (+ App. 5) | **Outline, opening and appendix only.** Original body text not in the repo |
 | Ch. 6, Monday (+ App. 6) | **Outline, opening and appendix only.** Chapter was empty; the lunchbox is a proposed dish |
-| Ch. 7, Tuesday (+ App. 7) | Written, commercial tone |
+| Ch. 7, Tuesday (+ App. 7) | Corrections tracked in VOLTA.md; cooking test and the AI project origin still pending |
 | Conclusion, About the Author, Final Mantra | Not started (suggested Mantra: *"Teachable heart"*) |
 | "AI Water" appendix (analogy between AI and the "algorithm of thirst") | Not in the repo yet. Placement to be decided |
 | Companion lists (songs, proverbs, books, videos) | Not started |
