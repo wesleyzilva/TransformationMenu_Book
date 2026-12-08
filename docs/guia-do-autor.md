@@ -32,7 +32,7 @@ Grave uma conversa de uma hora com a sua mãe e outra com o seu pai, só sobre c
 
 ### 1.4 O caderno é o seu melhor instrumento
 
-As fotos do seu caderno (a Quinta, o IAágua, o prato vazio) tinham o melhor tom do livro: solto, direto, sem medo. Quando você passou para o computador, ficou mais formal. Continue escrevendo a primeira versão à mão, fotografe e só depois transcreva. E, na estrada entre São Carlos e Pato Branco, grave áudios: a voz falada é mais próxima do Chef Do do que a escrita.
+As fotos do seu caderno (a Quinta, o IAágua, o prato vazio) tinham o melhor tom do livro: solto, direto, sem medo. Quando você passou para o computador, ficou mais formal. Continue escrevendo a primeira versão à mão, fotografe e só depois transcreva. E, na estrada entre São Carlos e Pato Branco, grave áudios: a voz falada é mais próxima do Chef do que a escrita.
 
 ---
 
@@ -43,7 +43,7 @@ Dez princípios, tirados do que já funciona no seu livro. Use como lista de ver
 1. **Uma frase por capítulo.** Se você não consegue dizer em uma frase o que o leitor leva, o capítulo está carregado. (Teste no Parecer 1, seção 15.)
 2. **Uma cena de verdade antes de qualquer conceito.** O leitor aceita a ideia depois que viu a cozinha. A Quarta e a Terça falham nisso; a Quinta e a Sexta acertam.
 3. **Mostre, não explique.** "Ela ficou calada por um instante e foi fazer o Bauru" vale mais do que "ela demonstrou paciência e sabedoria". Quando sentir vontade de explicar o que a cena significou, corte a explicação e confie no leitor.
-4. **Cada pessoa fala do seu jeito.** A Dona Valdete fala curto e concreto. O Chef Do fala com humor e digressão. O Fabio zoa. A Dai acerta na veia. Se uma frase bonita não cabe na boca de quem a diz, ela é sua: troque de narrador ou corte.
+4. **Cada pessoa fala do seu jeito.** A Dona Valdete fala curto e concreto. O Chef fala com humor e digressão. O Fabio zoa. A Dai acerta na veia. Se uma frase bonita não cabe na boca de quem a diz, ela é sua: troque de narrador ou corte.
 5. **Comece pelo gancho, termine pela porta aberta.** As melhores aberturas do livro são "12h47" e "Duas palavras". As melhores pontes prometem uma coisa concreta para o dia seguinte ("um homem que só tem duas palavras"). Nunca comece com "Ah, a Quarta-feira".
 6. **Receita com simbolismo, sempre.** É a assinatura do livro. Nenhuma receita sem lição por ingrediente, nenhuma lição sem receita.
 7. **Promessa só do que entrega.** Tudo o que a Introdução anuncia (música, ditado, conversa) tem que existir nos capítulos. Prometa menos.
@@ -51,7 +51,7 @@ Dez princípios, tirados do que já funciona no seu livro. Use como lista de ver
 9. **Leia em voz alta.** Você vai gravar audiobook. Tudo o que não funciona falado (o @, as tabelas, as frases de quatro linhas) não funciona no ouvido. O ouvido é o melhor revisor.
 10. **Tempero a gosto, não a granel.** Palavrão, versículo, meme, trailer do próximo capítulo, ligação com outro dia: tudo isso é tempero. Um realça; três enjoam.
 
-### 2.1 O que o Chef Do nunca faz
+### 2.1 O que o Chef nunca faz
 
 - Nunca diz "você deve". Pergunta.
 - Nunca fecha o parágrafo com a moral. Deixa a cena fechar.
@@ -88,7 +88,7 @@ Começa aqui e cresce. Quando houver dúvida, a resposta está nesta tabela; qua
 |---|---|---|
 | Versão da Bíblia | Almeida Revista e Atualizada em todos os versículos | **A confirmar** (Mateus 6:34 está em outra redação) |
 | Dias da semana | Maiúscula quando é o capítulo ou o dia do livro ("a Quinta", "na Quarta"); minúscula quando é dia comum ("numa quinta qualquer") | Em uso |
-| O autor | "Chef Do", sempre assim; explicado uma vez no Prólogo ("Chef do que der") | **A decidir** a explicação |
+| O autor | "Chef", sempre assim (decisão de 08/12: nunca "Chef Do" no texto) | Decidido |
 | A IA e o app | "IAí Chef", com acento, um nome só para o app e para a inteligência; "Be Chef for Do" sai | **A decidir** |
 | O leitor | "você"; "Chef You" no máximo uma vez, como piada | **A decidir** |
 | Esposa | "Daiana" na primeira menção de cada capítulo, "Dai" depois | Em uso |
@@ -118,7 +118,7 @@ Todo livro com pessoas recorrentes precisa de um documento que diga quem é quem
 
 | Quem | O que o livro diz | Voz | Aparece em |
 |---|---|---|---|
-| Chef Do (Wesley) | 40 anos, tecnologia, pai do Heitor e do Samuel, marido da Daiana, cozinha desde Cotia | Humor com ternura, digressão, confessa o que não sabe | Todos |
+| Chef (Wesley) | 40 anos, tecnologia, pai do Heitor e do Samuel, marido da Daiana, cozinha desde Cotia | Humor com ternura, digressão, confessa o que não sabe | Todos |
 | Daiana (Dai) | Sommelier de emoções, crítica construtiva e desconstrutiva, degustadora de vinho; hoje em Pato Branco | Curta, certeira, irônica | Dedicatória, Quarta, Quinta, Sexta, Sábado, Segunda |
 | Heitor | Filho mais velho; foi ao casamento dos pais | *A definir com ele* | Dedicatória, Sexta, Sábado |
 | Samuel | Filho mais novo | *A definir com ele* | Dedicatória, Sexta, Sábado |
@@ -156,7 +156,7 @@ Todo livro com pessoas recorrentes precisa de um documento que diga quem é quem
 ### 6.3 O que é seu
 
 - **Registro da obra:** o Escritório de Direitos Autorais da Biblioteca Nacional registra textos. É opcional (o direito nasce com a criação), mas serve como prova de data. Registre o manuscrito antes de mandar para leitores-teste e editoras.
-- **Marca:** "Menu da Transformação", "Chef Do" e "IAí Chef" são nomes de produto (livro, canal, app). Verifique no INPI se estão livres e considere registrar, principalmente o nome do app, antes de ele aparecer em loja.
+- **Marca:** "Menu da Transformação", "Chef" e "IAí Chef" são nomes de produto (livro, canal, app). Verifique no INPI se estão livres e considere registrar, principalmente o nome do app, antes de ele aparecer em loja.
 - **Domínios e perfis:** reserve o domínio e os nomes nas redes dos três nomes, antes de anunciar qualquer coisa.
 - **ISBN e ficha catalográfica:** o ISBN é emitido pela Câmara Brasileira do Livro (um por formato: impresso, e-book, audiobook); a ficha catalográfica é feita por bibliotecário habilitado. O README já lista.
 
@@ -167,7 +167,7 @@ Você fala do trabalho no livro ("eu não estava bem"). Antes de publicar, leia 
 ### 6.5 Receitas e saúde
 
 - **Receitas publicadas têm responsabilidade.** Inclua um aviso curto no livro e, nas receitas, os cuidados básicos: comida cozida vai para a geladeira em até duas horas; marmita dura poucos dias na geladeira (confira a orientação oficial da Anvisa e cite); ovo cru e carne malpassada têm aviso.
-- **Saúde mental.** A Segunda fala de ansiedade de domingo e já traz uma linha dizendo que, se o aperto for maior, a pessoa deve procurar ajuda. Mantenha essa linha em todo trecho que toque em ansiedade, e nunca prometa que o livro resolve. Você é o Chef Do, não é terapeuta, e o leitor confia mais em quem sabe o próprio limite.
+- **Saúde mental.** A Segunda fala de ansiedade de domingo e já traz uma linha dizendo que, se o aperto for maior, a pessoa deve procurar ajuda. Mantenha essa linha em todo trecho que toque em ansiedade, e nunca prometa que o livro resolve. Você é o Chef, não é terapeuta, e o leitor confia mais em quem sabe o próprio limite.
 
 ---
 
@@ -203,7 +203,7 @@ O dado mais importante do Parecer 2: o livro jovem cresce por criador de conteú
 
 1. **Comece o canal antes do livro.** Sete receitas, sete vídeos de sessenta segundos, cada um fechando com a frase do capítulo. Quem assiste ao Bauru de frango compra o livro para saber o resto.
 2. **Uma lista de e-mails** (ou um grupo de transmissão) com quem quer ser avisado. Cem nomes no lançamento valem mais do que mil seguidores que não lembram de você.
-3. **O "Chef Do responde".** Uma vez por semana, uma pergunta de leitor respondida em vídeo ou texto, do jeito que a Dona Valdete responderia. É treino de voz e é prova de que a IAí Chef tem o que imitar.
+3. **O "Chef responde".** Uma vez por semana, uma pergunta de leitor respondida em vídeo ou texto, do jeito que a Dona Valdete responderia. É treino de voz e é prova de que a IAí Chef tem o que imitar.
 4. **Comunidades que já leem em grupo:** grupos de jovens e de casais de igreja, e a aula de Projeto de Vida nas escolas. Um guia de discussão de uma página por capítulo abre essas portas; o livro vira um estudo de sete semanas.
 5. **Lançamento é semana, não dia.** Capítulo de amostra grátis, vídeos, leitores-teste postando, pedido explícito de avaliação na loja (avaliação é o que faz o algoritmo mostrar o livro a estranhos).
 6. **Métricas que importam:** quantos terminam (as plataformas de e-book mostram), quantos avaliam, quantas vezes a frase do capítulo aparece repostada, quantas pessoas fazem o desafio. Vendas vêm depois disso, não antes.
@@ -243,7 +243,7 @@ Para o projeto evoluir sem a gente se perder:
 | Data | Decisão | Motivo | Situação |
 |---|---|---|---|
 | 11/2026 | O Apêndice 1 é o IAágua; Scrum e Kanban foram para o Apêndice 6 | A Introdução já colocava Scrum e Pomodoro na marmita de segunda | Feito |
-| 11/2026 | A Quinta é narrada pelo Chef Do, com a história de Pato Branco | A versão narrada pela mãe tinha 7.500 palavras e não tinha a história real | Feito |
+| 11/2026 | A Quinta é narrada pelo Chef, com a história de Pato Branco | A versão narrada pela mãe tinha 7.500 palavras e não tinha a história real | Feito |
 | 11/2026 | Essencialismo como metodologia da Quinta, nos conselhos da Dona Valdete | Decisão do autor | Feito |
 | 11/2026 | Lucas 10:41-42 ancora a Quinta; Provérbios 17:1 fica no Sábado | Evitar versículo repetido em dois capítulos | Feito |
 | 15/11/2026 | Foco no público adulto (30–45, sem excluir 25–55); edição jovem adiada | Decisão do autor após o publico-alvo.md | Feito |
@@ -267,7 +267,9 @@ Para o projeto evoluir sem a gente se perder:
 | 06/12/2026 | Regra do autor: todo dia tem metodologia e ferramenta. O capítulo usa as duas em língua de cozinha e diz a pedra; o apêndice vira a **ficha técnica** do dia (mais técnico: a metodologia e de onde vem no ágil, a ferramenta passo a passo, o ritual, a pedra explorada). Piloto: Sexta (product thinking + Pergunta Secreta + Retrospectiva de Sexta; Colossenses 3:23-24). Os outros dias passam ao modelo um por vez, antes da rodada de cada um | Pergunta do autor: "o apêndice pode ser mais técnico para explorar a pedra, ou o capítulo fica melhor?" Resposta: os dois, com papéis separados; a pedra é emoção e nasce onde o leitor está, e é explicada onde ele estuda | Piloto feito; a validar na rodada 01 |
 | 06/12/2026 | O mantra "Coração Ensinável" deixou de ser seção ("Mantra Final") e entrou no fim de "A Sua Cozinha", na Conclusão; a nota do Domingo que o citava virou uma linha para o leitor | Pedido do autor | Feito |
 | 06/12/2026 | O prompt da IA revisora apresenta o livro como "Menu / Prompt da Transformação", que usa a cozinha e os processos ágeis como linguagem | Linha do autor para o prompt | Feito no prompt; **a decidir:** se "Prompt da Transformação" vira título, subtítulo ou nome do ecossistema |
+| 07/12/2026 | Três peças novas, a partir de um ditado do autor. (1) Prólogo, "Quando a Resistência Quase Me Venceu" (depois de "Quando Eu Tentei Pesar Deus"): a Resistência de *A Guerra da Arte*, "não sou escritor", sem certificações caras, só um cargo de coordenação em tecnologia, a "sorte incontestável de nascer no Brasil". (2) Quinta, "A Porta que Eu Não Precisava Abrir" (antes de "O Paradoxo do Sucesso"), com uma sexta provocação: a adolescência (sexo, drogas e rock and roll, sem detalhar; trocado em 08/12, antes era só o álcool), a frase que a Daiana diz há quinze anos (não precisamos abrir a porta de certas oportunidades), os quarenta e dois anos, a diretora de uma cidade de menos de dois mil habitantes, as pinhas e a professora que nunca saiu de lá, a outra mãe, cansada e ansiosa. (3) Ficha extra da Quinta, "Cuide da Cabeça" (`02c-apendice-cuide-da-cabeca.md`), sobre os olhos e a boca: metodologia "entra lixo, sai lixo", ferramenta Lista de Convidados (olhos) e Peneira (boca), ritual da nota fiscal dos olhos, sem pedra própria (a da Quinta já está no Apêndice 2; uma oitava pedra mexeria em "As Sete Pedras"). O "Para Fechar a Quinta" foi para o fim da ficha extra, e o Apêndice 2 ganhou uma ponte curta. Cardápio, Conclusão (Lista de Livros: Pressfield; versículos: Salmo 141:3 e Mateus 6:22; ditado: em boca fechada não entra mosquito), README, LEIA-ME e os sete pacotes de revisão foram atualizados | Ditado do autor; a Quinta foi a escolha dele, a Quarta era a alternativa | Feito; **[PREENCHER] em três pontos** (por que "sorte"; o que fez continuar; o que pensou na conversa com a diretora); metodologia, ferramenta, ritual, Tempo e Rende da ficha extra são sugestão a aprovar; **a confirmar:** "oportunidade" entre aspas como ironia, "consome e não é consumido" lido como "consome a gente e nunca se esgota", "mestra" lido como mestrado, pinhas, o título brasileiro de *A Guerra da Arte*, "sou desenvolvedor" no Prólogo × "cargo de coordenação" |
 | — | Onde estavam e estão o Heitor e o Samuel | Parecer 1, trava 1 | **Em aberto (há [PREENCHER] na Quinta e na Conclusão)** |
+| — | Por que "sorte" e o que fez você continuar (Prólogo); o que você pensou na conversa com a diretora (Quinta) | Ditado de 07/12 | **Em aberto (há [PREENCHER] no Prólogo e na Quinta)** |
 | — | Uma lembrança real do seu pai (o Domingo inteiro é andaime) | Pergunta do autor em 02/12 | **Em aberto** |
 | — | Volume de palavrão da Sexta e quem é o leitor que se aceita perder | Parecer 1 | **Em aberto** |
 | — | Explicação do "Do" no Prólogo ("Chef do que der") | Conversa de 15/11 | **Em aberto** |
@@ -339,11 +341,31 @@ Para o projeto evoluir sem a gente se perder:
 | `capitulos/08-conclusao-e-finais.md` | Conclusão ("Ainda na Ponte"), "O Caminho" (as sete pedras, a mensagem final e o mantra), Sobre o Autor e listas finais |
 | `capitulos/00-cardapio.md` | O sumário do livro, com a pergunta de cada dia e a leitura à la carte |
 | `capitulos/NNb-apendice-N-*.md` | Os sete apêndices, entre os capítulos, com a mesma espinha e uma pedra do caminho cada |
+| `capitulos/02c-apendice-cuide-da-cabeca.md` | A ficha extra da Quinta (os olhos e a boca), sem pedra própria |
 | `capitulos/04c-apendice-jejum.md` | O apêndice da noite de sábado (o jejum), o único sem prato e sem pedra |
 | `revisao/` | A revisão cruzada, um dia por vez: o passo a passo (`LEIA-ME.md`), o prompt, o script que monta o pacote e uma pasta por rodada |
 | `audiobook/NN-*-roteiro.md` | Roteiros de gravação, com takes numerados e folha de notas |
 | `docs/mapa-agil-e-humanidade.md` | A tese do livro: como ágil, equipe, humanidade e melhora pessoal se ligam, dia a dia |
+| `docs/instrucoes-do-projeto-colar.txt` | O texto que vai em Project Instructions do projeto no claude.ai (recriado em 08/12/2026) |
 | *(a criar)* `docs/banco-de-historias.md` | As histórias reais, em bruto, com data e quem estava |
 | *(a criar)* `docs/iai-chef-persona.md` | Como a IA fala, o que pergunta por dia, o que nunca faz |
 
 Quando o livro de estilo e a bíblia do universo (seções 4 e 5) crescerem além de uma tela, eles viram arquivos próprios.
+
+## Decisões do autor (08/12/2026)
+
+Registro das respostas dadas pelo autor às perguntas da revisão por áudio. As transcrições das leituras estão em `revisao/transcricoes-autor/` (fora do git, pelo `.gitignore`).
+
+| Ponto | Decisão | Feito |
+|---|---|---|
+| Oitava pedra | A volta é o fecho das sete pedras, não uma oitava. O livro continua com "As Sete Pedras". | Renomeado para "O Fecho das Sete" no Cardápio e na Conclusão; ajustado o 02c, o 04c e o `mapa-agil-e-humanidade.md`. |
+| Nome do narrador | Só "Chef", nunca "Chef Do" no texto do livro. | Trocado nos capítulos, no guia e no README. |
+| Aplicativo "Be Chef for Do" | Esquecido. O foco é só a IAí Chef. | Entrou na instrução do projeto. No livro, o app ainda aparece na Terça (a história "a seis mãos"), que o autor vai ler antes de mexer. |
+| "Sim, Chef!" | Brincar com a resposta da cozinha profissional ao longo do livro. | Entrou na instrução do projeto, com três usos sugeridos (a confirmar). Ainda não aplicado ao texto. |
+| Receitas | As receitas importam: o ponto, as medidas e os tempos são o que faz o leitor entender a ideia. Não tratar a receita como enfeite. | Entrou na instrução do projeto (item 1). |
+| Instrução do projeto (claude.ai) | Recriada em 08/12 com as decisões acima. | Texto em `docs/instrucoes-do-projeto-colar.txt`; o autor cola em Project Instructions. |
+| Terça (tom comercial, parceria) | O autor vai fazer a leitura da Terça antes de decidir. | Pendente, na revisão da Terça. |
+| "Escrito por um engenheiro" (limite de 3 itens no fogo, Introdução) | Deixado de lado. | Nada a mudar agora. |
+| Plágio e fontes | Citar as fontes das ideias de leitura. | Regra valendo nas próximas revisões; ainda não aplicada a um trecho específico. |
+| Essencialismo e minimalismo | Ficam para as próximas revisões. | Pendente. |
+| Método | Cada dia da semana é revisado e editado por áudio, com transcrição guardada na pasta. | Em uso a partir de agora. |

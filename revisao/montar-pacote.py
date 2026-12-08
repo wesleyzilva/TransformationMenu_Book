@@ -37,7 +37,7 @@ DIAS = {
     "quarta": ("06", "01", "Quarta-feira (Tutu à Mineira)",
                "o capítulo 1 e o Apêndice 1, a ficha técnica do dia"),
     "quinta": ("07", "02", "Quinta-feira (Bauru de Frango)",
-               "o capítulo 2 e o Apêndice 2, a ficha técnica do dia"),
+               "o capítulo 2, o Apêndice 2 (a ficha técnica do dia) e a ficha extra da Quinta (Cuide da Cabeça)"),
 }
 
 

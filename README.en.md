@@ -4,7 +4,7 @@
 
 **Subtitle:** The secret recipe of life: timeless proverbs, tools and methodologies to make our journey deliciously digestible, interactive and enjoyable, with a lot of faith and a watchful eye.
 
-**Author:** Wesley Gomes da Silva ("Chef Do")
+**Author:** Wesley Gomes da Silva ("Chef")
 **Original language:** Brazilian Portuguese (*Menu da Transformação*)
 **Status:** Work in progress (manuscript in revision)
 

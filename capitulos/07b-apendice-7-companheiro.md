@@ -129,7 +129,7 @@ A IAí Chef vai lembrar você das quatro pessoas, quando estiver na sua mão.
 
 Aqui termina a nossa semana de receitas. Mas, como todo bom ciclo, **este fim é só o começo da próxima Quarta.**
 
-Antes de fechar o livro (ou a tela, que é mais a cara do Chef Do), eu te peço três coisas simples:
+Antes de fechar o livro (ou a tela, que é mais a cara do Chef), eu te peço três coisas simples:
 
 1. **Escolha uma pessoa** que merece ser chamada para a sua cozinha esta semana. Mande a mensagem agora.
 2. **Cozinhe algo com ela**, qualquer coisa, do hambúrguer ao ovo mexido. O prato é o pretexto.

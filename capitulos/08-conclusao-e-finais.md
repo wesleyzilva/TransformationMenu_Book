@@ -2,7 +2,7 @@
 CONCLUSÃO E PARTES FINAIS. STATUS: ESCRITO EM 15/11/2026 (parecer-de-leitura.md, seção 12)
 O Sumário prometia Conclusão, Mantra Final, Sobre o Autor e listas; nada disso existia. Aqui está um primeiro texto de cada um.
 - A Conclusão ("Ainda na Ponte") usa só o que o livro já disse de você: dois endereços, Pato Branco, a ponte da Quarta, a Terça. Nenhum fato novo. Há um [PREENCHER] para os meninos, igual ao da Quinta.
-- "Sobre o Autor" está na voz do Chef Do, com os fatos que o livro já traz. Confira e complete (formação, cidade natal, o que mais quiser).
+- "Sobre o Autor" está na voz do Chef, com os fatos que o livro já traz. Confira e complete (formação, cidade natal, o que mais quiser).
 - A Lista de Músicas NÃO existe, porque a Introdução deixou de prometer trilha por capítulo. Se você quiser entregar a promessa, ela volta aqui.
 - A Lista de Provérbios reúne os versículos e ditados já usados; "panela quente a gente pega pelo cabo" e "a primeira panqueca sempre sai feia" são falas que eu escrevi para a Dona Valdete e para o Domingo; só ficam se forem de verdade.
 - A Lista de Livros cobre os autores citados no texto; confira edições.
@@ -13,6 +13,7 @@ ECO de 06/12/2026: "A Volta" ganhou duas frases que fecham com o Prólogo novo (
 NOITE DE SÁBADO (06/12/2026): com o apêndice do jejum (04c), "As Sete Pedras" passou a dizer "no fim do apêndice de cada dia" e ganhou um parágrafo sobre o espaço vazio entre a quarta e a quinta pedra (Marcos 16:3-4, a pedra removida). Lista de Receitas, versículos e ditados ganharam as linhas do jejum.
 MANTRA (06/12/2026), a pedido do autor: deixou de ser uma seção ("# Mantra Final") e entrou no fim de "A Sua Cozinha", antes de "Chef do que der". As três frases e a explicação são as mesmas; mudou só a costura.
 CUIDADO TEOLÓGICO: "justificar pelo caminho" pode soar a justificação pelas obras para leitor de igreja (Romanos 3:28). Por isso o texto diz, com todas as letras, que é a fé que justifica e que "a fé é o convite, o caminho é a resposta". Peça ao seu pastor (ou às tias) para ler esta seção antes de publicar. Os versículos novos estão em paráfrase ou em citação curta; confira todos na versão do livro. Nenhuma frase foi posta na boca de Jesus além das que estão na Bíblia.
+LISTAS de 07/12/2026: a Lista de Livros ganhou o Pressfield (*A Guerra da Arte*, do Prólogo, em "Quando a Resistência Quase Me Venceu"), e os versículos e os ditados ganharam as linhas da ficha extra "Cuide da Cabeça" (Quinta). "As Sete Pedras" não mudou: a ficha extra não leva pedra própria (a da Quinta já está no Apêndice 2), e o espaço vazio de que o texto fala continua sendo só o da noite do jejum.
 -->
 
 # Conclusão
@@ -44,7 +45,7 @@ Antes de ir, porém, preciso empilhar umas pedras. Você as viu pelo caminho.
 
 Obrigado por sentar à minha mesa.
 
-**O Chef Do**
+**O Chef**
 *(ainda na ponte, ainda cozinhando)*
 
 # O Caminho
@@ -68,7 +69,7 @@ Lidas assim, uma embaixo da outra, elas não são sete lições. São um caminho
 
 ---
 
-## A Oitava Pedra
+## O Fecho das Sete
 
 Eu não sou teólogo. Sou cozinheiro. Mas tem uma história que Jesus contou e que eu nunca consegui tirar da cabeça, porque ela não fala de receita. Fala de caminho.
 
@@ -114,7 +115,7 @@ Então, se você me pergunta o que justifica um cozinheiro, eu te respondo com a
 
 Eu mesmo saí uma vez, na fé, de balança na mão, tentando pesar o que não se pesa; te contei na primeira página. E não voltei por mérito de raciocínio. Fui buscado no meio do caminho, como o pródigo. É isso que me dá coragem de te dizer o que vem agora.
 
-A oitava pedra é essa, e eu não a inventei. Só copiei de quem sabe:
+Esta é a pedra que fecha as sete, e eu não a inventei. Só copiei de quem sabe:
 
 > **Saiu do caminho? Volta. O caminho é a volta.**
 
@@ -174,7 +175,7 @@ A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
 
 # Sobre o Autor
 
-Wesley Gomes da Silva, que todo mundo chama de Chef Do, tem quarenta anos, dois filhos, o Heitor e o Samuel, e uma esposa, a Daiana, que é a crítica mais severa e mais amorosa que um cozinheiro poderia ter. Trabalha com tecnologia há vinte anos e com cozinha há mais ou menos o mesmo tempo, desde que descobriu, em Cotia, que fazer batata de dez jeitos diferentes era mais barato do que sair para jantar.
+Wesley Gomes da Silva, que todo mundo chama de Chef, tem quarenta anos, dois filhos, o Heitor e o Samuel, e uma esposa, a Daiana, que é a crítica mais severa e mais amorosa que um cozinheiro poderia ter. Trabalha com tecnologia há vinte anos e com cozinha há mais ou menos o mesmo tempo, desde que descobriu, em Cotia, que fazer batata de dez jeitos diferentes era mais barato do que sair para jantar.
 
 Aprendeu a cozinhar com a mãe, Dona Valdete, que resolve qualquer geladeira vazia com a frase "vai ser de frango mesmo", e a repetir com o pai, Francisco de Assis, que ensina sem falar. Mora em São Carlos, no interior de São Paulo, e, enquanto este livro era escrito, dividia a vida com Pato Branco, no Paraná, onde descobriu que um colchão inflável pode ser a cama mais confortável do mundo.
 
@@ -208,10 +209,11 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 ### Versículos, na ordem em que aparecem
 
 - **Marcos 9:24**, **Romanos 11:33** e **Salmo 90:12** (Prólogo): eu creio, ajuda-me na minha falta de fé; inescrutáveis os seus caminhos; ensina-nos a contar os nossos dias.
-- **Lucas 6:45** (Introdução): a boca fala do que está cheio o coração.
+- **Lucas 6:45** (Introdução e Cuide da Cabeça, ficha extra da Quinta): a boca fala do que está cheio o coração.
 - **Romanos 12:2** (Quarta): não se amoldem ao padrão deste mundo.
 - **Tiago 1:19** e **João 4:14** (Apêndice 1): pronto para ouvir, tardio para falar; a água que tira a sede.
 - **Lucas 10:41-42** e **Filipenses 3:13-14** (Quinta): pouco é necessário; uma coisa faço.
+- **Salmo 141:3** e **Mateus 6:22** (Cuide da Cabeça, ficha extra da Quinta): vigia a porta dos meus lábios; os olhos são a lâmpada do corpo.
 - **Colossenses 3:23** e **Eclesiastes 9:7** (Sexta): como para o Senhor; come com alegria o teu pão.
 - **Provérbios 17:1** e **Provérbios 15:1** (Sábado): melhor um bocado seco com tranquilidade; a resposta branda desvia o furor.
 - **Mateus 4:4**, **Levítico 23:32**, **Joel 2:12-13**, **Mateus 5:24**, **Gálatas 5:23**, **Mateus 6:17-18** e **Marcos 16:3-4** (o Jejum, noite de sábado): não só de pão; de uma tarde a outra tarde; rasgai o coração, e não as vestes; primeiro o irmão, depois o altar; domínio próprio; lava o rosto; a pedra já estava removida. Também, em paráfrase: Gênesis 1 (houve tarde e manhã), Isaías 58 (o jejum que agrada a Deus), João 4 (a água que deixa sede de novo) e Atos 13:2-3.
@@ -236,6 +238,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - Quem não tem cão caça com gato (Quarta).
 - Vai ser de frango mesmo, e vai ficar uma delícia (Quinta, Dona Valdete).
 - Se não for fresco, o Bauru não vai ser bom (Quinta, Dona Valdete).
+- Em boca fechada não entra mosquito (Cuide da Cabeça, Quinta).
 - A diferença é a atenção (Sexta, o francês de Cotia).
 - Panela quente a gente pega pelo cabo (Sábado, Dona Valdete). [CONFIRMAR: é dela?]
 - Água mole em pedra dura, tanto bate até que fura (Domingo).
@@ -260,6 +263,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 
 *Os que estão por trás das receitas deste menu. Leia o que te der fome.*
 
+- **Steven Pressfield**, *A Guerra da Arte*. A Resistência, com nome (Prólogo).
 - **Greg McKeown**, *Essencialismo: a disciplinada busca por menos*. A metodologia da Dona Valdete, com nome.
 - **Stephen R. Covey**, *Os 7 Hábitos das Pessoas Altamente Eficazes*. De onde vêm os círculos da cebola.
 - **Epicteto**, *Encheirídion* (o *Manual*). O estoico da Quarta, em poucas páginas.
@@ -276,4 +280,4 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 
 # Contato com o Autor
 
-[PREENCHER: canal, redes, e-mail. Uma frase do Chef Do convidando a crítica: "aceito todos os temperos".]
+[PREENCHER: canal, redes, e-mail. Uma frase do Chef convidando a crítica: "aceito todos os temperos".]

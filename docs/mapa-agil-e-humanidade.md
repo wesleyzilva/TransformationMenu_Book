@@ -43,7 +43,7 @@ Os frameworks vieram depois, como receitas desses valores: o **Scrum** (ciclos c
 
 - **Velocidade não é o objetivo.** O ágil nasceu para entregar software mais rápido. O livro usa as práticas para entregar **presença**: o risoto que não aceita pressa, a lasanha que descansa quinze minutos, o fogo baixo da Quarta. A métrica do livro não é velocidade; é atenção.
 - **O "cliente" tem outro nome.** No ágil, tudo se orienta pelo valor para o cliente. No livro, a pergunta "para quem eu cozinho?" tem uma resposta que o Manifesto não tem: *como para o Senhor.* O propósito é maior do que a entrega.
-- **O fracasso tem perdão, não só aprendizado.** O ágil trata o erro como dado ("falhe rápido"). O livro trata o erro como dado **e** como ocasião de volta: o mexido à la Cozinheiro da Vida, o Catupiry da graça, a oitava pedra ("saiu do caminho? volta"). Aprender com o erro é Kaizen; ser perdoado dele é outra coisa, e o livro quer as duas.
+- **O fracasso tem perdão, não só aprendizado.** O ágil trata o erro como dado ("falhe rápido"). O livro trata o erro como dado **e** como ocasião de volta: o mexido à la Cozinheiro da Vida, o Catupiry da graça, o fecho das sete pedras ("saiu do caminho? volta"). Aprender com o erro é Kaizen; ser perdoado dele é outra coisa, e o livro quer as duas.
 - **A pessoa vem antes do processo, sempre.** Quando um framework atrapalha a mesa, o framework sai. O pote coringa da Segunda existe para isso: o plano serve à vida, não o contrário.
 - **O que se sistematiza é a ação, não a graça.** O Prólogo ("Quando Eu Tentei Pesar Deus") conta a vez em que o autor aplicou a régua da profissão à fé ("o que não se mede, não se gerencia") e se afastou; e a volta, que não veio por raciocínio. Dali sai o limite de todos os métodos do livro: eles organizam as mãos (a semana, a marmita, a brigada) e param na porta da graça. Nenhum quadro mede a fé. Salmo 90:12 ("ensina-nos a contar os nossos dias, para que alcancemos coração sábio") é o uso certo da contagem: contar para ganhar sabedoria, não para auditar o céu. Para quem lidera equipes, a tradução é direta: métrica serve ao trabalho; não mede o valor de uma pessoa.
 
@@ -68,7 +68,7 @@ Porque as quatro habilidades de um bom membro de equipe são as quatro de um bom
 - **Receber correção** (Domingo, Terça): quem não aceita o "falta sal" não cresce, no código nem na vida.
 - **Não trabalhar sozinho** (Sábado, Terça): sozinho vai rápido; junto vai longe.
 
-O ágil descobriu que times que fazem essas quatro coisas entregam melhor. O livro diz o que o ágil não precisava dizer: pessoas que fazem essas quatro coisas **vivem** melhor. E a oitava pedra fecha a conta: quando falhar em qualquer uma das quatro, volte. O caminho é a volta.
+O ágil descobriu que times que fazem essas quatro coisas entregam melhor. O livro diz o que o ágil não precisava dizer: pessoas que fazem essas quatro coisas **vivem** melhor. E o fecho das sete pedras fecha a conta: quando falhar em qualquer uma das quatro, volte. O caminho é a volta.
 
 ---
 

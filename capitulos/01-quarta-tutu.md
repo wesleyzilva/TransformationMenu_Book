@@ -4,7 +4,7 @@ REESTRUTURAÇÃO de 02/12/2026: o Apêndice 1 e a ponte saíram deste arquivo e 
 RECONSTRUÇÃO de 15/11/2026, aplicando o parecer-de-leitura.md e o publico-alvo.md (foco adulto 30–45):
 1. De treze seções para nove antes do apêndice. Genótipo e fenótipo viraram um parágrafo, sem as palavras gregas ("a sua vida é a distância entre o ingrediente que você recebeu e o prato que você serve"). Perfeição e Fogo Baixo foram fundidos. As três seções de app viraram uma ("No caderno ou com a IAí Chef"), que funciona sem o app.
 2. Cotia virou CENA, com diálogo, logo depois da ponte (seção 2), e passou a ser a história do capítulo. Os FATOS são seus (francês chato, estagiário da nobreza, batatas, "você sempre faz a mesma coisa", alho de vampiro, não ter dinheiro para sair); as FALAS são dramatização minha. Troque pelo que foi dito de verdade. O que era o trabalho em Cotia continua em aberto: uma frase sua resolve.
-3. A frase da ponte voltou para a voz curta da Dona Valdete ("Quem para no meio da ponte não chega em lugar nenhum, filho"). A versão longa anterior era voz do Chef Do.
+3. A frase da ponte voltou para a voz curta da Dona Valdete ("Quem para no meio da ponte não chega em lugar nenhum, filho"). A versão longa anterior era voz do Chef.
 4. Entrou o ditado prometido na Introdução ("quem não tem cão caça com gato") ao lado de "antes tarde do que nunca". Dos três trailers, ficaram dois (o francês na Sexta e a pergunta na Terça).
 5. Covey creditado nos três círculos, junto com a Isabella Barros Gama. Confirme como você conheceu a ideia.
 6. Linha dirigida ao homem que acha que livro assim é coisa de coach ("a minha cozinha nasceu de conta bancária"): tom do sub-segmento "homem 30–45".

@@ -10,7 +10,7 @@ Toda rodada revisa as mesmas três peças fixas e um dia:
 
 1. **Cardápio** (`capitulos/00-cardapio.md`), o sumário
 2. **Prólogo e Introdução** (`capitulos/00-prologo-e-introducao.md`)
-3. **O dia:** o capítulo e o apêndice que vem depois dele (no Sábado, também o apêndice do jejum)
+3. **O dia:** o capítulo e o apêndice que vem depois dele (no Sábado, também o apêndice do jejum; na Quinta, também a ficha extra "Cuide da Cabeça")
 4. **Conclusão** (`capitulos/08-conclusao-e-finais.md`), com "O Caminho" e as listas
 
 As peças fixas mudam a cada rodada (é para isso que a rodada existe). Por isso o pacote seguinte só se monta depois que a rodada anterior voltou e foi aplicada.
@@ -54,7 +54,7 @@ Se a pasta da rodada já tiver `RESPOSTA.md`, o script não a sobrescreve: as pe
 | 04 | Segunda | `06` + `06b` | — |
 | 05 | Terça | `07` + `07b` | — |
 | 06 | Quarta | `01` + `01b` | — |
-| 07 | Quinta | `02` + `02b` | — |
+| 07 | Quinta | `02` + `02b` + `02c` (a ficha extra, Cuide da Cabeça) | — |
 
 ---
 

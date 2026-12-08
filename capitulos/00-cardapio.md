@@ -6,6 +6,7 @@ NOME: "Cardápio" é sugestão (o livro chama a própria estrutura de cardápio 
 AS PERGUNTAS DE CADA DIA são as mesmas da tabela do ciclo no README; a da noite de sábado é a do apêndice do jejum.
 MANTRA (06/12/2026): a entrada "Mantra Final · Coração Ensinável" saiu; o mantra agora fecha "A Sua Cozinha", dentro da Conclusão.
 FALTA: Dedicatória e Agradecimentos ainda estão só no rascunho original; entram aqui quando forem revisados.
+07/12/2026: o Prólogo ganhou "Quando a Resistência Quase Me Venceu" e a Quinta ganhou a ficha extra "Cuide da Cabeça" (02c, sem pedra própria: a da Quinta já está no Apêndice 2).
 -->
 
 # Cardápio
@@ -27,7 +28,7 @@ Se não souber por onde começar, escolha pela pergunta.
 ## Entrada
 
 **Prólogo · O Cardápio da Confusão**
-Quando Eu Tentei Pesar Deus · Para quem é este livro
+Quando Eu Tentei Pesar Deus · Quando a Resistência Quase Me Venceu · Para quem é este livro
 
 **Introdução**
 Do Prólogo ao Cardápio · Por Que um Livro de Cozinha Fala de Scrum · Um Dia, Uma Receita, Uma Vida · O Que Mais Vem em Cada Capítulo · Um Ecossistema Para a Sua Transformação
@@ -43,6 +44,7 @@ Apêndice 1 · IAágua: o Algoritmo da Sede
 **Capítulo 2 · Quinta-feira: O Dia do Bauru Acolhedor**
 *Estou sofrendo pelo rosbife que falta?*
 Apêndice 2 · O Framework do Foco Divino
+Ficha extra · Cuide da Cabeça
 
 **Capítulo 3 · Sexta-feira: Do caos ao Risoto da recompensa**
 *Pra quem eu estou realmente cozinhando?*
@@ -75,7 +77,7 @@ Apêndice 7 · A Metodologia do Companheiro de Cozinha
 **Conclusão · Ainda na Ponte**
 
 **O Caminho**
-As Sete Pedras · A Oitava Pedra · Mudar de Direção · O Mal Vem Sozinho · A Volta · Para Ouvir e Fazer · A Sua Cozinha
+As Sete Pedras · O Fecho das Sete · Mudar de Direção · O Mal Vem Sozinho · A Volta · Para Ouvir e Fazer · A Sua Cozinha
 
 ---
 

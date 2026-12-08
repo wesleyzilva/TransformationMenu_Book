@@ -6,7 +6,7 @@
 
 **Autor:** Wesley Gomes da Silva (o Chef, "Chef do que der")
 **Idioma original:** português do Brasil
-**Situação:** em andamento (sete capítulos, oito apêndices e a Conclusão escritos; o oitavo é o do jejum, na noite de sábado; em revisão cruzada, um dia por vez)
+**Situação:** em andamento (sete capítulos, nove apêndices e a Conclusão escritos; o oitavo é o do jejum, na noite de sábado, e o nono é o "Cuide da Cabeça", a ficha extra da Quinta; em revisão cruzada, um dia por vez)
 
 **Idiomas:** Português (este arquivo) · [English](README.en.md)
 
@@ -102,6 +102,7 @@ Introdução ...... O método, por que um livro de cozinha fala de Scrum, o ecos
 Sete capítulos diários, cada um seguido do seu apêndice
   (capítulo → apêndice, com a ferramenta do dia e uma "pedra do caminho" → ponte)
   e, entre o Sábado e o Domingo, a noite do jejum: um apêndice sem prato e sem pedra
+  e, depois do Apêndice 2, a ficha extra da Quinta ("Cuide da Cabeça"), sem pedra própria
 Conclusão ....... "Ainda na Ponte"
 O Caminho ....... as sete pedras reunidas, a mensagem final e, no fim, o mantra "Coração Ensinável"
 Sobre o Autor
@@ -118,7 +119,7 @@ O livro é **um ciclo, não uma linha reta**: começa na Quarta (a ponte) e term
 | # | Dia | Prato | Verbo | Pergunta do dia | Apêndice (ferramenta) | Versículo âncora |
 |---|---|---|---|---|---|---|
 | 1 | **Quarta** | Tutu à Mineira | **Começar** | Será que consigo cozinhar sozinho? | **Ap. 1:** IAágua, o Algoritmo da Sede | Romanos 12:2 |
-| 2 | **Quinta** | Bauru de Frango | **Escolher** | Estou sofrendo pelo rosbife que falta? | **Ap. 2:** O Framework do Foco Divino | Lucas 10:41-42 |
+| 2 | **Quinta** | Bauru de Frango | **Escolher** | Estou sofrendo pelo rosbife que falta? | **Ap. 2:** O Framework do Foco Divino (e a ficha extra **Cuide da Cabeça**) | Lucas 10:41-42 |
 | 3 | **Sexta** | Risoto de Cogumelos | **Celebrar** | Pra quem eu estou realmente cozinhando? | **Ap. 3:** A Ferramenta do Propósito | Colossenses 3:23 |
 | 4 | **Sábado** | Macarronada da Mama | **Pacificar** | Prato perfeito ou cozinheiro em paz? | **Ap. 4:** A Ferramenta do Lar Tranquilo | Provérbios 17:1 |
 | · | **Noite de sábado** | Nenhum: o prato vazio | **Esvaziar** | Do que você anda se alimentando? | **O Jejum:** de uma tarde a outra tarde (sem pedra) | Mateus 4:4 |
@@ -129,7 +130,7 @@ O livro é **um ciclo, não uma linha reta**: começa na Quarta (a ponte) e term
 **Como as respostas se encadeiam:**
 *Começar* (coragem) → *Escolher* (foco) → *Celebrar* (sentido) → *Pacificar* (clima) → [*Esvaziar* (espaço), na noite de sábado] → *Aprimorar* (prática) → *Organizar* (sistema) → *Unir* (comunidade) → volta a *Começar*, agora acompanhado.
 
-**As sete pedras do caminho.** Cada apêndice termina com uma frase curta, a "pedra" do dia. Na Conclusão, em "O Caminho", as sete se juntam (com a imagem das pedras do Jordão, Josué 4): *Bebe água. Começa com o que tem.* · *Pouco é necessário.* · *Como para o Senhor.* · *Paz antes do prato.* · *De novo, só que melhor.* · *O mal vem sozinho. O bem, você busca.* · *Sozinho vai rápido. Junto vai longe.* A mensagem final do livro nasce delas: a justificação está na escolha do caminho (a parábola dos dois filhos, Mateus 21), e sair do caminho se resolve voltando. O apêndice do jejum é o único sem pedra: ele termina num domingo, o dia em que a pedra do túmulo amanheceu removida (Marcos 16:3-4).
+**As sete pedras do caminho.** Cada apêndice termina com uma frase curta, a "pedra" do dia. Na Conclusão, em "O Caminho", as sete se juntam (com a imagem das pedras do Jordão, Josué 4): *Bebe água. Começa com o que tem.* · *Pouco é necessário.* · *Como para o Senhor.* · *Paz antes do prato.* · *De novo, só que melhor.* · *O mal vem sozinho. O bem, você busca.* · *Sozinho vai rápido. Junto vai longe.* A mensagem final do livro nasce delas: a justificação está na escolha do caminho (a parábola dos dois filhos, Mateus 21), e sair do caminho se resolve voltando. O apêndice do jejum não leva pedra: ele termina num domingo, o dia em que a pedra do túmulo amanheceu removida (Marcos 16:3-4). A ficha extra da Quinta ("Cuide da Cabeça") também não leva pedra própria, porque a da Quinta já está no Apêndice 2.
 
 ---
 
@@ -256,6 +257,7 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
     ├── 01b-apendice-1-iaagua.md    Apêndice 1: IAágua, o Algoritmo da Sede
     ├── 02-quinta-bauru.md          Cap. 2 (Quinta)
     ├── 02b-apendice-2-foco-divino.md   Apêndice 2: O Framework do Foco Divino
+    ├── 02c-apendice-cuide-da-cabeca.md Ficha extra da Quinta: Cuide da Cabeça (sem pedra própria)
     ├── 03-sexta-risoto.md          Cap. 3 (Sexta)
     ├── 03b-apendice-3-proposito.md Apêndice 3: A Ferramenta do Propósito
     ├── 04-sabado-macarronada.md    Cap. 4 (Sábado)
@@ -270,7 +272,7 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
     └── 08-conclusao-e-finais.md    Conclusão, O Caminho (com o mantra no fim), Sobre o Autor, listas
 ```
 
-**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). Duas exceções, que mantêm a ordem: `00-cardapio.md` (o "c" vem antes do "p" do Prólogo) e `04c-apendice-jejum.md` (o apêndice a mais do Sábado, que não tem número). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
+**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). Três exceções, que mantêm a ordem: `00-cardapio.md` (o "c" vem antes do "p" do Prólogo), `02c-apendice-cuide-da-cabeca.md` (a ficha extra da Quinta, que não tem número) e `04c-apendice-jejum.md` (o apêndice a mais do Sábado, que não tem número). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
 
 Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mudado ou inventado, para o autor conferir.
 
@@ -281,17 +283,18 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 | Parte | Situação |
 |---|---|
 | Cardápio (sumário) | Escrito em 06/12; promete que cada dia se lê sozinho, com o Prólogo e a Conclusão |
-| Prólogo e Introdução | Escritos; o Prólogo traz "Quando Eu Tentei Pesar Deus" (**um [PREENCHER]:** como foi a volta); a seção 2 explica por que um livro de cozinha fala de Scrum |
+| Prólogo e Introdução | Escritos; o Prólogo traz "Quando Eu Tentei Pesar Deus" (**um [PREENCHER]:** como foi a volta) e, desde 07/12, "Quando a Resistência Quase Me Venceu" (a partir de um ditado; **dois [PREENCHER]:** por que "sorte" e o que fez continuar); a seção 2 explica por que um livro de cozinha fala de Scrum |
 | Cap. 1, Quarta | Escrito; Cotia em cena; nova seção "Por Que Mudar?" |
-| Cap. 2, Quinta | Escrito pelo autor, com a história de Pato Branco. **Dois [PREENCHER]:** onde estavam e estão os filhos |
+| Cap. 2, Quinta | Escrito pelo autor, com a história de Pato Branco e, desde 07/12, a seção "A Porta que Eu Não Precisava Abrir" (a partir de um ditado). **Três [PREENCHER]:** onde estavam e estão os filhos (dois) e o que o autor pensou na conversa com a diretora |
 | Cap. 3, Sexta | Escrito, em tom de boteco, com a pimenta reduzida. Nomeia a metodologia (product thinking) e a ferramenta (a Pergunta Secreta). O Apêndice 3 é o **piloto da ficha técnica** |
 | Cap. 4, Sábado | Escrito. **O almoço é andaime:** espera a história real da mesa da família |
 | Cap. 5, Domingo | Escrito. **O "de novo" do pai é andaime:** espera uma lembrança real |
 | Cap. 6, Segunda | Escrito, na voz do treinador; a marmita em videochamada com a Daiana |
 | Cap. 7, Terça | Escrito, com a cena da brigada. **Dois [PREENCHER]:** a noite em que a IAí Chef nasceu e o encontro da cena |
 | Apêndices 1 a 7 | Escritos, em arquivo próprio, com pedra do caminho e ponte |
+| Ficha extra da Quinta ("Cuide da Cabeça") | Escrita em 07/12 a partir do ditado do autor. A metodologia (entra lixo, sai lixo), a ferramenta (Lista de Convidados e Peneira), o ritual, o Tempo e o Rende são sugestão a aprovar. Sem pedra própria |
 | Apêndice da noite de sábado (o Jejum) | Escrito em 06/12. **Um [PREENCHER]:** a primeira lembrança de jejum. O aviso de saúde pede a leitura de um médico |
-| Revisão cruzada | Rodada 01 (Sexta) montada de novo em 06/12, à noite, com o piloto da ficha técnica e o prompt revisado; aguardando a resposta da IA revisora |
+| Revisão cruzada | Rodada 01 (Sexta) montada de novo em 06/12, à noite, com o piloto da ficha técnica e o prompt revisado; aguardando a resposta da IA revisora. Em 07/12 os sete pacotes foram refeitos, porque o Prólogo e o Cardápio mudaram e a Quinta ganhou a ficha extra |
 | Conclusão, O Caminho (com o mantra no fim), Sobre o Autor | Escritos. O mantra "Coração Ensinável" deixou de ser seção (06/12) e fecha "A Sua Cozinha". "O Caminho" pede leitura do pastor (ver nota no arquivo) |
 | Listas complementares | Receitas, provérbios e versículos, livros: escritas. Músicas: a promessa foi retirada da Introdução. Contato: a preencher |
 | Roteiro de gravação (audiobook) | Quarta pronta; os outros seguem conforme a gravação avança |
@@ -313,9 +316,9 @@ Para cumprir a promessa do Cardápio (cada dia se lê sozinho), o livro passa po
 ## Pendências
 
 - **Rodar a revisão cruzada**, começando pela Sexta (rodada 01 montada em `revisao/rodada-01-sexta/`).
-- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Noite de sábado, Terça, Conclusão, Sobre o Autor): como foi a volta à fé (Prólogo), a primeira lembrança de jejum (noite de sábado), onde estavam e estão os filhos, a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
+- **Preencher os marcadores `[PREENCHER]`** (Prólogo, Quinta, Noite de sábado, Terça, Conclusão, Sobre o Autor): como foi a volta à fé e, na Resistência, por que "sorte" e o que fez continuar (Prólogo), a primeira lembrança de jejum (noite de sábado), onde estavam e estão os filhos e o que pensou na conversa com a diretora (Quinta), a noite em que a IAí Chef nasceu, o encontro da cena da Terça, formação e contato.
 - **Trocar as histórias-andaime pelas reais:** o almoço do Sábado, o "de novo" do Domingo, a cena da Terça. Cada arquivo lista no cabeçalho o que é invenção.
-- **Decidir o nome do autor no livro:** a apresentação do Prólogo passou a dizer "mais um Chef" (17/11), mas o resto do livro ainda diz "Chef Do".
+- **Nome do narrador:** decidido em 08/12: só "Chef", nunca "Chef Do" no texto. Os capítulos e o guia já estão trocados.
 - **Pedir ao pastor (ou às tias) que leia "O Caminho"**, na Conclusão, e o apêndice do jejum: as duas mensagens (justificação e caminho; jejum como pedido de perdão) foram escritas com cuidado para não soar a justificação pelas obras, e merecem um segundo olhar.
 - **Pedir a um médico de confiança que leia o aviso de saúde** do apêndice do jejum.
 - **Atualizar o `README.en.md`**, parado antes da reestruturação dos apêndices.

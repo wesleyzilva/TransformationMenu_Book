@@ -22,7 +22,7 @@ NOTAS PARA REVISÃO DO AUTOR (apague ao finalizar)
 
 ---
 
-### Aviso do Chef Do (leia antes de continuar)
+### Aviso do Chef (leia antes de continuar)
 
 **ATENÇÃO:** este capítulo foi escrito numa sexta-feira, às sete da noite, depois de uma semana que me deu vontade de jogar a panela na parede.
 
@@ -30,7 +30,7 @@ A linguagem aqui é de **boteco**. Vai escapar um palavrão, vai ter piada ruim,
 
 Se você é a Dona Valdete, minha mãe: **mãe, a senhora pode ler. Só segura a colher de pau.** Eu te amo, a senhora me ensinou tudo que presta, e este capítulo foi escrito pelo outro lado de mim, aquele que a senhora fingiu nunca ter visto.
 
-Se você é qualquer outra pessoa: **bem-vindo ao lado B do Chef Do.**
+Se você é qualquer outra pessoa: **bem-vindo ao lado B do Chef.**
 
 Por que mudar o tom? Porque dia de semana tem personalidade. Quarta é ponte e pede coragem. Quinta é cozinha de mãe e pede colo. Mas a sexta-feira, meus amigos, a sexta-feira **tem fome de recompensa, e fome de recompensa não fala bonito.**
 
@@ -71,7 +71,7 @@ Essa recompensa tem nome: **risoto.**
 
 ## 2. Risoto é arroz com complexo de superioridade
 
-Deixa eu te contar uma coisa que o Chef Do aprendeu do jeito mais humilhante possível.
+Deixa eu te contar uma coisa que o Chef aprendeu do jeito mais humilhante possível.
 
 Lembra do francês chato pra caramba, aquele meu patrão lá em Cotia, com ar de nobreza europeia surreal? Aquele mesmo, do capítulo da Quarta, que tinha um estagiário que dizia que meus alhos eram tão grandes que vampiro sentia de longe.
 
@@ -105,7 +105,7 @@ Pois é. Nem eu.
 
 ## 3. Pra quem diabos você está cozinhando?
 
-Agora vem a parte em que o Chef Do tira o avental de boteco e coloca o de pastor por um minuto. Aguenta aí.
+Agora vem a parte em que o Chef tira o avental de boteco e coloca o de pastor por um minuto. Aguenta aí.
 
 Tem uma pergunta que eu aprendi a fazer na sexta-feira e que mudou o sabor da minha vida. Uma pergunta que eu chamo de **A Pergunta Secreta do Chef:**
 
@@ -143,7 +143,7 @@ Na firma, a gente tem nome chique pra isso: *product thinking*. Antes de constru
 - **300 g de arroz arbóreo (ou carnaroli).** *A sua semana.* É o grão base. E uma regra de ouro: **não lava!** Se você lavar o arroz, joga fora o amido que vai virar o creme. A lição é: não lava os dias que você viveu. O que parecia sujeira é justamente o que vai dar cremosidade ao final.
 - **1 litro de caldo de legumes ou frango, quente, numa panela do lado, em fogo baixo.** *Os seus recursos.* Fé, família, amigos, dinheiro, sono. E lembra: se você joga caldo frio, o risoto trava. Se você chega na sexta sem recurso nenhum, sem sono, sem fé, sem ninguém, a semana não cozinha. Mantenha o caldo quentinho.
 - **300 g de cogumelos (metade paris, metade shimeji).** *O que cresceu no escuro.* Cogumelo cresce onde ninguém vê. É o esforço invisível da sua semana: a ligação difícil que você fez, o e-mail que você respondeu com educação mesmo querendo mandar o cara pastar, a paciência que você teve com seu filho. Lembra da água do Apêndice 1, aquele ingrediente que ninguém vê e sem o qual nada cozinha? Pois é: o esforço invisível é a água da sua semana, e aqui ele vira ingrediente.
-- **1 cebola pequena e 2 dentes de alho.** *Os fundamentos.* A cebola de novo, porque cebola é o Chef Do em forma de legume: tem camada, faz chorar e todo prato bom começa com ela.
+- **1 cebola pequena e 2 dentes de alho.** *Os fundamentos.* A cebola de novo, porque cebola é o Chef em forma de legume: tem camada, faz chorar e todo prato bom começa com ela.
 - **2 colheres (sopa) de azeite e 1 colher de manteiga.** *A energia.* O que faz as coisas escorregarem.
 - **150 ml de vinho branco seco.** *A celebração.* O vinho entra em duas partes: **um pouco na panela, o resto no copo do cozinheiro.** Quem cozinha merece. (Dai, essa é pra você, degustadora oficial de todas as minhas tentativas.)
 - **50 g de manteiga gelada e 60 g de parmesão ralado na hora.** *A recompensa.* Esse é o pulo do gato do risoto. Eles só entram no final, **com o fogo apagado**. Recompensa não se cozinha, se serve depois do trabalho feito.
@@ -178,7 +178,7 @@ Essa é a *mantecatura*, a palavra italiana pra "o momento em que o risoto fica 
 **9. Serve num prato fundo, bate o fundo do prato na mesa de leve (pra ele fazer "onda"), e finaliza com salsinha, pimenta e as raspas de limão.**
 O risoto bom **escorre**, não fica parado feito cimento. Se escorrer, você ganhou a semana.
 
-**Dica do Chef Do:** coloca um som. Abre o vinho. Chama a Dai. Risoto bem feito, vinho branco gelado e uma mulher que sabe criticar com carinho: *vocês entenderam.* A recompensa é isso.
+**Dica do Chef:** coloca um som. Abre o vinho. Chama a Dai. Risoto bem feito, vinho branco gelado e uma mulher que sabe criticar com carinho: *vocês entenderam.* A recompensa é isso.
 
 ---
 
@@ -218,7 +218,7 @@ O risoto bom **escorre**, não fica parado feito cimento. Se escorrer, você gan
 
 ## 6. Recompensa de verdade versus recompensa de mentira
 
-Vamos fazer uma tabelinha, que o Chef Do gosta de tabelinha:
+Vamos fazer uma tabelinha, que o Chef gosta de tabelinha:
 
 | | **Recompensa de mentira** | **Recompensa de verdade (o risoto)** |
 |---|---|---|

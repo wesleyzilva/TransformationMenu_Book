@@ -5,6 +5,7 @@ VERSÍCULOS: Filipenses 3:13-14 e Lucas 10:42 (Almeida Revista e Atualizada; con
 PREPARO PARA A RODADA 07 (06/12/2026): ficha técnica no modelo da Sexta (03b). Metodologia: o essencialismo, com os três movimentos. Ferramenta: o Filtro dos Três Pratos (o capítulo o apresenta no caderno como o Cardápio do Essencial). Ritual: os quatro passos de domingo à noite. Os três movimentos saíram da seção "Como usar" e viraram a metodologia.
 CORRIGIDO: a pergunta 3 do filtro falava só em "quem eu sou"; o terceiro prato é trabalho (o capítulo tem "Prato 3, Trabalho"), e a pergunta agora diz isso.
 TEMPO E RENDE: sugestões minhas; confirme.
+FICHA EXTRA (07/12/2026): depois deste apêndice vem a ficha extra "Cuide da Cabeça" (02c, os olhos e a boca). O "Para Fechar a Quinta" (a ponte para a Sexta) foi para o fim dela, sem mudar o texto; aqui ficou uma ponte curta, "Antes de Fechar a Quinta", como o Apêndice 4 faz com a noite de sábado.
 -->
 
 # Apêndice 2
@@ -37,7 +38,7 @@ Greg McKeown escreveu o livro *Essencialismo: A Disciplinada Busca por Menos*, u
 
 O essencialismo não é minimalismo decorativo. Não é viver com pouco por princípio estético. É uma disciplina de decisão: identificar o que é absolutamente essencial e eliminar tudo o que não é, para que você possa fazer o que importa com excelência, em vez de fazer tudo de forma mediana.
 
-Na linguagem do Chef Do: é preferir um Bauru com quatro ingredientes perfeitos a uma marmita com doze ingredientes sem sentido.
+Na linguagem do Chef: é preferir um Bauru com quatro ingredientes perfeitos a uma marmita com doze ingredientes sem sentido.
 
 O Framework do Foco Divino é esse essencialismo com um endereço: o *"uma coisa faço"* de Paulo, junto com a geladeira da minha mãe.
 
@@ -139,18 +140,8 @@ Lembra dos três Baurus lá da receita? A versão clássica, a versão padaria e
 
 ---
 
-## Para Fechar a Quinta
+## Antes de Fechar a Quinta
 
-A Quinta nos ensinou que o essencial não é o mais caro, é o mais presente. Que a melhor refeição não é a mais elaborada, mas a mais intencional. Que às vezes Deus nos tira de uma cozinha cheia e nos coloca numa cozinha vazia, justamente para descobrirmos que sabemos cozinhar de verdade.
+A Quinta ainda não acabou. Falta uma ficha, curta, sobre as duas portas por onde o essencial entra na cabeça e sai dela: os olhos e a boca.
 
-A metodologia da Dona Valdete não tem nome bonito nem certificado internacional. Tem coador de pano, toalha na cintura e a sabedoria de quem já preparou muitas refeições com o que tinha, e nunca deixou ninguém sair com fome.
-
-Amanhã o cardápio muda de tom. A semana chega ao ponto de fervura máxima, o cansaço é real e a tentação de largar tudo e pedir pizza é grande. Mas existe uma receita para exatamente esse momento: um prato que exige paciência e retribui com uma recompensa que sabe a propósito. Vista o avental: o risoto está esperando.
-
-Um aviso, porém: amanhã o Chef Do vai estar de **boca mais suja.** Sexta-feira tem fome de recompensa, e fome de recompensa não fala bonito. Mãe, se a senhora estiver lendo: pode continuar. Só segura a colher de pau.
-
-Mas isso é assunto para amanhã.
-
-Hoje, ainda é quinta-feira.
-
-**Hoje, ainda dá tempo de sentar.**
+**Até a ficha extra.**

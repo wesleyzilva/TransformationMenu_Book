@@ -49,7 +49,7 @@ Esta noite é para essa fome. E a pergunta dela é simples, e incômoda: **do qu
 
 ### Para que serve
 
-**Para a alma, o jejum é um pedido de perdão.** Uma conciliação. Num tempo de crise, o profeta Joel chamou o povo de volta *"com jejuns, com choro e com pranto"*, e logo emendou: *"Rasgai o vosso coração, e não as vossas vestes"* (Joel 2:12-13). O verbo que vem antes de tudo é *convertei-vos*: voltai. É o mesmo verbo da oitava pedra, lá no fim do livro. O jejum é o corpo inteiro dizendo o que a boca, às vezes, não consegue: Senhor, eu saí do caminho; estou voltando.
+**Para a alma, o jejum é um pedido de perdão.** Uma conciliação. Num tempo de crise, o profeta Joel chamou o povo de volta *"com jejuns, com choro e com pranto"*, e logo emendou: *"Rasgai o vosso coração, e não as vossas vestes"* (Joel 2:12-13). O verbo que vem antes de tudo é *convertei-vos*: voltai. É o mesmo verbo do fecho das sete pedras, lá no fim do livro. O jejum é o corpo inteiro dizendo o que a boca, às vezes, não consegue: Senhor, eu saí do caminho; estou voltando.
 
 Mas cuidado, porque aqui mora a armadilha que eu confessei no Prólogo. **O jejum não compra perdão.** O perdão já tem preço pago, e não fomos nós que pagamos. Se jejum fosse moeda, a graça virava salário. Isaías conta de um povo que jejuava e reclamava porque Deus não dava recibo; e Deus respondeu que aquele jejum era feito de briga e de dedo apontado. Jejum é pedido, não pagamento. A gente não jejua para mover Deus. Jejua para se mover até Ele.
 

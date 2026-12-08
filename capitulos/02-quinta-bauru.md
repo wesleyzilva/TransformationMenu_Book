@@ -1,6 +1,6 @@
 <!--
 REVISÃO DO CAPÍTULO 2 (Quinta-feira). NOTAS PARA O AUTOR (apague ao finalizar)
-Esta versão SUBSTITUI a anterior do repositório (mãe como narradora, ~7.500 palavras). Base: o capítulo que você construiu com o Claude (Chef Do narrando, história de Pato Branco, essencialismo como metodologia, tom do seu caderno), alinhado à espinha do repositório. Tamanho: ~4.300 palavras, dentro da meta de ~5.000.
+Esta versão SUBSTITUI a anterior do repositório (mãe como narradora, ~7.500 palavras). Base: o capítulo que você construiu com o Claude (Chef narrando, história de Pato Branco, essencialismo como metodologia, tom do seu caderno), alinhado à espinha do repositório. Tamanho: ~4.300 palavras, dentro da meta de ~5.000.
 O que mudou em relação à versão que você colou no manuscrito:
 1. Restaurei a cena de chegada (café passado, toalha na cintura, banco que range), porque o Apêndice 2, a ponte e o título "De Volta ao Banco que Range" já citavam esses detalhes sem que eles aparecessem no capítulo.
 2. Acrescentei as peças da espinha que faltavam: Pausa e Respiração, Desafio da Quinta, atividade com a IAí Chef e o bloco "Ligação com o resto do cardápio". Pausa, Desafio e atividade foram adaptados do capítulo anterior do repositório.
@@ -19,7 +19,8 @@ SE A SEXTA MANTIVER O TOM DE BOTECO: o aviso à mãe no fim deste capítulo já 
 REESTRUTURAÇÃO de 02/12/2026: o Apêndice 2 e a ponte saíram deste arquivo e estão em 02b-apendice-2-foco-divino.md. O capítulo termina com a passagem para o apêndice.
 RECONSTRUÇÃO de 15/11/2026 (foco adulto): o capítulo agora ABRE na cozinha ("Cruzando a Porta") e o mantra vem depois; o parágrafo abstrato do silêncio foi reduzido a duas frases e colocado no instante em que ela ouve; o Apêndice 2 tem um nome só (Framework do Foco Divino, com os três movimentos e os quatro passos dentro); nada assume o app ("no caderno ou com a IAí Chef", sem badge). Dois marcadores [PREENCHER] marcam a trava número 1 do parecer: onde estavam e estão o Heitor e o Samuel. Eu não inventei isso de propósito. O aviso final à sua mãe mudou porque a Sexta baixou o volume de palavrão.
 VERSÍCULO (06/12): a epígrafe de Lucas 10:41-42 é a ARA (bible.com, versão 1608), cortada antes de "ou mesmo uma só coisa", sem marca de corte. O texto completo da ARA é "Entretanto, pouco é necessário ou mesmo uma só coisa". Se cortar, marque o corte com reticências.
-PREPARO PARA A RODADA 07 (06/12/2026): o parágrafo de método antes de "O Paradoxo do Sucesso" nomeia o essencialismo (metodologia) e o Filtro dos Três Pratos (ferramenta), e o fecho aponta para o Apêndice 2. A pedra "Pouco é necessário." nasce aqui, na própria epígrafe.
+PREPARO PARA A RODADA 07 (06/12/2026): o parágrafo de método (no fim de "O Modo de Preparo") nomeia o essencialismo (metodologia) e o Filtro dos Três Pratos (ferramenta), e o fecho aponta para o Apêndice 2. A pedra "Pouco é necessário." nasce aqui, na própria epígrafe.
+ENCAIXE DE 07/12/2026 (ditado do autor; a Quinta foi a escolha, a Quarta era a alternativa): a seção nova "A Porta que Eu Não Precisava Abrir" entra antes de "O Paradoxo do Sucesso" e termina apontando para a ficha extra "Cuide da Cabeça" (02c). VEM DO AUTOR: a adolescência (o sexo, as drogas e o rock and roll, "isso consome e não é consumido", e a "necessidade" de inúmeras experiências), a frase que a esposa diz há quinze anos (não precisamos abrir a porta de certas oportunidades; elas podem existir só na mente), os quarenta e dois anos, a diretora de colégio numa cidade de menos de dois mil habitantes, o projeto de cosméticos com pinhas na escola pública, a professora que nunca saiu da cidade e a outra mãe, de muitas cidades, cansada e ansiosa. SUGESTÕES MINHAS (troque pelas suas): a frase "essa conversa é para outra mesa" (fecha a porta sem entrar nela, como você pediu), a pimenta, "nenhuma panela cara", o fecho sobre quem decide a porta ("por escolha ou por medo de perder alguma coisa"), o parágrafo final que nomeia a metodologia (ingrediente passado estraga o prato) e a ferramenta (a Lista de Convidados e a Peneira) da ficha extra, e a sexta provocação. LEITURAS QUE FIZ DO DITADO, confirme: "a mais horrível oportunidade" virou "oportunidade" entre aspas, como ironia; "professora mestra" virou "professora com mestrado"; a frase da esposa está sem aspas, como sua; o trecho "com na hecer a necessidade de ter inúmeras experiências" chegou ilegível, e li como "veio junto a necessidade de ter inúmeras experiências"; "consome e não é consumido" li como: consome a gente e nunca se esgota, nunca se satisfaz; e não assumi que a Daiana estava na conversa. Se "pinhas" forem as da araucária, o leitor de fora do Sul talvez precise de meia frase. UM [PREENCHER]: o que você pensou naquela conversa. Se quiser um espelho pronto: a mãe inquieta com "muitas coisas" é a Marta da epígrafe, e a professora de uma coisa só é a parte boa de Maria, sem dizer que uma é melhor do que a outra. TROCA DE 08/12/2026: "Conheci o álcool" virou "Conheci o sexo, as drogas e o rock and roll", a pedido seu, sem detalhar o que cada palavra significou; a "ressaca" e o "junto com ele" saíram, porque eram do álcool. FECHO MOVIDO: "Para Fechar a Quinta" (a ponte para a Sexta) foi para o fim da ficha extra, como foi feito com o Apêndice 4 e a noite de sábado.
 -->
 
 # Capítulo 2
@@ -217,6 +218,24 @@ Esse é o método da Quinta, em língua de cozinha. A **metodologia** se chama *
 
 ---
 
+## A Porta que Eu Não Precisava Abrir
+
+Nasci em lar cristão e, mesmo assim, na adolescência apareceu a "oportunidade" de conhecer o mundo. Escrevo oportunidade com as aspas mais desconfiadas que o teclado permite. Conheci o sexo, as drogas e o rock and roll. Não vou abrir aqui o que cada uma das três significou para mim: essa conversa é para outra mesa. Fica só o que aprendi, que cabe numa linha: isso consome e não é consumido. E veio junto uma coisa mais traiçoeira do que qualquer uma das três: a sensação de que eu precisava de inúmeras experiências, como quem acha que só conhece o bairro depois de almoçar em todas as casas da rua.
+
+Levei mais de duas décadas para entender o que a Daiana me diz há quinze anos: a gente não precisa abrir a porta de certas oportunidades. Algumas podem existir só na nossa cabeça. A gente sabe que estão lá, e pronto. É como a pimenta. Sei que ela existe, sei o que faz, sei que arde. Não preciso passar o dedo nela e depois coçar o olho para ter a experiência.
+
+A ficha caiu quando eu tinha quarenta e dois anos, numa conversa. Uma diretora de colégio, numa cidade de menos de dois mil habitantes, me contou de um projeto: alunos da escola pública fazendo cosméticos com pinhas, com uma professora com mestrado que se interessou pelo assunto. E contou, de passagem, que essa professora nunca tinha saído daquela cidade.
+
+Repare nos ingredientes: uma cidade pequena, uma escola pública, pinhas e uma professora curiosa. Nenhuma panela cara. E tinha cosmético saindo dali.
+
+Na mesma conversa estava uma outra mãe. Tinha morado em várias cidades, tinha experiência de sobra e estava, dava para ver, cansada e ansiosa. Não conto para julgar ninguém: cansaço e ansiedade eu conheço de dentro da minha própria cozinha. Conto porque as duas cenas, juntas, disseram mais do que qualquer palestra. [PREENCHER: o que você pensou ali, em duas ou três frases suas.]
+
+Isso não é elogio à imobilidade. Eu mesmo estou no meio de uma mudança, e foi escolha. A diferença está em quem decide a porta: abrir porque eu escolhi, ou porque tenho medo de estar perdendo alguma coisa.
+
+Se há portas que eu escolho não abrir, há duas que ficam abertas o dia inteiro: os olhos e a boca. A regra da despensa vale para elas: ingrediente passado estraga o prato. Eu cuido das duas com uma Lista de Convidados para os olhos e uma Peneira para a boca, e a receita está numa ficha extra, depois do Apêndice 2: **Cuide da Cabeça.**
+
+---
+
 ## O Paradoxo do Sucesso: Quando Menos Vira Mais
 
 A casa em São Carlos era boa. Era nossa. Mas também tinha custos, manutenção, a pressão silenciosa de sustentar um padrão que a gente não tinha escolhido conscientemente: tinha herdado da ideia de que progredir significa sempre ter mais.
@@ -231,7 +250,7 @@ A Dona Valdete diria simplesmente: *"Um brinquedo de cada vez."*
 
 ---
 
-## A Situação Agora: O Chef Do de Dois Endereços
+## A Situação Agora: O Chef de Dois Endereços
 
 Preciso ser honesto com você sobre onde estou enquanto escrevo isso.
 
@@ -314,6 +333,7 @@ Antes de virar a página, faça uma pausa. Não precisa responder agora, mas dei
 3. **Qual foi a sua lua de mel no colchão inflável?** Um momento de presença pura, sem conforto material, que foi mais rico do que qualquer coisa planejada. O que fez aquele momento ser o que foi?
 4. **O que você subtrairia para o essencial caber melhor?** Compromisso, custo, hábito, padrão. O que ocupa espaço na bancada sem contribuir para o prato que você quer preparar?
 5. **E se a Marta for você?** Que serviço você poderia deixar esperando hoje, sem culpa, para sentar?
+6. **Que porta você pode deixar fechada, sabendo que ela existe?** Uma oportunidade, um convite, uma conversa. Se você abrisse, seria por escolha ou por medo de perder alguma coisa?
 
 ---
 
