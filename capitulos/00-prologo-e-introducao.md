@@ -27,6 +27,12 @@ LEITURAS A CONFIRMAR: (1) o versículo "sobre ciência" que você leu de manhã 
 NÃO MEXI, por decisão sua: "escrito por um engenheiro" (deixado de lado) e a voz comercial da Terça (você vai ler a Terça antes).
 SAIU: "aberto, rodando, minimizado" (você disse que não entendeu) e a linha "Noite de sábado" da tabela do ciclo (o jejum virou ficha extra do Sábado; o verbo "esvaziar" saiu junto).
 MARCADORES NOVOS: [PREENCHER] os outros livros e "rebelde como"; [PREENCHER] o que foi o tombo; [CONFIRMAR] o versículo. O [PREENCHER] de como foi a volta saiu, porque você contou.
+AJUSTE DE 11/12/2026 ("ajustar os textos com base nas revisões"), a partir das notas e decisões do autor de 11/12 e da conferência da Terça.
+VEM DO AUTOR: os três chapéus com que o livro começa (pastor para expor a crença e o padrão buscado, advogado para defender a causa, político em aberto); "tudo o que escrevi foi de observar as pessoas ao meu redor, começando pela minha autoanálise" e a lista de quem são essas pessoas; a passagem de desenvolvedor a agile master, com pessoas do Brasil e de Londres; "talvez me falte a experiência com a alta gestão [...] assunto para outro livro"; o tombo (o ano tentando uma posição global de gerente de projetos de tecnologia, a ansiedade, "talvez não esteja procurando da forma correta"); a lousa comprada na pandemia.
+SUGESTÕES MINHAS: "fazer as promessas" como função do político; "os três falam de cima de algum lugar [...] eu prefiro falar da cozinha" e a troca dos chapéus pelo avental; a explicação de agile master; a divisão da IAí Chef em "hoje" e "quando estiver pronta" (item 34 da conferência: a Introdução prometia memória e cobrança que o pedido de hoje não faz).
+SEM NOME DE EMPRESA, como combinado.
+MARCADORES: CONFIRMAR a função do político; CONFIRMAR o tombo (a frase expõe a busca de vaga, e a ordem dos fatos precisa da sua conferência).
+TABELA E FICHAS EXTRAS: a tabela do ciclo e o parágrafo das fichas a mais agora citam as três fichas novas (Domingo, Segunda e Terça).
 -->
 
 # Prólogo
@@ -40,6 +46,8 @@ MARCADORES NOVOS: [PREENCHER] os outros livros e "rebelde como"; [PREENCHER] o q
 ## Bem-vindo, bem-vinda, comilões e comilonas dos dilemas da vida!
 
 *Estou aqui apenas reescrevendo o óbvio, já vivido, para o tempo em que vivo.*
+
+Eu começo este livro com três chapéus, e aviso antes para ninguém estranhar. O de **pastor**, para expor a crença e o padrão que eu busco. O de **advogado**, para defender a causa. E o de **político**, para fazer as promessas. [CONFIRMAR: nas suas notas a função do político ficou em aberto; "fazer as promessas" é sugestão minha.] Os três falam de cima de algum lugar: do púlpito, da tribuna, do palanque. Eu prefiro falar da cozinha. Então, passada esta página, tiro os chapéus e visto o avental: a crença, a defesa e a promessa vão servidas no prato.
 
 Há pouco tempo, minha mulher e eu chegamos a uma cidade do interior do Paraná sem apartamento alugado, sem móveis e com um colchão inflável. Foi a melhor semana do nosso casamento. Eu conto essa história na Quinta-feira. Conto agora porque você precisa saber de cara de onde este livro vem: **ele foi escrito no meio da travessia, não depois dela.** Eu não cheguei. Estou atravessando, igual a você.
 
@@ -114,6 +122,8 @@ Quando comecei a escrever, ela quase me venceu. E o argumento dela era bom, porq
 
 [PREENCHER: o que fez você continuar. Só o que for verdade: uma conversa, uma frase da sua esposa, o primeiro capítulo pronto, uma oração.]
 
+A resposta à pergunta dela estava mais perto do que eu pensava. Tudo o que escrevi veio de observar as pessoas ao meu redor, começando pela minha autoanálise: meus avós, meus pais, meu irmão, meus amigos, meus vizinhos, as pessoas com quem me relacionei e com quem trabalhei.
+
 O que eu sei hoje cabe na bancada: ninguém pede o diploma do cozinheiro antes de provar o arroz. Não tenho credencial para mostrar. Tenho receitas que testei, erros que anotei e a decisão de servir mesmo assim. Se faltar sal, me avisa.
 
 ## Para quem é este livro
@@ -154,9 +164,9 @@ E aqui a tecnologia não é vilã. É aliada: um timer que protege a sua atenç�
 
 Ao longo dos anos, dediquei-me a testar e refinar cada receita de vida que você vai encontrar nestas páginas. O objetivo? Facilitar o seu dia a dia, tornando a complexidade da existência algo mais leve e gerenciável. Não é fórmula mágica: é uma lógica cuidadosamente desenvolvida e provada na minha própria cozinha.
 
-Eu também não aprendi do nada. Trabalhei alguns anos como desenvolvedor: fazia sistemas, dava suporte e cuidava de sistemas legados, que é como a gente chama o programa antigo em que ninguém quer mexer e que todo mundo usa. Depois migrei para a liderança, que me pareceu uma grande oportunidade, e aprendi os processos ágeis com equipes multidisciplinares, em ambientes globais. Fui gerente de projetos e, mais recentemente, coordenador e gerente de tecnologia. Tudo isso me ensinou muito. Mas o que mais me ensinou foi o tombo.
+Eu também não aprendi do nada. Trabalhei alguns anos como desenvolvedor: fazia sistemas, dava suporte e cuidava de sistemas legados, que é como a gente chama o programa antigo em que ninguém quer mexer e que todo mundo usa. Depois migrei para a liderança, que me pareceu uma grande oportunidade. Virei o que a área chama de *agile master*, quem ajuda a equipe a se organizar, e aprendi os processos ágeis com gente do Brasil e de Londres, em equipes multidisciplinares e ambientes globais. Fui gerente de projetos e, mais recentemente, coordenador e gerente de tecnologia. Talvez me falte a experiência da alta gestão, que se mostrou um pouco diferente; mas esse é assunto para outro livro. Tudo isso me ensinou muito. Mas o que mais me ensinou foi o tombo.
 
-Eu achava que estava no ápice da carreira e que dali para a frente tudo ia ser melhor. Aí veio um tombo tão grande que eu não soube de onde veio nem o que queria dizer, porque acreditava que estava fazendo certo. [PREENCHER, se quiser contar: o que foi o tombo, em uma frase.] Foi para me erguer que eu peguei os rascunhos que tinha e comecei a organizar as ideias em um livro. Antes de servirem para você, estas receitas serviram para a decepção e para o autoflagelo de quem as escreveu.
+Eu achava que estava no ápice da carreira e que dali para a frente tudo ia ser melhor. Aí veio um tombo tão grande que eu não soube de onde veio nem o que queria dizer, porque acreditava que estava fazendo certo. O tombo foi este: passei um ano tentando uma posição global de gerente de projetos de tecnologia. O currículo me parecia minimamente interessante. O que veio foi um ano de ansiedade, e a suspeita de que talvez eu não estivesse procurando do jeito certo. [CONFIRMAR antes de publicar: esta frase expõe a sua busca de vaga. E confira a ordem: nas notas a busca é de 2026, com o livro já em andamento; a frase seguinte diz que o livro começou para você se erguer do tombo.] Foi para me erguer que eu peguei os rascunhos que tinha e comecei a organizar as ideias em um livro. Antes de servirem para você, estas receitas serviram para a decepção e para o autoflagelo de quem as escreveu.
 
 O resultado é a metodologia que apelidei, com carinho, de **Culinária da Transformação**: a fusão de experiências vividas e sabedorias absorvidas. Hoje você também pode chamá-la de **Prompt da Transformação**, e eu vou usar esse nome em alguns momentos. Prompt é o pedido que a gente escreve para uma inteligência artificial. No fundo, é uma receita escrita.
 
@@ -193,6 +203,8 @@ Por isso este livro mistura marmita com Kanban sem pedir desculpa. Não é para 
 
 O que isso tem a ver com melhorar como pessoa? Tudo. Equipe que funciona é feita de gente que aprendeu quatro coisas: **escolher o que importa, fazer com atenção, receber correção sem se defender e não cozinhar sozinha.** São as mesmas quatro coisas que fazem uma pessoa melhor. O ágil não me ensinou isso; me deu nomes para o que a minha mãe já fazia. Este livro devolve os nomes à cozinha.
 
+Eu fiz esse caminho em casa antes de escrever. Na pandemia, enquanto aprendia esses métodos no trabalho, comprei uma lousa e fui testando com a família. Essa história está na ficha extra da Segunda, "A Lousa da Família".
+
 E lembra da confissão do Prólogo, porque ela vale para cada apêndice daqui em diante: nenhum desses métodos serve para medir Deus. O Scrum organiza a minha semana; não organiza a graça. O que é das mãos, a gente sistematiza. O que é do coração, a gente recebe a olho.
 
 Não decore nada. Cada apêndice explica o que é na hora de usar. E, quando eu misturar os nomes, me perdoe: na cozinha de casa, o que importa é que o prato saia. Pense nos termos como um jeito de falar, e adapte ao seu dia a dia.
@@ -211,9 +223,9 @@ A semana deste livro **começa na Quarta-feira** e termina na Terça. Não é er
 | **Quinta** | Bauru de Frango | Escolher | O Framework do Foco Divino e a ficha extra Cuide da Cabeça |
 | **Sexta** | Risoto de Cogumelos | Celebrar | A Ferramenta do Propósito |
 | **Sábado** | Macarronada da Mama | Pacificar | A Ferramenta do Lar Tranquilo e, à noite, a ficha extra do Jejum |
-| **Domingo** | Lasanha | Aprimorar | A Metodologia do Bom Obreiro |
-| **Segunda** | A Marmita | Organizar | O Framework da Ordem |
-| **Terça** | Hambúrguer a Quatro Mãos | Unir | A Metodologia do Companheiro de Cozinha |
+| **Domingo** | Lasanha | Aprimorar | A Metodologia do Bom Obreiro e a ficha extra Quero Ser Como Meus Filhos |
+| **Segunda** | A Marmita | Organizar | O Framework da Ordem e a ficha extra A Lousa da Família |
+| **Terça** | Hambúrguer a Quatro Mãos | Unir | A Metodologia do Companheiro de Cozinha e a ficha extra Mudança |
 
 **Atenção a um detalhe importante:** cada dia tem a sua própria voz. A Quinta é acolhedora, de cozinha de mãe e café coado. A Sexta é de boteco, com a língua mais solta, porque sexta-feira tem fome de recompensa e fome de recompensa não fala bonito. A Terça é prática, com a família e o trabalho à mesa, porque é o dia de combinar responsabilidades e aprender a cozinhar acompanhado. Isso não é inconsistência, é **tempero.** Semana de verdade também muda de humor, e este livro quer se parecer com a vida.
 
@@ -232,7 +244,7 @@ A semana deste livro **começa na Quarta-feira** e termina na Terça. Não é er
 
 Por que pedra? Porque caminho comprido se marca com pedra. Na Bíblia, quando o povo atravessou o rio Jordão, empilhou pedras na margem para lembrar por onde tinha passado e contar aos filhos. Cada dia deste livro deixa uma: uma frase curta, que cabe no bolso. Você encontra a pedra no capítulo, e a ficha técnica do dia para e olha para ela por dentro. São sete. No fim, em "O Caminho", elas se juntam, e aí você vai ver que não eram sete lições: eram as marcas de um caminho.
 
-Dois dias têm uma ficha a mais, sem pedra própria. A Quinta tem "Cuide da Cabeça", sobre os olhos e a boca. O Sábado tem o jejum, a única ficha do livro sem prato: começa no sábado à noite e termina no domingo à noite. São convites, não etapas obrigatórias.
+Cinco dias têm uma ficha a mais, sem pedra própria. A Quinta tem "Cuide da Cabeça", sobre os olhos, os ouvidos e a boca. O Sábado tem o jejum, a única ficha do livro sem prato: começa no sábado à noite e termina no domingo à noite. O Domingo tem "Quero Ser Como Meus Filhos", sobre a correção que vem de baixo. A Segunda tem "A Lousa da Família", sobre perguntar antes de organizar. A Terça tem "Mudança", sobre o que levar e o que deixar. São convites, não etapas obrigatórias.
 
 E, se hoje você só precisa de um dia, leia só ele, com o Prólogo e a Conclusão: cada dia foi escrito para ficar de pé sozinho. O Cardápio, no começo do livro, mostra a pergunta de cada um.
 
@@ -251,7 +263,7 @@ Uma **Pausa e Respiração**, porque é fácil queimar a receita no ritmo em que
 Este livro é o coração de um ecossistema que se expande para além das páginas:
 
 - **Canal do YouTube "Menu da Transformação".** Aqui as ideias e receitas ganham vida em vídeo: demonstrações práticas, discussões aprofundadas sobre as metodologias e muito bom humor. É onde a cozinha inusitada se mostra na prática, com o Chef aprontando e ensinando com paixão.
-- **IAí Chef.** Uma inteligência artificial que estamos construindo enquanto este livro é escrito. A ideia é simples: ela não dá respostas. Ajuda a organizar, faz as perguntas certas, lembra do que você escreveu na quarta e cobra com carinho na sexta, repara em como você mudou e ajuda a cozinhar com o que tem na geladeira, literalmente: você manda uma foto da geladeira e ela ajuda a organizar o pensamento. É um caderno tecnológico. Tudo o que o livro pede você faz no caderno de papel; quando a IAí Chef estiver na sua mão, ela faz as perguntas por você. E, como nesta cozinha o Chef é você, é ela quem responde: "Sim, Chef!". O pedido que dá começo a ela está no fim do livro, na Pós-Conclusão, e funciona em qualquer inteligência artificial que você já use.
+- **IAí Chef.** Uma inteligência artificial que estamos construindo enquanto este livro é escrito. A ideia é simples: ela não dá respostas. **Hoje,** ela começa com um pedido, que está no fim do livro, na Pós-Conclusão, e funciona em qualquer inteligência artificial que você já use: ele faz as perguntas certas e ajuda a organizar o que você respondeu. Guardar o que foi escrito e voltar a ele ainda é com você, no caderno de papel, onde cabe tudo o que o livro pede. **Quando estiver pronta,** ela vai lembrar do que você escreveu na quarta, cobrar com carinho na sexta, reparar em como você mudou e ajudar a cozinhar com o que tem na geladeira, literalmente: você manda uma foto da geladeira e ela ajuda a organizar o pensamento. É um caderno tecnológico. E, como nesta cozinha o Chef é você, é ela quem responde: "Sim, Chef!".
 
 A minha expectativa é clara: gerar um **banquete de críticas e debates.** Aceito todos os temperos! Quero que me encham de perguntas, me mostrem as brechas na receita e apontem as falhas no preparo. Meu maior desejo é que você pense por si e que, com as ferramentas certas e o propósito à mesa, construa um futuro saboroso para si e para a sua família.
 

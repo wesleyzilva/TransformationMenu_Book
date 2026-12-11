@@ -3,8 +3,8 @@
   "rodada_ativa": "rodada-05-terca",
   "dia": "terca",
   "etapa": "corrigida_com_pendencias",
-  "pacote_atual": "rodada-05-terca/versao-03",
-  "resposta": "rodada-05-terca/RESPOSTA.md",
+  "pacote_atual": "rodada-05-terca/versao-05",
+  "resposta": "rodada-05-terca/versao-03/RESPOSTA.md",
   "volta": "rodada-05-terca/VOLTA.md",
   "base_do_parecer": "1546eb9e7757143fcbe7ff2706b8d94c03fb8857",
   "escolha_do_autor": "Retomar a Terça e padronizar a continuidade entre IAs. Isso não declara encerradas as outras rodadas.",
@@ -13,10 +13,11 @@
       "id": "teste-receita",
       "itens": [
         1,
-        2
+        2,
+        35
       ],
       "tipo": "teste_culinario",
-      "descricao": "Testar os quatro discos de 125 g: registrar diâmetro, espessura, equipamento, calor, tempo por face e por leva, temperatura no centro e sincronização do pão. Ajustar a receita com o resultado.",
+      "descricao": "Testar os quatro discos de 125 g: registrar diâmetro, espessura, equipamento, calor, tempo por face e por leva, temperatura no centro e sincronização do pão. Ajustar a receita com o resultado. Incluir a dúvida do item 35: medir o pão e a frigideira e comparar o disco de 125 g com oito bolinhas de cerca de 60 g, duas por lanche.",
       "obrigatoria": true
     },
     {
@@ -24,6 +25,22 @@
       "itens": [],
       "tipo": "relato_autor",
       "descricao": "Confirmar a história de origem da IAí Chef na seção 3 da Terça: conversa inicial, cronologia e primeira entrega concreta, se houve. Os marcadores PREENCHER permanecem.",
+      "obrigatoria": true
+    },
+    {
+      "id": "cena-cozinha-dividida",
+      "itens": [
+        30
+      ],
+      "tipo": "relato_autor",
+      "descricao": "A Terça não tem a conversa na cozinha que a Introdução promete. Falta o relato de uma vez em que a família, ou os amigos da IAí Chef, cozinharam dividindo as tarefas: quem fez o quê e uma fala real. O marcador PREENCHER está na seção 5.",
+      "obrigatoria": true
+    },
+    {
+      "id": "confirmacoes-autor-11-12",
+      "itens": [],
+      "tipo": "relato_autor",
+      "descricao": "Confirmações abertas em 11/12/2026 na Terça: a leitura da fala da Daiana (seção 1, CONFIRMAR) e, na ficha extra Mudança (07c), o motivo da mudança, como a família decidiu e a escola dos meninos.",
       "obrigatoria": true
     }
   ]

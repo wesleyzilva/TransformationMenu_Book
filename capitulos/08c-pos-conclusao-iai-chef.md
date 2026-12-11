@@ -9,6 +9,7 @@ PÓS-CONCLUSÃO. STATUS: RASCUNHO EM 06/12/2026, a pedido do autor. Desde 08/12/
 - Provérbios 16:9: confira na ARA antes de publicar (regra do plano, G2).
 - Os blocos JSON foram validados com Python.
 - A IAí Chef segue em construção, como diz o Prólogo. O texto não promete o app.
+AJUSTE DE 11/12/2026 (notas do autor de 11/12): o vocabulário ganhou LLM e RAG, em língua de cozinha. VEM DO AUTOR: a percepção de não ter mais a mesma velocidade de resposta operacional com o advento da IA, a pós em engenharia de IA e os dois conceitos. SUGESTÕES MINHAS: as duas imagens (o cozinheiro que leu todas as receitas; o caderno aberto na bancada). FICOU DE FORA: a gamificação de planejamento que você citou, porque é projeto do seu trabalho; se quiser contar sem o nome da empresa, me diga.
 -->
 
 # Pós-Conclusão
@@ -28,6 +29,11 @@ Antes da receita, o vocabulário, sem jargão:
 - **HTML** é a página que o navegador abre. É o prato servido.
 
 Juntando: o prompt pede, o JSON organiza os ingredientes do plano, e o HTML mostra o prato pronto.
+
+Dois nomes a mais, para quem quiser saber o que tem dentro da panela. Com a chegada da IA, percebi que eu não conseguia mais ter a mesma velocidade de resposta no operacional. Fui estudar, e numa pós-graduação em engenharia de IA aprendi dois conceitos que estão por baixo de tudo isto:
+
+- **LLM** (do inglês *large language model*, modelo de linguagem de grande porte) é o cozinheiro que leu todas as receitas do mundo e nunca viu a sua geladeira. Escreve bem sobre qualquer prato, e é por isso que você precisa dizer o que tem em casa.
+- **RAG** (geração aumentada por recuperação) é esse mesmo cozinheiro com o seu caderno aberto na bancada: antes de responder, ele consulta o que você escreveu. É por esse caminho que uma IA trabalha com as suas anotações, em vez de responder de cabeça.
 
 ## Panela velha é que faz comida boa
 

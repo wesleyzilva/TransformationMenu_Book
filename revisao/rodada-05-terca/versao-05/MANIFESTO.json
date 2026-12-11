@@ -1,0 +1,32 @@
+{
+  "versao_manifesto": 1,
+  "gerado_em": "2026-12-11T19:37:19.249869+00:00",
+  "dia": "terca",
+  "commit_base": "15ab5b34c0981bb14028f76bf88ea5167fb4bd1a",
+  "origem": "Arquivos de trabalho; os hashes abaixo identificam o conteúdo, inclusive alterações ainda não commitadas.",
+  "normalizacao": "UTF-8, quebras de linha LF",
+  "entradas": {
+    "capitulos/00-cardapio.md": "144d7ad10099af7c7a9b5455848bdd16c4e32b77af4106331d817ef94f6c7213",
+    "capitulos/00-prologo-e-introducao.md": "6b43a2deb3ca0bb8d585d1e0f08c26d3f067b7c396ee5b40982ff31fd0f822cc",
+    "capitulos/07-terca-hamburguer.md": "5b72895b3bd4d4ed8690bf5e967bc2bc28f1eaa8349bc69a967d89a1eff2df81",
+    "capitulos/07b-apendice-7-companheiro.md": "1060ba0909ce7cc78dbd9e0a6ddb038a21c7833ae44cdae6320ffb1a8f789402",
+    "capitulos/07c-apendice-mudanca.md": "7268230ab6e8cdd75fa5b4df87ecb63bf63f9bec004f743e0aa6e2f226f7d374",
+    "capitulos/08-conclusao-e-finais.md": "c7087a79dfe814286c07a2dac933d2542436c9d7a4bd15ba167e23a2f9ce27f4",
+    "capitulos/08c-pos-conclusao-iai-chef.md": "51de4f73522e6584131b41e7620d27919b89f862e5331d8c82fd31aa353f7fef",
+    "AGENTS.md": "3184a5e097f2940f4e0df881f74420dbd60e366a46344987da29cf23245471e1",
+    "revisao/LEIA-ME.md": "453b67ecffc329295e1003c4d02e3eb1351c94e546922130260bf32cc9b93ad0",
+    "docs/instrucoes-do-projeto-colar.txt": "d85c4135f7671353e4217ccd22fb692cd780650d7cda07444d066e13ec51ec6e",
+    "revisao/ESTADO.json": "8cfc231e6ecfd85290f7e2cbce1457f57e7b880ef3a4ec8bac468398f4a2fbb9",
+    "revisao/rodada-05-terca/versao-03/RESPOSTA.md": "fb730c340fdaf7c0af8c5d3957d45be5aee27f7882a521c1f4494e4757540f7f",
+    "revisao/rodada-05-terca/VOLTA.md": "b6b540a4f7031af9a22c674977a5510d3af1ad120cd4d79880b6fc375c482ecd",
+    "revisao/PROMPT-REVISAO.md": "ba137e69ec328cf8c5dd4ab7175823e9c8a7b5aed873318220af923a3a983259"
+  },
+  "saidas": {
+    "1-cardapio.txt": "fe199899397f5468fadee503e2a8172114388ff081247925db6564d8edf07b57",
+    "2-prologo-e-introducao.txt": "8c850db920b3d920e79671b5911ff03ba767b08a32e6684d645ce9d654aa1ddf",
+    "3-terca.txt": "45778655b4bca86c1dac8214cdf2b70d02a05834a3ec2b3419d02fdb4d9eca62",
+    "4-conclusao.txt": "1e5dd87e35c18bc456ca76247d0cba6d6fc231c62f95970f5e8a87891be7f909",
+    "5-pos-conclusao.txt": "ef3f8c0381ad37e31c88625b65308412dc032220348936ac597845ddca3d2012",
+    "COLAR-NA-IA.txt": "1ff011a336ef6c638adfddae33651a5f0bde40de544130e1fca97c68daa16483"
+  }
+}

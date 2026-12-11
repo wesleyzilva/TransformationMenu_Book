@@ -7,6 +7,12 @@ RECEITA: medidas e sequência revisadas documentalmente. O conjunto 125 g / cerc
 Referência de ponto: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures ; técnica consultada: https://www.weber.com/CA/en/recipes/red-meat/classic-smash-burger/weber-2304875.html . As medidas desta versão são proposta editorial a testar, não reprodução dessa receita.
 ARA conferida: https://www.bible.com/pt/bible/1608/ECC.4.9-10.ARA e https://www.bible.com/pt/bible/1608/PRO.27.17.ARA . O corte do primeiro trecho é indicado por [...].
 História da brigada: Fundação Escoffier / BnF, https://ccfr.bnf.fr/portailccfr/ark:/16871/004b80364125 .
+CONFERÊNCIA APLICADA EM 11/12/2026 (itens 27 a 39 de versao-03/RESPOSTA.md), a pedido do autor ("ajustar os textos com base nas revisões").
+VEM DO AUTOR (notas de 11/12): "Minha esposa diz que eu ajo como uma equipe", na seção 1.
+SUGESTÕES MINHAS, para aprovar ou trocar: a leitura dessa frase como elogio e aviso (marcada com CONFIRMAR); o "Sim, Chef!" no alinhamento da seção 6; o quadro "Três cuidados antes de acender o fogo", que junta os avisos de segurança que estavam espalhados pelos passos; o título "O Que Sai Dessa Cozinha"; "Sinais de que deu certo" no desafio.
+CORTADO: o parágrafo "Uma conta para quem pensa em vender" e "como todo empresário sabe" (moldura comercial, item 31).
+MARCADOR NOVO: na seção 5, PREENCHER com uma vez em que vocês cozinharam dividindo as tarefas (item 30). Sem esse relato, a Terça continua sem a "conversa na cozinha" que a Introdução promete.
+NÃO MEXI: medidas, tempos e o disco de 16 cm (itens 1, 2 e 35 esperam o teste de cozinha).
 -->
 
 # Capítulo 7
@@ -40,9 +46,9 @@ Pensa no seu dia. Você é, ao mesmo tempo:
 - o **faxineiro** (resolve a bagunça)
 - e o **crítico** (que reclama de tudo isso às 23h)
 
-Na Quarta-feira eu te fiz uma pergunta: *"Será que consigo cozinhar sozinho?"* A resposta honesta era **"sim, consegue."** Mas faltou terminar a frase:
+A Daiana diz que eu ajo como uma equipe. [CONFIRMAR: ela diz isso como elogio, como aviso ou os dois? A frase seguinte é leitura minha.] Eu ouço as duas coisas: elogio, porque dou conta; aviso, porque equipe de um homem só não tem quem renda o turno.
 
-Como diz o ditado:
+Na Quarta-feira eu te fiz uma pergunta: *"Será que consigo cozinhar sozinho?"* A resposta honesta era **"sim, consegue."** Mas faltou terminar a frase: consegue, só não chega muito longe. O ditado termina por mim:
 
 > **Sozinho vai rápido. Junto vai longe.**
 
@@ -97,11 +103,11 @@ Por que o hambúrguer? Por três motivos:
 
 1. **Poucos componentes facilitam o combinado.** Carne, pão, queijo e acompanhamentos dão tarefas claras para quem está começando a cozinhar junto. É o "menos, porém melhor", de Dieter Rams, que aparece na Quinta.
 2. **Divisão natural de tarefas.** Uma pessoa cuida da chapa, outra prepara o molho e os pães; vocês ajustam os postos ao tamanho da equipe.
-3. **Resultado imediato.** Em pouco tempo você tem o produto pronto na mão do "cliente" (que pode ser seu filho, seu parceiro ou você mesmo depois de um dia ruim).
+3. **Resultado imediato.** Em pouco tempo o lanche está na mão de quem vai comer (que pode ser seu filho, seu parceiro ou você mesmo depois de um dia ruim).
 
 ### Ingredientes, e o que cada um carrega
 
-*(Rende 4 hambúrgueres. O tempo total varia com o aquecimento e o número de levas; os tempos abaixo são referências, e o ponto precisa ser conferido.)*
+*(Rende 4 hambúrgueres. Os tempos são referência; quem decide o ponto é o termômetro.)*
 
 - **500 g de carne moída (80% carne, 20% gordura), em 4 bolinhas de 125 g.** *O seu trabalho:* a entrega central. Sem ela, não há prato.
 - **4 pães de hambúrguer (tipo brioche).** *Como você se apresenta ao mundo.* O pão também merece atenção: tostar perto da montagem ajuda a servir o lanche quente.
@@ -115,7 +121,11 @@ Por que o hambúrguer? Por três motivos:
 
 **Na bancada:** chapa ou frigideira de ferro, espátula metálica firme, termômetro culinário e uma frigideira separada para os pães. Para entregar os quatro lanches juntos, é preciso espaço para as quatro carnes, sem sobrepor; numa frigideira pequena, combinem servir por levas.
 
-Uma conta para quem pensa em vender: **se**, num exemplo, os ingredientes consumirem 30% do preço, os outros 70% ainda precisam pagar trabalho, energia, embalagem, impostos, perdas e demais despesas; só o que restar poderá ser lucro. Essa proporção é hipotética, não uma média de mercado. Fazer bem também é conhecer o custo e combinar como o trabalho será dividido.
+**Três cuidados antes de acender o fogo:**
+
+1. **Carne crua na geladeira até a hora da chapa,** e longe do molho, da cebola e dos pães.
+2. **Prato e espátula limpos para a carne pronta.** O que tocou a carne crua não serve a carne cozida.
+3. **71 °C no centro,** com o termômetro culinário entrando pela lateral do disco. Cor e relógio não confirmam o ponto.
 
 ---
 
@@ -126,6 +136,8 @@ Era uma terça-feira em São Carlos. O dia não tinha sido tão corrido, mas a f
 Estávamos em casa, eu, a Daiana, o Heitor e o Samuel. A cozinha era integrada à sala, e aquele era um lugar onde gostávamos de ficar conversando e assistindo a vídeos de "Tente não rir". O nome do vídeo era uma provocação que durava pouco. Vinham os risos altos, sem muita noção, e a conversa continuava entre a cozinha e a sala.
 
 É dessa cozinha que eu lembro quando penso em companhia. Tinha fome para resolver, mas tinha também gente querendo ficar perto, falar alguma bobagem e rir junto. O encontro não precisava esperar uma ocasião especial.
+
+[PREENCHER: uma vez em que vocês cozinharam dividindo as tarefas, nessa cozinha ou em outra: quem fez o quê e uma fala de alguém. Duas linhas bastam.]
 
 O hambúrguer cabe numa noite assim. A carne, os pães e o molho dão pequenas tarefas que podem ser combinadas entre as pessoas que já estão ali. Quem começa não precisa assumir tudo; quem está por perto pode participar do preparo e da decisão sobre o que vai à mesa.
 
@@ -141,7 +153,7 @@ Agora, uma forma de dividir o preparo. Convide pelo menos **outra pessoa**: pode
 |---|---|---|
 | **1. Chapeiro** (o da chapa quente) | Amassa as bolinhas de carne na chapa e doura | **Execução:** fazer o que precisa ser feito, agora |
 | **2. Molheiro** | Prepara o molho, fatia a cebola e os acompanhamentos | **Preparação:** o bom resultado nasce antes da ação |
-| **3. Montador** | Tosta os pães e monta o hambúrguer na ordem certa | **Qualidade:** cuidar do que o cliente realmente vê |
+| **3. Montador** | Tosta os pães e monta o hambúrguer na ordem certa | **Qualidade:** cuidar do que quem come realmente vê |
 | **4. Expedidor** | Confere o pedido, serve, pergunta como ficou | **Relacionamento:** fechar o ciclo com feedback |
 
 ### O Passo a Passo (com a linguagem de quem está operando)
@@ -149,24 +161,26 @@ Agora, uma forma de dividir o preparo. Convide pelo menos **outra pessoa**: pode
 **Antes de tudo: o alinhamento (cerca de 2 minutos).**
 Todos em volta da bancada. O objetivo é preparar quatro lanches e servi-los quentes. Quem faz o quê? A chapa comporta as quatro carnes? Se couberem só uma ou duas, combinem as levas e sirvam cada uma assim que ficar pronta. O relógio ajuda a conversar; não decide se a carne está pronta.
 
+E combinem a resposta da cozinha profissional. Quando alguém avisa "pão na frigideira" ou pede "queijo agora", quem ouviu responde: **"Sim, Chef!"** Quer dizer só "ouvi e vou fazer", e vale para todo mundo: nesta bancada, chef é quem está pedindo naquela hora.
+
 **Passo 1: Molheiro prepara o molho e fatia a cebola.**
-Misture o molho nas medidas da receita e corte a cebola em fatias finas; ela entra crua na montagem. Deixe os acompanhamentos separados da carne crua. É o trabalho de bastidor que permite montar o lanche na hora certa.
+Misture o molho nas medidas da receita e corte a cebola em fatias finas; ela entra crua na montagem. É o trabalho de bastidor que permite montar o lanche na hora certa.
 
 **Passo 2: Chapeiro aquece a chapa ou frigideira de ferro em fogo médio-alto.**
-Deixe aquecer por cerca de 5 minutos, ajustando ao fogão e ao utensílio. Mantenha as bolinhas de carne refrigeradas até usar. Coloque uma porção de 125 g e pressione logo no início com a espátula firme: procure um disco de aproximadamente 16 cm de diâmetro e 6 mm de espessura, com bordas finas. Deixe espaço entre os discos. Tempere com parte do sal depois de amassar e não volte a apertar. O contato da carne com a superfície quente ajuda a formar a crosta.
+Deixe aquecer por cerca de 5 minutos, ajustando ao fogão e ao utensílio. Coloque uma porção de 125 g e pressione logo no início com a espátula firme: procure um disco de aproximadamente 16 cm de diâmetro e 6 mm de espessura, com bordas finas. Deixe espaço entre os discos. Tempere com parte do sal depois de amassar e não volte a apertar. O contato da carne com a superfície quente ajuda a formar a crosta.
 
 **Passo 3: Chapeiro vira e confere o ponto.**
-Deixe a primeira face formar crosta, cerca de 2 a 3 minutos, sem ficar mexendo. Solte-a com a espátula, vire e cozinhe a segunda face; comece a conferir depois de mais 1 a 2 minutos. São estimativas: antes de servir, a carne moída deve atingir **pelo menos 71 °C no centro**, medidos com termômetro culinário inserido pela lateral. Se ainda não atingiu, continue cozinhando; cor e tempo sozinhos não confirmam o ponto. Coloque o queijo perto do fim para derreter. Avise quem está com os pães.
+Deixe a primeira face formar crosta, cerca de 2 a 3 minutos, sem ficar mexendo. Solte-a com a espátula, vire e cozinhe a segunda face por mais 1 a 2 minutos. Confira os **71 °C no centro** antes de servir; se ainda não chegou, continue cozinhando. Coloque o queijo perto do fim para derreter. Avise quem está com os pães.
 
 **Passo 4: Montador tosta e monta cada leva.**
-Enquanto a carne termina, espalhe a manteiga nas faces cortadas dos pães e toste-as numa frigideira separada, em fogo médio, por cerca de 1 a 2 minutos, até dourarem levemente. Faça isso perto da montagem, para o pão não esfriar enquanto espera a carne. Divida uma colher de molho entre as duas faces de cada lanche: pão de baixo, parte do molho, cebola, carne com queijo, restante do molho, pão de cima. Use prato e utensílios limpos para a carne pronta.
+Enquanto a carne termina, espalhe a manteiga nas faces cortadas dos pães e toste-as numa frigideira separada, em fogo médio, por cerca de 1 a 2 minutos, até dourarem levemente. Faça isso perto da montagem, para o pão não esfriar enquanto espera a carne. Divida uma colher de molho entre as duas faces de cada lanche: pão de baixo, parte do molho, cebola, carne com queijo, restante do molho, pão de cima.
 
 **Passo 5: Expedidor serve na mesa e faz a pergunta que muda tudo:**
 > *"Como ficou? O que você mudaria?"*
 
-Esse é o **feedback**. E o feedback, como todo empresário sabe, é de graça e vale ouro.
+Esse é o **feedback**. É de graça e vale ouro.
 
-### Entrega: Resultados Esperados
+### O Que Sai Dessa Cozinha
 
 Quatro hambúrgueres e tarefas compartilhadas. Talvez vocês precisem de mais tempo ou de mais levas. O que vale observar é se cada pessoa conseguiu participar, pedir ajuda e dizer o que mudaria.
 
@@ -217,9 +231,9 @@ Olhe para o último ciclo que você viveu, mesmo que tenha começado por esta Te
 Antes de agir, alinhe o corpo.
 
 1. **Fique em pé, com os pés firmes no chão**, na largura dos ombros, como quem se prepara para entrar na cozinha.
-2. **Inspire contando até 4**, imaginando que você está puxando para dentro a energia de todos que já te ajudaram.
+2. **Inspire contando até 4**, lembrando de alguém que já te ajudou.
 3. **Segure por 4.**
-4. **Solte contando até 6**, imaginando que você devolve essa energia em forma de gratidão.
+4. **Solte contando até 6**, agradecendo em silêncio.
 5. **Repita 5 vezes.**
 6. Diga em voz baixa o nome de **três pessoas** que tornam o seu dia possível. Sim, três nomes, agora.
 
@@ -227,9 +241,11 @@ Antes de agir, alinhe o corpo.
 
 ## 10. Seu Desafio Desta Terça
 
+No trabalho, eu fecho um combinado com quatro linhas: meta, sinais, prazo e responsáveis. Em casa serve igual.
+
 **Meta:** combinar e realizar uma tarefa com pelo menos **outra pessoa**, usando o Quadro da Brigada. Pode ser este hambúrguer, fazer arroz, lavar a louça ou organizar uma entrega de trabalho. Escolham algo que caiba na rotina de vocês.
 
-**Indicadores de sucesso:**
+**Sinais de que deu certo:**
 
 - ✔ Papéis combinados **antes** de começar
 - ✔ Um resultado combinado e conferido juntos; na cozinha, o prato pronto e servido no ponto
@@ -242,21 +258,23 @@ Antes de agir, alinhe o corpo.
 
 ### No caderno (ou com a IAí Chef): O Quadro da Brigada
 
-Monte o seu **Quadro da Brigada**, a lista das pessoas que tornam a sua jornada possível. Quatro linhas numa folha, uma por função; a mesma pessoa pode ocupar mais de uma. O pedido da Pós-Conclusão também ajuda a montar esse quadro: escolha a modalidade **parceria** e use apelidos para as pessoas:
+O Quadro da Brigada tem dois usos, nesta ordem. O primeiro você viu na seção 6: dividir os postos de **uma tarefa**. O segundo é o desta folha: os mesmos quatro postos, agora para a **sua vida**. É a camada do meio da cebola da Quarta, a da influência: gente que você não controla, mas com quem pode combinar.
+
+Quatro linhas, uma por função; a mesma pessoa pode ocupar mais de uma. O pedido da Pós-Conclusão também ajuda a montar esse quadro: escolha a modalidade **parceria** e use apelidos para as pessoas:
 
 - **Meu Chapeiro:** quem me ajuda a executar? (Quem faz comigo, na prática?)
 - **Meu Molheiro:** quem me ajuda nos bastidores? (Quem prepara o terreno?)
 - **Meu Montador:** quem cuida da qualidade do que eu entrego? (Quem revisa, quem questiona?)
 - **Meu Expedidor:** quem me dá feedback sincero? (Quem fala o que eu preciso ouvir?)
 
-Ao lado de cada nome, escreva uma **ação de reconhecimento** e quando pretende realizá-la: uma mensagem, um café, um abraço. Combine também a conversa de retorno. No papel ou na página gerada pela IA, é você quem volta ao quadro e faz a ação; o pedido não envia lembretes automáticos.
+Ao lado de cada nome, escreva uma **ação de reconhecimento** e quando pretende realizá-la: uma mensagem, um café, um abraço. Combine também a conversa de retorno. No papel ou na página gerada pela IA, é você quem volta ao quadro e faz a ação.
 
 ---
 
 ## 11. Provocações Para a Sua Terça
 
 1. **Em quais áreas da minha vida eu estou fazendo todas as funções?** O que eu poderia dividir?
-2. **Quem enxerga os meus pontos cegos?** Que pessoa enxerga o que eu não enxergo?
+2. **Quem enxerga os meus pontos cegos?** Quando foi a última vez que eu pedi a opinião dessa pessoa?
 3. **Quando foi a última vez que eu pedi ajuda** sem me sentir fraco?
 4. **Quem depende de mim e eu ainda não deleguei** por orgulho ou por medo?
 5. **Que parceria eu estou adiando** por achar que "não é hora"?
@@ -275,10 +293,10 @@ Se você pulou direto para cá (e quem tem tempo, hoje em dia?), o capítulo em 
 
 **O próximo passo:** escolher uma pessoa, uma tarefa possível e uma data. Fazer juntos e conversar depois.
 
-Se puder, volte à cena: uma cozinha integrada à sala também pode abrir espaço para dividir o trabalho.
+Se puder, volte à cena de São Carlos: a companhia já estava ali antes do hambúrguer.
 
 ---
 
 ## Antes de Fechar o Livro
 
-Agora vem o **Apêndice 7**, com a Metodologia do Companheiro de Cozinha, o Quadro da Brigada e os combinados para usá-lo. Depois da ficha técnica, me acompanha até a **Conclusão, "Ainda na Ponte"**: é onde juntamos as sete pedras do caminho.
+Agora vem o **Apêndice 7**, com a Metodologia do Companheiro de Cozinha, o Quadro da Brigada e os combinados para usá-lo. Depois dele vem uma ficha extra, **Mudança**, e então a **Conclusão**, onde "O Caminho" junta as sete pedras.

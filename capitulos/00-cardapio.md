@@ -9,6 +9,7 @@ FALTA: Dedicatória e Agradecimentos ainda estão só no rascunho original; entr
 07/12/2026: o Prólogo ganhou "Quando a Resistência Quase Me Venceu" e a Quinta ganhou a ficha extra "Cuide da Cabeça" (02c, sem pedra própria: a da Quinta já está no Apêndice 2).
 08/12/2026: a Pós-Conclusão (08c, o pedido que dá começo à IAí Chef) entrou no Cardápio, a pedido do autor, porque a IAí Chef é usada em cada capítulo. SUGESTÕES MINHAS: o nome do bloco, "Para Viagem" (o pedido que o leitor leva com ele), a pergunta em itálico e o parágrafo novo de "Como ler este livro". O arquivo 08c vem depois das listas finais; se você quiser a Pós-Conclusão antes de "Sobre o Autor", me diga.
 REVISÃO POR ÁUDIO de 08/12/2026: o jejum deixou de aparecer como se fosse um capítulo ("Noite de sábado · sem prato") e virou ficha extra do Sábado, como você pediu na leitura ("a ideia é ele ser um apêndice do sábado"). A pergunta "Do que você anda se alimentando?" saiu do Cardápio junto com a entrada; ela continua no apêndice. AS PERGUNTAS DE CADA DIA, que você pediu para conferir: seis batem com o verbo do dia. A da Quarta ("Será que consigo cozinhar sozinho?") pode confundir com a Terça, que ensina a não cozinhar sozinho; uma saída é "Será que consigo começar com o que eu tenho?". Não troquei: você ainda vai reler a Quarta.
+11/12/2026: entraram três fichas extras, a pedido do autor ("quero criar uma ficha técnica para o que não temos ainda"): "Quero Ser Como Meus Filhos" (Domingo, 05c), "A Lousa da Família" (Segunda, 06c) e "Mudança" (Terça, 07c). Nenhuma tem pedra própria. Quarta e Sexta ainda não têm ficha extra: as propostas ("De Onde Eu Vim" e "Cuide do Corpo") esperam o relato do autor.
 -->
 
 # Cardápio
@@ -62,14 +63,17 @@ Ficha extra · O Jejum: de Uma Tarde a Outra Tarde (da noite de sábado à noite
 **Capítulo 5 · Domingo: Lasanha**
 *Faço de novo, só que melhor?*
 Apêndice 5 · A Metodologia do Bom Obreiro
+Ficha extra · Quero Ser Como Meus Filhos
 
 **Capítulo 6 · Segunda-feira: A Marmita**
 *Onde coloco as coisas para a semana caber?*
 Apêndice 6 · O Framework da Ordem
+Ficha extra · A Lousa da Família
 
 **Capítulo 7 · Terça-feira: Hambúrguer a Quatro Mãos**
 *Com quem eu vou mais longe?*
 Apêndice 7 · A Metodologia do Companheiro de Cozinha
+Ficha extra · Mudança
 
 ---
 

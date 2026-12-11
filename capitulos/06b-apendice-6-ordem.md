@@ -3,6 +3,7 @@ APÊNDICE 6 (entre a Segunda e a Terça). NOTAS PARA O AUTOR (apague ao finaliza
 REESTRUTURAÇÃO de 02/12/2026: apêndice em arquivo próprio, na espinha comum dos sete. O conteúdo é o de novembro (Scrum, Kanban e Pomodoro, o framework em cinco passos, os três mandamentos da marmita). Novo: "Quando usar", a seção do caderno (o Quadro da Semana) e a pedra do caminho. E a casa do fio que você pediu: "o mal sempre vem; o bem você tem que buscar", ancorado no Mateus 6:34 que já estava aqui ("basta a cada dia o seu próprio mal"). A Conclusão retoma a frase.
 PREPARO PARA A RODADA 04 (06/12/2026): o apêndice virou a ficha técnica do dia, no modelo do piloto da Sexta (03b): Na ficha · Para que serve · A metodologia · A ferramenta (quando usar, como usar) · O ritual · A pedra do caminho (explicada, com o carimbo no fim) · No caderno · Ligação · Ponte. O texto é o mesmo; mudaram a ordem e os títulos. Os três utensílios foram para dentro da metodologia. Trechos novos e curtos: a explicação da pedra e a síntese do ritual, que remete ao capítulo.
 VERSÍCULOS: 1 Coríntios 14:40 (Almeida Revista e Atualizada). Mateus 6:34 continua na redação do seu original (parece NVI). Decidir a versão do livro antes de publicar: a revisão cruzada vai apontar a diferença com os outros dias.
+FICHA EXTRA (11/12/2026): depois deste apêndice vem a ficha extra "A Lousa da Família" (06c). O "Para o Fim da Segunda" (a ponte para a Terça) foi para o fim dela, sem mudar o texto; aqui ficou a ponte curta "Antes do Fim da Segunda", como na Quinta e no Sábado.
 -->
 
 # Apêndice 6
@@ -128,12 +129,8 @@ A sexta pedra eu gostaria que estivesse escrita na porta de toda cozinha:
 
 ---
 
-## Para o Fim da Segunda
+## Antes do Fim da Segunda
 
-Fim de dia. Cinco marmitas na geladeira, cinco prioridades no papel e uma cabeça que já não está tão barulhenta.
+A Segunda ainda tem uma ficha a mais. Ela conta de onde veio o costume de pôr a rotina na parede: uma lousa, comprada na pandemia.
 
-Amanhã é Terça, e a semana inteira vai ensinar uma última lição: **você não precisa fazer tudo sozinho.** Vai ter hambúrguer, vai ter brigada e vai ter a resposta à pergunta que eu te fiz lá na Quarta: *"Será que consigo cozinhar sozinho?"*
-
-Um spoiler: a resposta é "consegue, sim". E, logo depois, vem um "mas".
-
-**Até a Terça.**
+**Até a ficha extra.**

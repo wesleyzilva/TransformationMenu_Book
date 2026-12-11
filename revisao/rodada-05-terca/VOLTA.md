@@ -66,3 +66,38 @@ Essas pendências são obrigatórias para encerrar esta rodada. A confirmação 
 - [Eclesiastes 4:9-10, ARA](https://www.bible.com/pt/bible/1608/ECC.4.9-10.ARA) e [Provérbios 27:17, ARA](https://www.bible.com/pt/bible/1608/PRO.27.17.ARA): conferência da redação citada.
 - [Guia do Scrum, Ken Schwaber e Jeff Sutherland](https://scrumguides.org/scrum-guide.html): equipe multifuncional, autogestão e retrospectiva; os cinco princípios do livro são adaptação autoral.
 - [Fundação Escoffier — catálogo BnF/CCFr](https://ccfr.bnf.fr/portailccfr/ark:/16871/004b80364125): desenvolvimento e organização da brigada de cozinha.
+
+## Conferência de 08/12/2026 (versao-03)
+
+O autor pediu a releitura da Terça no remoto. O [parecer de conferência](versao-03/RESPOSTA.md) leu o commit `15ab5b3` e as cinco fontes da `versao-03`, pelos mesmos onze critérios. Dos 26 números, 24 foram conferidos como resolvidos; o 1 e o 2 continuam parciais, à espera do teste da receita. A conferência trouxe 13 apontamentos novos, de 27 a 39. O pedido foi de releitura, não de correção: os novos ficam `pendente` até o autor pedir a correção ou decidir não aplicar. O 30 depende de um relato do autor; o 35 soma-se ao teste da receita.
+
+Conferido nesta releitura: os dois versículos contra a ARA (bible.com, versão 1608), a soma das medidas do molho e a conta de volume do disco de 125 g. Não houve teste de cozinha nem execução do pedido da IAí Chef.
+
+| Nº | Estado | Alteração ou decisão | Evidência / pendência |
+|---|---|---|---|
+| 27 | aplicado | A frase da Quarta ganhou o seu fim ("consegue, só não chega muito longe") e ficou um anúncio só antes do ditado. | Capítulo, seção 1. |
+| 28 | aplicado | "Sim, Chef!" entrou no alinhamento da seção 6, como resposta de quem ouviu um pedido; vale para todos, e chef é quem está pedindo naquela hora. | Capítulo, seção 6, "Antes de tudo: o alinhamento". |
+| 29 | aplicado | O caderno do capítulo diz os dois usos do Quadro da Brigada, nesta ordem: a tarefa (seção 6) e a vida (a camada do meio da cebola da Quarta). O passo 2 do apêndice repete a distinção em uma frase. | Capítulo, seção 10, "No caderno"; Apêndice 7, "Como usar, passo 2". |
+| 30 | parcial | Entrou a fala real da Daiana ("ajo como uma equipe"), das notas do autor de 11/12, e um marcador visível pedindo uma vez em que a família cozinhou dividindo as tarefas. Nada foi inventado. | Capítulo, seções 1 e 5; pendência `cena-cozinha-dividida`. |
+| 31 | aplicado | Saíram o parágrafo da conta de quem vende e "como todo empresário sabe"; "produto" e "cliente" viraram o lanche e quem vai comer; "Entrega: Resultados Esperados" virou "O Que Sai Dessa Cozinha"; o desafio diz em uma linha que a ficha vem do trabalho, e "Indicadores de sucesso" virou "Sinais de que deu certo". | Capítulo, seções 4, 6 e 10. |
+| 32 | aplicado | Os avisos de segurança foram reunidos em "Três cuidados antes de acender o fogo", antes do quadro de postos, e saíram dos passos 1, 2 e 4; o passo 3 guarda só os 71 °C. A nota de rendimento encurtou. O limite dos lembretes ficou uma vez por fonte: saiu do capítulo e continua no apêndice e na fonte 5. | Capítulo, seções 4, 6 e 10; Apêndice 7, "No caderno". |
+| 33 | aplicado | A ficha abre com a segunda metade de Eclesiastes 4:10 na ARA, conferida em bible.com (versão 1608). Saíram do texto do leitor as duas menções a "ARA no capítulo". | Apêndice 7, epígrafe e "A metodologia". |
+| 34 | aplicado | A Introdução separa o que o pedido faz hoje (perguntar e organizar; guardar e voltar é com o leitor) do que a IAí Chef fará quando estiver pronta (lembrar e cobrar). Em "Sobre o Autor", a frase atual não promete memória; nada a mudar ali. | Fonte 2, seção 5; fonte 4, "Sobre o Autor". |
+| 35 | pendente | Dúvida de medida; nenhuma alteração. Entra no teste da receita, com os itens 1 e 2. | Pendência `teste-receita`. |
+| 36 | aplicado | A segunda frase da provocação 2 virou "Quando foi a última vez que eu pedi a opinião dessa pessoa?". | Capítulo, seção 11. |
+| 37 | aplicado | A frase virou "Se puder, volte à cena de São Carlos: a companhia já estava ali antes do hambúrguer." | Capítulo, "Para Quem Tem Pressa". |
+| 38 | aplicado | As pontes citam "O Caminho" como o lugar das sete pedras: a do capítulo, a seção da pedra no apêndice e o "Para Fechar a Terça", que foi para o fim da ficha extra "Mudança". | Capítulo, "Antes de Fechar o Livro"; Apêndice 7, "A pedra do caminho"; `07c-apendice-mudanca.md`, fecho. |
+| 39 | aplicado | A respiração agora lembra quem ajudou ao inspirar e agradece ao soltar; "energia" saiu. | Capítulo, seção 9. |
+
+## Correção de 11/12/2026 (conferência, itens 27 a 39)
+
+Em 11/12/2026 o autor pediu para ajustar os textos com base nas revisões. A tabela acima passou de `pendente` ao estado de cada item: onze aplicados (27, 28, 29, 31, 32, 33, 34, 36, 37, 38 e 39), um parcial (30, que depende de um relato do autor) e um pendente (35, que entra no teste da receita).
+
+No mesmo pedido, fora dos números do parecer:
+
+- A Terça ganhou uma ficha extra, "Mudança" (`capitulos/07c-apendice-mudanca.md`), sem pedra própria. O "Para Fechar a Terça" foi para o fim dela, e o Apêndice 7 ficou com a ponte curta "Antes de Fechar a Terça". A peça 3 dos próximos pacotes inclui a ficha.
+- As notas do autor de 11/12 entraram nas pontas e nos outros dias; o registro está no guia do autor, em "Aplicado em 11/12/2026".
+
+Conferido nesta correção: Eclesiastes 4:10 e Hebreus 11:8 na ARA; a soma das medidas da receita não mudou. Não houve teste de cozinha nem execução do pedido da IAí Chef.
+
+Marcadores novos na Terça, à espera do autor: `[CONFIRMAR]` na leitura da fala da Daiana (seção 1), `[PREENCHER]` da cena de cozinha dividida (seção 5) e, na ficha "Mudança", dois `[PREENCHER]` (o motivo e como a família decidiu) e um `[CONFIRMAR]` (a escola).

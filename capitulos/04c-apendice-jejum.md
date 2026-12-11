@@ -12,6 +12,7 @@ VERSÍCULOS: Levítico 23:32, Joel 2:12-13 e Marcos 16:3 na ARA: confira. Mateus
 FICHA TÉCNICA (06/12/2026; PREPARO DA RODADA 02): a linha "nem ferramenta, nem framework, nem metodologia" virou "uma metodologia mais velha do que todas as outras (o jejum), com uma ferramenta dentro (a Receita do Prato Vazio)". Agora o apêndice segue o modelo da ficha técnica: na ficha, para que serve, a metodologia, a ferramenta, o ritual (a Palavra), a pedra (o espaço vazio, por desenho), no caderno, ligação e ponte. "Por que sábado à noite" foi para a metodologia, porque é o horário do método. Sugestões minhas: tempo e rende.
 ANDAIME: a lasanha montada na véspera é sugestão de cozinha (funciona; confirme se é coisa da sua casa).
 TAMANHO: ~2.000 palavras, mais que os outros apêndices (930 a 1.350). Deixei assim porque ele carrega quatro coisas que você pediu (alma, corpo, Palavra, propósito) e o aviso de saúde; a rodada 02 da revisão cruzada (Sábado) tem o item "corte" para decidir.
+AJUSTE DE 11/12/2026. VEM DO AUTOR (ditado de 08/12 e notas de 11/12): a fala dos filhos ("Nossa, pai, você come demais"), o jejum como saída, a fala do autoboicote com desculpinhas, o ano de ansiedade, as crises alérgicas inexplicáveis e o estudo da própria ansiedade e da alimentação. CUIDADO MEU: o texto não diz que jejum trata ansiedade nem alergia, e repete o aviso de saúde. O motivo da ansiedade (o trabalho) não aparece aqui. O PREENCHER da primeira lembrança de jejum continua, agora opcional.
 -->
 
 # Apêndice Extra do Sábado
@@ -40,7 +41,9 @@ Este é o único apêndice do livro que não tem prato.
 
 O sábado terminou com mesa cheia. O domingo vai começar com lasanha. E, no meio dos dois, eu quero te propor uma noite com o prato vazio: começar no sábado à noite, atravessar o domingo inteiro e terminar ouvindo a Palavra no domingo à noite. Vinte e quatro horas em que o alimento é outro.
 
-[PREENCHER: a sua primeira lembrança de jejum, em duas ou três frases: quem te ensinou, quantos anos você tinha, como foi.]
+Quem me fez olhar para o jejum como saída foram os meus filhos. Um dia ouvi, de brincadeira: *"Nossa, pai, você come demais."* Acertou. Eu vinha de um ano de ansiedade e de umas crises alérgicas que ninguém soube explicar, e tinha começado a estudar duas coisas que andam juntas em mim: a minha ansiedade e o que eu ponho no prato. Não conto isso como receita médica; alergia e ansiedade são assunto de consultório, e o aviso desta ficha vale para mim também. Conto porque foi assim que eu cheguei aqui. E, quando comecei, os mesmos meninos apontaram as minhas desculpinhas. Essa parte está na ficha extra do Domingo.
+
+[PREENCHER, se quiser: a sua primeira lembrança de jejum, em duas frases: quem te ensinou e como foi.]
 
 A frase lá de cima, Jesus disse com fome. Estava havia quarenta dias no deserto, sem comer, quando ouviu a proposta mais razoável do mundo: se você é o Filho de Deus, transforma estas pedras em pão. Ele respondeu que o homem não vive só de pão. Repara no "só". Ele não disse que pão não importa; este é um livro de cozinha, e eu não deixaria. Disse que existe uma fome que o pão não alcança.
 

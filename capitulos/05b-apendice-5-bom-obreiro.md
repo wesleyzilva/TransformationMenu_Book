@@ -7,6 +7,7 @@ PREPARO PARA A RODADA 03 (06/12/2026): ficha técnica no modelo da Sexta (03b). 
 CORRIGIDO (06/12): o novembro dizia "Camada 3, receber correção (o molho branco)", mas no capítulo o molho branco é a Camada 3 (cuidado) e a correção é a Camada 5 (o sal que faltava). Agora cada movimento aponta para a camada certa. O caderno do capítulo e a Ligação com a Terça usam a mesma numeração. A frase "Mostre o seu trabalho a alguém que sabe mais do que você" saiu de receber correção e foi para oferecer, onde cabe.
 DECISÃO PARA O AUTOR (PDCA): com os movimentos na ordem das camadas, oferecer (4) vem antes de receber correção (5). Para o PDCA continuar na ordem Planejar, Fazer, Checar, Agir, oferecer virou Checar (alguém confere o que você fez) e receber correção virou Agir (ajustar o que foi apontado). No novembro era o contrário (receber correção = Checar; oferecer = Agir). Se preferir o de novembro, a ordem dos movimentos muda junto.
 TEMPO E RENDE: sugestões minhas; confirme.
+FICHA EXTRA (11/12/2026): depois deste apêndice vem a ficha extra "Quero Ser Como Meus Filhos" (05c). O "Para Fechar o Domingo" (a ponte para a Segunda) foi para o fim dela, sem mudar o texto; aqui ficou a ponte curta "Antes de Fechar o Domingo", como na Quinta e no Sábado.
 -->
 
 # Apêndice 5
@@ -127,10 +128,8 @@ Depois de cada ensaio, a pergunta do capítulo: *"O que ficou melhor do que da �
 
 ---
 
-## Para Fechar o Domingo
+## Antes de Fechar o Domingo
 
-Amanhã é segunda-feira, dia de recomeçar a casa, a semana e a cabeça. E, como todo recomeço que presta, ele começa **arrumando a bancada.**
+O Domingo ainda tem uma ficha a mais. Nela, a correção não vem de quem sabe mais. Vem de dois meninos que não deixam passar nada.
 
-Mas tem uma pegadinha que ninguém conta: a sua segunda-feira já foi decidida. Quem decidiu foi você, hoje à noite, sem perceber.
-
-**Até a marmita.**
+**Até a ficha extra.**

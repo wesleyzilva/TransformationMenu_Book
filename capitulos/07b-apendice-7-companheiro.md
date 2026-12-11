@@ -2,6 +2,8 @@
 APÊNDICE 7 — revisão aplicada em 08/12/2026; rastreio em revisao/rodada-05-terca/VOLTA.md.
 Companheiro de Cozinha identificado como adaptação autoral. Base técnica: Ken Schwaber e Jeff Sutherland, Guia do Scrum (2020), https://scrumguides.org/scrum-guide.html , seções Scrum Team e Sprint Retrospective.
 As referências bíblicas remetem às citações conferidas na ARA no capítulo; os parágrafos deste apêndice são explicações, não novas citações literais.
+CONFERÊNCIA DE 11/12/2026: epígrafe nova, a segunda metade de Eclesiastes 4:10 na ARA (conferida em bible.com, versão 1608); saíram do texto do leitor as duas menções a "ARA no capítulo" (item 33); o quadro ganhou a linha dos dois usos (item 29); a pedra aponta para "O Caminho" (item 38).
+FECHO MOVIDO: o "Para Fechar a Terça" foi para o fim da ficha extra "Mudança" (07c), como na Quinta e no Sábado. O texto dele só mudou no endereço das pedras. Aqui ficou a ponte curta "Antes de Fechar a Terça".
 Tempo é sugestão, não promessa. Quatro funções podem ser distribuídas entre duas ou mais pessoas. Ritual aceita distância; pedido final da IAí Chef tem modalidade parceria, sem lembretes automáticos.
 -->
 
@@ -11,7 +13,8 @@ Tempo é sugestão, não promessa. Quatro funções podem ser distribuídas entr
 *A ficha técnica da Terça: o que está por dentro do hambúrguer.*
 *Entre a Terça-feira (o Hambúrguer) e a Conclusão.*
 
-*Eclesiastes 4:9-10 apresenta o valor da companhia e da ajuda quando alguém cai. O trecho na ARA abre o capítulo da Terça.*
+> "[...] ai, porém, do que estiver só; pois, caindo, não haverá quem o levante."
+> — Eclesiastes 4:10, ARA (trecho)
 
 ---
 
@@ -48,7 +51,7 @@ São cinco princípios:
 4. **Feedback regular e gentil.** Sem feedback, o incômodo vira ressentimento.
 5. **Reconhecimento visível.** Ninguém trabalha bem por muito tempo sem ser visto.
 
-Provérbios 27:17, citado na ARA no capítulo, acompanha essa disposição de aprender com o outro. Na prática, quando o molho sai forte, você pode perguntar: *"Quer provar de novo e pensar num ajuste comigo?"* A tarefa continua com quem a assumiu; a ajuda chega sem arrancar a colher da mão.
+Provérbios 27:17, o do ferro que afia o ferro, acompanha essa disposição de aprender com o outro. Na prática, quando o molho sai forte, você pode perguntar: *"Quer provar de novo e pensar num ajuste comigo?"* A tarefa continua com quem a assumiu; a ajuda chega sem arrancar a colher da mão.
 
 ---
 
@@ -72,7 +75,7 @@ Provérbios 27:17, citado na ARA no capítulo, acompanha essa disposição de ap
 | **Como e quando damos feedback?** | |
 | **O que fazemos quando discordamos?** | |
 
-**Como usar, passo 2: o Quadro da Brigada.** Quatro linhas, uma para cada função, com o nome ou apelido da pessoa e a pergunta que ela responde (ver o caderno, abaixo). Uma pessoa pode assumir mais de uma função, desde que vocês combinem. Ao lado, registrem uma **ação de reconhecimento** e uma data possível para realizá-la; deixem visível também quando voltarão ao contrato.
+**Como usar, passo 2: o Quadro da Brigada.** No capítulo, o quadro dividiu uma tarefa; aqui ele mostra quem ocupa esses postos na sua vida. Quatro linhas, uma para cada função, com o nome ou apelido da pessoa e a pergunta que ela responde (ver o caderno, abaixo). Uma pessoa pode assumir mais de uma função, desde que vocês combinem. Ao lado, registrem uma **ação de reconhecimento** e uma data possível para realizá-la; deixem visível também quando voltarão ao contrato.
 
 **Como usar, passo 3: o Feedback Sal, Açúcar e Pimenta** *(reservem cerca de 10 minutos, na frequência combinada)*
 
@@ -96,7 +99,7 @@ A sétima pedra é um ditado velho, que a Terça inteira só confirmou. Ele diz 
 
 > **Sozinho vai rápido. Junto vai longe.**
 
-São sete pedras. Depois desta ficha, a Conclusão reúne todas elas.
+São sete pedras. A Conclusão reúne todas elas, em "O Caminho".
 
 ---
 
@@ -126,21 +129,8 @@ A mesma pessoa pode aparecer em mais de uma função. Acrescente as ações de r
 
 ---
 
-## Para Fechar a Terça
+## Antes de Fechar a Terça
 
-Aqui termina a nossa semana de receitas. Mas, como todo bom ciclo, **este fim é só o começo da próxima Quarta.**
+A Terça ainda tem uma ficha a mais. Ela conta a mudança que a nossa família fez enquanto este livro era escrito: o que foi, o que ficou e o que precisou ser refeito.
 
-Antes de fechar o livro (ou a tela, que é mais a cara do Chef), eu te peço três coisas simples:
-
-1. **Convide uma pessoa** e combinem uma tarefa e uma data possível, neste mês ou em outro período que caiba para vocês.
-2. **Façam a tarefa juntos.** Pode ser cozinhar, lavar a louça ou cuidar de uma entrega de trabalho; combinem o resultado e conversem depois sobre o que repetir.
-3. **Conte a sua experiência.** No canal **Menu da Transformação**, com a IAí Chef quando ela chegar, ou diretamente comigo. Eu quero saber o que funcionou, o que deu errado e o que ficou faltando. Aceito todos os temperos.
-
-Porque, no fim das contas, a sua transformação não é um projeto individual. É um **banquete coletivo**, e o prato mais gostoso da mesa é o que a gente divide.
-
-> **Sozinho vai rápido. Junto vai longe.**
-> **E a Quarta-feira está chegando de novo.**
-
-**Vamos juntos?**
-
-Agora me acompanha à **Conclusão, "Ainda na Ponte"**. Tem sete pedras para empilhar.
+**Até a ficha extra.**

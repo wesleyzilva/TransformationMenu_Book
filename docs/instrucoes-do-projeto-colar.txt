@@ -29,7 +29,7 @@ Conversa entre amigos na cozinha, com café passado na hora. Humor leve, reflex�
 6. ESTRUTURA DO LIVRO
 Cardápio, Prólogo, Introdução, sete dias e Conclusão. A semana começa na quarta e termina na terça:
 Quarta, Tutu à Mineira (começar). Quinta, Bauru de Frango (escolher). Sexta, Risoto de Cogumelos (celebrar). Sábado, Macarronada da Mama (pacificar). Domingo, Lasanha (aprimorar). Segunda, a Marmita (organizar). Terça, Hambúrguer a Quatro Mãos (unir).
-Cada dia tem duas partes: o capítulo, servido como um prato, e o apêndice logo depois dele, a ficha técnica do dia (metodologia, ferramenta, ritual e a pedra do caminho, que é uma frase curta). Há duas fichas extras, sem pedra: "Cuide da Cabeça" (Quinta) e o jejum (noite de sábado).
+Cada dia tem duas partes: o capítulo, servido como um prato, e o apêndice logo depois dele, a ficha técnica do dia (metodologia, ferramenta, ritual e a pedra do caminho, que é uma frase curta). Há cinco fichas extras, sem pedra própria: "Cuide da Cabeça" (Quinta), o jejum (noite de sábado), "Quero Ser Como Meus Filhos" (Domingo), "A Lousa da Família" (Segunda) e "Mudança" (Terça). A ponte para o dia seguinte fica no fim da ficha extra.
 As pedras são sete: Bebe água. Começa com o que tem. / Pouco é necessário. / Como para o Senhor. / Paz antes do prato. / De novo, só que melhor. / O mal vem sozinho. O bem, você busca. / Sozinho vai rápido. Junto vai longe.
 A volta ("Saiu do caminho? Volta. O caminho é a volta.") é o fecho das sete. Não existe oitava pedra.
 

@@ -21,6 +21,7 @@ RECONSTRUÇÃO de 15/11/2026 (foco adulto): o capítulo agora ABRE na cozinha ("
 VERSÍCULO (06/12): a epígrafe de Lucas 10:41-42 é a ARA (bible.com, versão 1608), cortada antes de "ou mesmo uma só coisa", sem marca de corte. O texto completo da ARA é "Entretanto, pouco é necessário ou mesmo uma só coisa". Se cortar, marque o corte com reticências.
 PREPARO PARA A RODADA 07 (06/12/2026): o parágrafo de método (no fim de "O Modo de Preparo") nomeia o essencialismo (metodologia) e o Filtro dos Três Pratos (ferramenta), e o fecho aponta para o Apêndice 2. A pedra "Pouco é necessário." nasce aqui, na própria epígrafe.
 ENCAIXE DE 07/12/2026 (ditado do autor; a Quinta foi a escolha, a Quarta era a alternativa): a seção nova "A Porta que Eu Não Precisava Abrir" entra antes de "O Paradoxo do Sucesso" e termina apontando para a ficha extra "Cuide da Cabeça" (02c). VEM DO AUTOR: a adolescência (o sexo, as drogas e o rock and roll, "isso consome e não é consumido", e a "necessidade" de inúmeras experiências), a frase que a esposa diz há quinze anos (não precisamos abrir a porta de certas oportunidades; elas podem existir só na mente), os quarenta e dois anos, a diretora de colégio numa cidade de menos de dois mil habitantes, o projeto de cosméticos com pinhas na escola pública, a professora que nunca saiu da cidade e a outra mãe, de muitas cidades, cansada e ansiosa. SUGESTÕES MINHAS (troque pelas suas): a frase "essa conversa é para outra mesa" (fecha a porta sem entrar nela, como você pediu), a pimenta, "nenhuma panela cara", o fecho sobre quem decide a porta ("por escolha ou por medo de perder alguma coisa"), o parágrafo final que nomeia a metodologia (ingrediente passado estraga o prato) e a ferramenta (a Lista de Convidados e a Peneira) da ficha extra, e a sexta provocação. LEITURAS QUE FIZ DO DITADO, confirme: "a mais horrível oportunidade" virou "oportunidade" entre aspas, como ironia; "professora mestra" virou "professora com mestrado"; a frase da esposa está sem aspas, como sua; o trecho "com na hecer a necessidade de ter inúmeras experiências" chegou ilegível, e li como "veio junto a necessidade de ter inúmeras experiências"; "consome e não é consumido" li como: consome a gente e nunca se esgota, nunca se satisfaz; e não assumi que a Daiana estava na conversa. Se "pinhas" forem as da araucária, o leitor de fora do Sul talvez precise de meia frase. UM [PREENCHER]: o que você pensou naquela conversa. Se quiser um espelho pronto: a mãe inquieta com "muitas coisas" é a Marta da epígrafe, e a professora de uma coisa só é a parte boa de Maria, sem dizer que uma é melhor do que a outra. TROCA DE 08/12/2026: "Conheci o álcool" virou "Conheci o sexo, as drogas e o rock and roll", a pedido seu, sem detalhar o que cada palavra significou; a "ressaca" e o "junto com ele" saíram, porque eram do álcool. FECHO MOVIDO: "Para Fechar a Quinta" (a ponte para a Sexta) foi para o fim da ficha extra, como foi feito com o Apêndice 4 e a noite de sábado.
+AJUSTE DE 11/12/2026 ("ajustar os textos com base nas revisões"): a seção "A Situação Agora" dizia que a família vivia em dois endereços; a Conclusão já conta que estão os quatro em Pato Branco. A seção virou "Um Endereço Só". VEM DO AUTOR (leitura em voz alta da Conclusão, 08/12): a casa com piscina e três banheiros, o apartamento de uns 80 m² com três quartos e um banheiro para todo mundo, os utensílios comprados e não usados, um jogo de talheres para cada um, umas três panelas, quatro pratos, "nem para visita", "deixei lá toda a minha casa, todo o conforto" e "foi muito gostoso fazer isso". CONFIRMAR: "escritório" (a transcrição está truncada nesse ponto). FICOU DE FORA, a seu pedido: a diferença entre essencialismo e minimalismo. O PREENCHER dos meninos continua, agora no passado. ATENÇÃO: a Sexta (Apêndice 3), o Sábado e a Segunda ainda falam no presente dos dois endereços; ajusto quando você ler cada dia.
 -->
 
 # Capítulo 2
@@ -250,15 +251,19 @@ A Dona Valdete diria simplesmente: *"Um brinquedo de cada vez."*
 
 ---
 
-## A Situação Agora: O Chef de Dois Endereços
+## A Situação Agora: Um Endereço Só
 
-Preciso ser honesto com você sobre onde estou enquanto escrevo isso.
+Preciso ser honesto com você sobre onde estou enquanto termino este livro.
 
-A Daiana está em Pato Branco. Eu estou em São Carlos. [PREENCHER: com quem estão os meninos hoje, em uma frase.] Voltei para trabalhar enquanto as coisas se alinham e a decisão definitiva é tomada. Dois endereços, um propósito. A história ainda está sendo escrita.
+Durante boa parte da escrita, fomos uma família de dois endereços: a Daiana em Pato Branco e eu em São Carlos, trabalhando, enquanto a decisão amadurecia. [PREENCHER: com quem estavam os meninos nesse tempo, em uma frase.] A decisão foi tomada. Hoje estamos os quatro em Pato Branco.
 
-Conto isso porque este livro não é de quem já chegou. É de quem está no meio da travessia, praticante do aprendizado eterno, porém fazendo.
+A casa de São Carlos tinha piscina, três banheiros e escritório. O apartamento daqui tem uns oitenta metros quadrados, três quartos e um banheiro para todo mundo. E eu, que gostava de cozinhar e vivia comprando utensílio que nunca usei, não pude trazer a minha cozinha. Trouxe um jogo de talheres para cada um de nós, umas três panelas e quatro pratos. Nem para visita tem.
 
-E mesmo nesse meio-tempo incerto, o que aprendemos não saiu do lugar: a felicidade não mora no endereço mais confortável. Mora na clareza de saber o que é essencial.
+Deixei lá a casa inteira e todo o conforto que eu tinha. E foi muito gostoso fazer isso.
+
+Conto isso porque este livro não é de quem já chegou. É de quem está no meio da travessia, praticante do aprendizado eterno, porém fazendo. A chegada me deu outra ponte para atravessar, e essa eu conto na Conclusão.
+
+O que aprendemos no colchão inflável não saiu do lugar, e quatro pratos confirmaram: a felicidade não mora no endereço mais confortável. Mora na clareza de saber o que é essencial.
 
 ---
 

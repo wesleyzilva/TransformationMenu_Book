@@ -1,0 +1,31 @@
+{
+  "versao_manifesto": 1,
+  "gerado_em": "2026-12-08T19:28:23.397167+00:00",
+  "dia": "terca",
+  "commit_base": "15ab5b34c0981bb14028f76bf88ea5167fb4bd1a",
+  "origem": "Arquivos de trabalho; os hashes abaixo identificam o conteúdo, inclusive alterações ainda não commitadas.",
+  "normalizacao": "UTF-8, quebras de linha LF",
+  "entradas": {
+    "capitulos/00-cardapio.md": "ff61733afc2148aba1a168fec37f746844c2d49b76a33a043a5c2ef9e077f08d",
+    "capitulos/00-prologo-e-introducao.md": "e6ff331dc997ac3f1b1ee3ea2ba383e45987d6246dbf6098455c07af8d740f50",
+    "capitulos/07-terca-hamburguer.md": "733bfab64e84fa74e97e5c2bf182822db013228228ce3c9a20ddcddfd0befaab",
+    "capitulos/07b-apendice-7-companheiro.md": "e653fd6aaa504f9e824b7d2332142d181b09e6f37725658487afd3aab46df006",
+    "capitulos/08-conclusao-e-finais.md": "48e6c8744c57d3752741da06c4999b6d9fd9363f945a53ca40b6ea425d4f0700",
+    "capitulos/08c-pos-conclusao-iai-chef.md": "9eac45998260ac07b174031ac084c6f3b1df42644e23cbe5abbe628f9230a3a3",
+    "AGENTS.md": "3184a5e097f2940f4e0df881f74420dbd60e366a46344987da29cf23245471e1",
+    "revisao/LEIA-ME.md": "453b67ecffc329295e1003c4d02e3eb1351c94e546922130260bf32cc9b93ad0",
+    "docs/instrucoes-do-projeto-colar.txt": "aa91d1749edf1dafaf2d073edab9f09d00e96155abfd835db773cf7d728aca13",
+    "revisao/ESTADO.json": "c53937ee249b8979c2163e31cd780a105808a9979ec3047c6c709d83bf21f8f8",
+    "revisao/rodada-05-terca/versao-03/RESPOSTA.md": "fb730c340fdaf7c0af8c5d3957d45be5aee27f7882a521c1f4494e4757540f7f",
+    "revisao/rodada-05-terca/VOLTA.md": "72e792e617287b982389669c9af03355d659e4aff6d2981de72adb4636415118",
+    "revisao/PROMPT-REVISAO.md": "ba137e69ec328cf8c5dd4ab7175823e9c8a7b5aed873318220af923a3a983259"
+  },
+  "saidas": {
+    "1-cardapio.txt": "f1883e4df9841a56679d85fb874f4bd437a8babcc734ac5b0dff1078837aeb48",
+    "2-prologo-e-introducao.txt": "2092cc791c2e526d6e70aee869d3aeaf4781f72d6d8ee2896218bb09ea645e8c",
+    "3-terca.txt": "9083844014ea9ca0f4d056ca674aa4cc4582de8074024f36280ea4b7ec70ba5f",
+    "4-conclusao.txt": "44cabf5e704c1acbc972a0c9ebd326b3cc1524bdfbeeefa94fde506ab272a497",
+    "5-pos-conclusao.txt": "a3f2663b6e5b8780eac8afe2da7ffdb822a9832dd11d194a97a2a50d07974241",
+    "COLAR-NA-IA.txt": "f7deb68bbef3914463d998b276d6e160d774f6713d4b4fc1230bf7b924c0d065"
+  }
+}

@@ -6,7 +6,7 @@
 
 **Autor:** Wesley Gomes da Silva (o Chef, "Chef do que der")
 **Idioma original:** português do Brasil
-**Situação:** em andamento (sete capítulos, nove apêndices e a Conclusão escritos; o oitavo é o do jejum, na noite de sábado, e o nono é o "Cuide da Cabeça", a ficha extra da Quinta; em revisão cruzada, um dia por vez)
+**Situação:** em andamento (sete capítulos, sete apêndices, cinco fichas extras e a Conclusão escritos; as fichas extras são "Cuide da Cabeça" (Quinta), o Jejum (Sábado), "Quero Ser Como Meus Filhos" (Domingo), "A Lousa da Família" (Segunda) e "Mudança" (Terça); em revisão cruzada, um dia por vez)
 
 **Idiomas:** Português (este arquivo) · [English](README.en.md)
 
@@ -105,6 +105,8 @@ Sete capítulos diários, cada um seguido do seu apêndice
   (capítulo → apêndice, com a ferramenta do dia e uma "pedra do caminho" → ponte)
   e, entre o Sábado e o Domingo, a noite do jejum: um apêndice sem prato e sem pedra
   e, depois do Apêndice 2, a ficha extra da Quinta ("Cuide da Cabeça"), sem pedra própria
+  e, desde 11/12/2026, uma ficha extra depois dos Apêndices 5, 6 e 7:
+  "Quero Ser Como Meus Filhos" (Domingo), "A Lousa da Família" (Segunda) e "Mudança" (Terça), todas sem pedra própria
 Conclusão ....... "Ainda na Ponte"
 O Caminho ....... as sete pedras reunidas, a mensagem final e, no fim, o mantra "Coração Ensinável"
 Sobre o Autor
@@ -126,9 +128,9 @@ O livro é **um ciclo, não uma linha reta**: começa na Quarta (a ponte) e term
 | 3 | **Sexta** | Risoto de Cogumelos | **Celebrar** | Pra quem eu estou realmente cozinhando? | **Ap. 3:** A Ferramenta do Propósito | Colossenses 3:23 |
 | 4 | **Sábado** | Macarronada da Mama | **Pacificar** | Prato perfeito ou cozinheiro em paz? | **Ap. 4:** A Ferramenta do Lar Tranquilo | Provérbios 17:1 |
 | · | **Noite de sábado** | Nenhum: o prato vazio | **Esvaziar** | Do que você anda se alimentando? | **O Jejum:** de uma tarde a outra tarde (sem pedra) | Mateus 4:4 |
-| 5 | **Domingo** | Lasanha | **Aprimorar** | Faço de novo, só que melhor? | **Ap. 5:** A Metodologia do Bom Obreiro | 2 Timóteo 2:15 |
-| 6 | **Segunda** | A Marmita | **Organizar** | Onde coloco as coisas para a semana caber? | **Ap. 6:** O Framework da Ordem (Scrum, Kanban e Pomodoro) | 1 Coríntios 14:40 |
-| 7 | **Terça** | Hambúrguer a Quatro Mãos | **Unir** | Com quem eu vou mais longe? | **Ap. 7:** A Metodologia do Companheiro de Cozinha | Eclesiastes 4:9-10 |
+| 5 | **Domingo** | Lasanha | **Aprimorar** | Faço de novo, só que melhor? | **Ap. 5:** A Metodologia do Bom Obreiro (e a ficha extra **Quero Ser Como Meus Filhos**) | 2 Timóteo 2:15 |
+| 6 | **Segunda** | A Marmita | **Organizar** | Onde coloco as coisas para a semana caber? | **Ap. 6:** O Framework da Ordem (Scrum, Kanban e Pomodoro) (e a ficha extra **A Lousa da Família**) | 1 Coríntios 14:40 |
+| 7 | **Terça** | Hambúrguer a Quatro Mãos | **Unir** | Com quem eu vou mais longe? | **Ap. 7:** A Metodologia do Companheiro de Cozinha (e a ficha extra **Mudança**) | Eclesiastes 4:9-10 |
 
 **Como as respostas se encadeiam:**
 *Começar* (coragem) → *Escolher* (foco) → *Celebrar* (sentido) → *Pacificar* (clima) → [*Esvaziar* (espaço), na noite de sábado] → *Aprimorar* (prática) → *Organizar* (sistema) → *Unir* (comunidade) → volta a *Começar*, agora acompanhado.
@@ -270,15 +272,18 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
     ├── 04c-apendice-jejum.md       A noite de sábado: O Jejum (sem prato e sem pedra)
     ├── 05-domingo-lasanha.md       Cap. 5 (Domingo)
     ├── 05b-apendice-5-bom-obreiro.md   Apêndice 5: A Metodologia do Bom Obreiro
+    ├── 05c-apendice-quero-ser-como-meus-filhos.md  Ficha extra do Domingo (sem pedra própria)
     ├── 06-segunda-marmita.md       Cap. 6 (Segunda)
     ├── 06b-apendice-6-ordem.md     Apêndice 6: O Framework da Ordem
+    ├── 06c-apendice-lousa-da-familia.md  Ficha extra da Segunda: A Lousa da Família (sem pedra própria)
     ├── 07-terca-hamburguer.md      Cap. 7 (Terça)
     ├── 07b-apendice-7-companheiro.md   Apêndice 7: A Metodologia do Companheiro de Cozinha
+    ├── 07c-apendice-mudanca.md     Ficha extra da Terça: Mudança (sem pedra própria)
     ├── 08-conclusao-e-finais.md    Conclusão, O Caminho (com o mantra no fim), Sobre o Autor, listas
     └── 08c-pos-conclusao-iai-chef.md   Pós-Conclusão: o pedido que dá começo à IAí Chef
 ```
 
-**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). Quatro exceções, que mantêm a ordem: `00-cardapio.md` (o "c" vem antes do "p" do Prólogo), `02c-apendice-cuide-da-cabeca.md` (a ficha extra da Quinta, que não tem número), `04c-apendice-jejum.md` (o apêndice a mais do Sábado, que não tem número) e `08c-pos-conclusao-iai-chef.md` (a Pós-Conclusão, depois das listas finais). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
+**Regra de nomes:** `NN-dia-prato.md` para os capítulos e `NNb-apendice-N-nome.md` para os apêndices (dois dígitos, minúsculas, sem acento, sem artigos). Exceções, que mantêm a ordem: `00-cardapio.md` (o "c" vem antes do "p" do Prólogo), as fichas extras, que não têm número e usam a letra "c" (`02c-apendice-cuide-da-cabeca.md`, `04c-apendice-jejum.md`, `05c-apendice-quero-ser-como-meus-filhos.md`, `06c-apendice-lousa-da-familia.md` e `07c-apendice-mudanca.md`), e `08c-pos-conclusao-iai-chef.md` (a Pós-Conclusão, depois das listas finais). A ordem alfabética dos arquivos é a ordem de leitura do livro, o que permite gerar EPUB e PDF a partir do Markdown sem planilha de ordem. Arquivos de apoio ficam em `docs/`; roteiros de gravação, em `audiobook/`.
 
 Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mudado ou inventado, para o autor conferir.
 
@@ -296,10 +301,11 @@ Cada arquivo de capítulo começa com um comentário HTML que lista o que foi mu
 | Cap. 4, Sábado | Escrito. **O almoço é andaime:** espera a história real da mesa da família |
 | Cap. 5, Domingo | Escrito. **O "de novo" do pai é andaime:** espera uma lembrança real |
 | Cap. 6, Segunda | Escrito, na voz do treinador; a marmita em videochamada com a Daiana |
-| Cap. 7, Terça | Corrigido a partir dos 26 apontamentos; cena de São Carlos fornecida pelo autor. Faltam teste culinário e confirmação da origem/primeira entrega da IAí Chef; ver [VOLTA](revisao/rodada-05-terca/VOLTA.md) |
+| Cap. 7, Terça | Corrigido a partir dos 26 apontamentos e, em 11/12, da conferência (itens 27 a 39); cena de São Carlos fornecida pelo autor. Faltam teste culinário, confirmação da origem/primeira entrega da IAí Chef e uma cena real de cozinha dividida (**[PREENCHER]** na seção 5); ver [VOLTA](revisao/rodada-05-terca/VOLTA.md) |
 | Apêndices 1 a 7 | Escritos, em arquivo próprio, com pedra do caminho e ponte |
 | Ficha extra da Quinta ("Cuide da Cabeça") | Escrita em 07/12 a partir do ditado do autor. A metodologia (entra lixo, sai lixo), a ferramenta (Lista de Convidados e Peneira), o ritual, o Tempo e o Rende são sugestão a aprovar. Sem pedra própria |
-| Apêndice da noite de sábado (o Jejum) | Escrito em 06/12. **Um [PREENCHER]:** a primeira lembrança de jejum. O aviso de saúde pede a leitura de um médico |
+| Apêndice da noite de sábado (o Jejum) | Escrito em 06/12. Desde 11/12 conta como o autor chegou ao jejum (as falas dos filhos). **Um [PREENCHER], opcional:** a primeira lembrança de jejum. O aviso de saúde pede a leitura de um médico |
+| Fichas extras do Domingo, da Segunda e da Terça | Escritas em 11/12 a partir do ditado de 08/12 e das notas de 11/12: "Quero Ser Como Meus Filhos", "A Lousa da Família" e "Mudança". Metodologia, ferramenta e ritual de cada uma são sugestão a aprovar; os fatos vêm do autor. **Marcadores:** dois [PREENCHER] em cada uma e um [CONFIRMAR] na "Mudança" (a escola). Sem pedra própria |
 | Revisão cruzada | A rodada ativa e as pendências ficam em [ESTADO.json](revisao/ESTADO.json). Os pacotes anteriores são preservados; qualquer IA segue o mesmo processo |
 | Conclusão, O Caminho (com o mantra no fim), Sobre o Autor | Escritos; revisados por áudio em 08/12 (a família reunida em Pato Branco, as "pontes pequenas", o "Sim, Chef!"). O mantra "Coração Ensinável" deixou de ser seção (06/12) e fecha "A Sua Cozinha". "O Caminho" pede leitura do pastor (ver nota no arquivo) |
 | Listas complementares | Receitas, provérbios e versículos, livros: escritas. Músicas: a promessa foi retirada da Introdução. Contato: a preencher |

@@ -22,6 +22,7 @@ LEITURAS A CONFIRMAR: (1) Drummond: o poema é "No Meio do Caminho", de Carlos D
 O MANTRA E O PLÁGIO (sua pergunta): busquei na internet, em 08/12, a primeira e a segunda frase do mantra e não achei texto igual. Isso não prova origem: se você lembrar de que livro ou pregação veio cada uma, cite o autor ao lado. "A constância é o caminho" aparece em sinopse de livro de outro autor, mas é frase comum. "Coração ensinável" é expressão que circula no meio cristão; não conferi a origem.
 NÃO MEXI: o resumo da semana no Sábado, no Domingo e na Quinta (você ainda não leu ou não revisou esses dias). REGRA NOVA, sua: esse resumo é atualizado a cada dia revisado. A história da mudança de casa (a casa grande, o apartamento, os quatro pratos) e o tema essencialismo e minimalismo ficaram guardados para as próximas revisões, como você pediu. O livro sobre genes (para "Aceitar o que você é") entra quando você tiver lido.
 LISTAS: entraram o Salmo 139:6 [CONFIRMAR], "Dois ouvidos, uma boca", "Sim, Chef!", Drummond e o livro do Rodrigo Bibo.
+AJUSTE DE 11/12/2026 ("ajustar os textos com base nas revisões"). VEM DO AUTOR (notas de 11/12): nasceu em Jaú, porque Barra Bonita ainda não tinha maternidade; a pós em engenharia de IA; o pedido de perdão pela soberba ("que o Senhor Jesus me perdoe se por estas palavras eu tenha levantado um sentimento de soberba"), "a minha pregação tem que seguir a crucificação de Cristo, não os prazeres da vida física", as analogias "não para sermos sábios" e "espero estar tirando a trave dos meus olhos". SUGESTÃO MINHA: pôr o pedido como oração curta no fim de "A Sua Cozinha", antes de "Chef do que der", e apoiar em 1 Coríntios 2:2 (ARA, conferido em 11/12 em bible.com). Se preferir sem o versículo, tire a frase de Paulo. A HISTÓRIA DA MUDANÇA DE CASA, que estava guardada, entrou na Quinta ("Um Endereço Só") e na ficha extra "Mudança"; o tema essencialismo e minimalismo continua guardado. LISTAS: entraram Mateus 7:3, Mateus 18:3, Habacuque 2:2, Hebreus 11:8, 1 Coríntios 2:2 e Byung-Chul Han; "Sim, Chef!" agora cita a Terça. "Sobre o Autor" não prometia memória da IAí Chef nesta versão; o item 34 ficou só na Introdução.
 -->
 
 # Conclusão
@@ -181,6 +182,12 @@ Se eu tivesse que caber tudo isso no bolso do avental, seria o mantra de três f
 
 Elas dizem de dentro o que as pedras dizem de fora: a constância é o caminho; o papel é a volta. E um coração ensinável não é um coração que sabe. É um coração que aceita o "de novo". Leia uma frase por dia, se quiser. Ou as três de uma vez, numa quarta-feira, antes de acender o fogo.
 
+Antes de tirar o avental, uma oração curta. Este livro usou analogia de ciência, de filosofia e de agilidade, usou framework, metodologia e ferramenta. Não foi para a gente parecer sábio. Se há uma pregação nestas páginas, ela tem de seguir o Cristo crucificado, e não os prazeres da vida física. Paulo, que tinha estudo de sobra, escreveu aos coríntios: *"decidi nada saber entre vós, senão a Jesus Cristo e este crucificado"* (1 Coríntios 2:2).
+
+> *Senhor Jesus, me perdoa se por estas palavras eu levantei um sentimento de soberba.*
+
+Com estas palavras, espero estar tirando a trave do meu olho.
+
 Chef do que der. Chef do que tem. Chef de si mesmo. Era isso que eu queria dizer desde a primeira página.
 
 A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
@@ -191,11 +198,11 @@ A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
 
 Wesley Gomes da Silva, que todo mundo chama de Chef, tem quarenta e dois anos, dois filhos, o Heitor e o Samuel, e uma esposa, a Daiana, que é a crítica mais severa e mais amorosa que um cozinheiro poderia ter. Trabalha com tecnologia há vinte anos e com cozinha há mais ou menos o mesmo tempo, desde que descobriu, em Cotia, que fazer batata de dez jeitos diferentes era mais barato do que sair para jantar.
 
-Aprendeu a cozinhar com a mãe, Dona Valdete, que resolve qualquer geladeira vazia com a frase "vai ser de frango mesmo", e a repetir com o pai, Francisco de Assis, que ensina sem falar. Veio de Barra Bonita para São Carlos, no interior de São Paulo, e hoje mora em Pato Branco, no Paraná. Enquanto este livro era escrito, dividiu a vida entre as duas cidades, e foi em Pato Branco que descobriu que um colchão inflável pode ser a cama mais confortável do mundo.
+Aprendeu a cozinhar com a mãe, Dona Valdete, que resolve qualquer geladeira vazia com a frase "vai ser de frango mesmo", e a repetir com o pai, Francisco de Assis, que ensina sem falar. Nasceu em Jaú, porque Barra Bonita ainda não tinha maternidade, e foi de Barra Bonita que veio para São Carlos, no interior de São Paulo. Hoje mora em Pato Branco, no Paraná. Enquanto este livro era escrito, dividiu a vida entre as duas cidades, e foi em Pato Branco que descobriu que um colchão inflável pode ser a cama mais confortável do mundo.
 
-Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inteligência artificial que não dá respostas: faz as perguntas certas, como a Dona Valdete. Este é o seu primeiro livro. Ele garante que não sairá perfeito e que será servido assim mesmo.
+Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inteligência artificial que não dá respostas: faz as perguntas certas, como a Dona Valdete. Enquanto escrevia, cursou uma pós-graduação em engenharia de inteligência artificial. [CONFIRMAR: o nome do curso e a instituição, se quiser citar.] Este é o seu primeiro livro. Ele garante que não sairá perfeito e que será servido assim mesmo.
 
-[PREENCHER: formação, cidade natal, canal e contato.]
+[PREENCHER: formação, canal e contato.]
 
 ---
 
@@ -227,13 +234,16 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - **Romanos 12:2** (Quarta): não se amoldem ao padrão deste mundo.
 - **Tiago 1:19** e **João 4:14** (Apêndice 1): pronto para ouvir, tardio para falar; a água que tira a sede.
 - **Lucas 10:41-42** e **Filipenses 3:13-14** (Quinta): pouco é necessário; uma coisa faço.
-- **Salmo 141:3** e **Mateus 6:22** (Cuide da Cabeça, ficha extra da Quinta): vigia a porta dos meus lábios; os olhos são a lâmpada do corpo.
+- **Salmo 141:3**, **Mateus 6:22** e **Mateus 7:3** (Cuide da Cabeça, ficha extra da Quinta): vigia a porta dos meus lábios; os olhos são a lâmpada do corpo; o argueiro e a trave.
 - **Colossenses 3:23** e **Eclesiastes 9:7** (Sexta): como para o Senhor; come com alegria o teu pão.
 - **Provérbios 17:1** e **Provérbios 15:1** (Sábado): melhor um bocado seco com tranquilidade; a resposta branda desvia o furor.
 - **Mateus 4:4**, **Levítico 23:32**, **Joel 2:12-13**, **Mateus 5:24**, **Gálatas 5:23**, **Mateus 6:17-18** e **Marcos 16:3-4** (o Jejum, noite de sábado): não só de pão; de uma tarde a outra tarde; rasgai o coração, e não as vestes; primeiro o irmão, depois o altar; domínio próprio; lava o rosto; a pedra já estava removida. Também, em paráfrase: Gênesis 1 (houve tarde e manhã), Isaías 58 (o jejum que agrada a Deus), João 4 (a água que deixa sede de novo) e Atos 13:2-3.
 - **2 Timóteo 2:15** e **Provérbios 3:5** (Domingo): obreiro que não tem de que se envergonhar; confia no Senhor de todo o coração.
+- **Mateus 18:3** (Quero Ser Como Meus Filhos, ficha extra do Domingo): tornar-se como crianças.
 - **1 Coríntios 14:40** e **Mateus 6:34** (Segunda): tudo com decência e ordem; basta a cada dia o seu próprio mal.
+- **Habacuque 2:2** (A Lousa da Família, ficha extra da Segunda): escreve a visão, grava-a sobre tábuas.
 - **Eclesiastes 4:9-10** e **Provérbios 27:17** (Terça): melhor é serem dois do que um; o ferro com o ferro se afia.
+- **Hebreus 11:8** (Mudança, ficha extra da Terça): partiu sem saber aonde ia.
 - **Josué 4:6-7** (Conclusão): que significam estas pedras?
 - **Mateus 21:28-31** (Conclusão): os dois filhos; qual dos dois fez a vontade do pai?
 - **Lucas 15:11-32** (Conclusão): o filho que voltou e o pai que correu.
@@ -243,6 +253,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - **Romanos 12:21** (Conclusão): vence o mal com o bem.
 - **Provérbios 24:16** (Conclusão): sete vezes cairá o justo e se levantará.
 - **Tiago 1:22** (Conclusão): praticantes da palavra, e não somente ouvintes.
+- **1 Coríntios 2:2** (Conclusão): nada saber, senão a Jesus Cristo e este crucificado.
 
 *Versão: Almeida Revista e Atualizada [CONFIRMAR; Mateus 6:34 está em outra redação].*
 
@@ -263,7 +274,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - Quem decide hoje o que vai comer amanhã é livre (Segunda).
 - Sozinho vai rápido. Junto vai longe. (Terça).
 - Dois ouvidos, uma boca (Apêndice 1 e Conclusão).
-- Sim, Chef! (Introdução, Conclusão e Pós-Conclusão): a resposta da brigada, que quer dizer "ouvi e vou fazer".
+- Sim, Chef! (Introdução, Terça, Conclusão e Pós-Conclusão): a resposta da brigada, que quer dizer "ouvi e vou fazer".
 - Comida parada estraga (Quarta, Dona Valdete). [CONFIRMAR: é dela?]
 - O mal vem sozinho; o bem, você busca (Sábado, Segunda e Conclusão).
 - Saiu do caminho? Volta. O caminho é a volta (Conclusão).
@@ -273,6 +284,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - **Epicteto** (Quarta): "Você não é afetado pelas coisas, mas pela opinião que tem sobre elas."
 - **Dieter Rams** (Quinta): "Menos, porém melhor."
 - **Carlos Drummond de Andrade** (Conclusão): o poema "No Meio do Caminho", lembrado sem citação.
+- **Byung-Chul Han** (Domingo): a inatividade como capacidade, e não como falta.
 
 ---
 
@@ -283,6 +295,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - **Steven Pressfield**, *A Guerra da Arte*. A Resistência, com nome (Prólogo).
 - **Rodrigo Bibo**, *O Deus que Destrói Sonhos*. Uma das leituras do tempo em que eu tentei pesar Deus (Prólogo).
 - **Carlos Drummond de Andrade**, *Alguma Poesia*. O livro do poema da pedra no meio do caminho (Conclusão).
+- **Byung-Chul Han**, *Vita contemplativa ou sobre a inatividade*. Os quinze minutos de descanso da lasanha, levados a sério (Domingo).
 - **Greg McKeown**, *Essencialismo: a disciplinada busca por menos*. A metodologia da Dona Valdete, com nome.
 - **Stephen R. Covey**, *Os 7 Hábitos das Pessoas Altamente Eficazes*. De onde vêm os círculos da cebola.
 - **Epicteto**, *Encheirídion* (o *Manual*). O estoico da Quarta, em poucas páginas.

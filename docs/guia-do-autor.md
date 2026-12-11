@@ -272,6 +272,7 @@ Para o projeto evoluir sem a gente se perder, qualquer IA segue [AGENTS.md](../A
 | 08/12/2026 | Processo único para qualquer IA: entrada AGENTS.md, procedimento no LEIA-ME já existente, os mesmos onze critérios, estado explícito, versões preservadas e volta por número do parecer | Autor encontrou processos diferentes ao trocar de IA e pediu padronização | Implementado; scripts conferem registros e integridade, sem substituir revisão editorial |
 | 08/12/2026 | Corrigir a Terça com os 26 apontamentos da rodada 05; usar o relato de São Carlos (terça sem tanta correria, vontade de variar arroz e feijão, cozinha integrada à sala, conversa e vídeos de Tente não rir); retirar falas, tarefas e tempos familiares inventados | Pedido de correção e relato do autor nesta sessão | 24 itens aplicados; 1 e 2 parciais por teste culinário pendente. Origem e primeira entrega da IAí Chef ainda a confirmar; rastreio em VOLTA.md |
 | 08/12/2026 | Pedido final da IAí Chef com modalidades tarefas e parceria; quatro funções, reconhecimento e contrato; sem promessa de lembretes automáticos ou memória entre conversas | Alinhar o exercício da Terça ao pedido que o leitor recebe | Estruturas documentadas; não representa um produto IAí Chef executado ou entregue |
+| 11/12/2026 | Ajustar os textos com base nas revisões: (1) Terça, conferência de 08/12, itens 27 a 39; (2) pontas, com as notas e decisões de 11/12 (os três chapéus, observar as pessoas, a carreira, o tombo, a lousa, a IAí Chef "hoje" e "quando estiver pronta", nascimento em Jaú, a pós em IA, a oração pela soberba, LLM e RAG); (3) os outros dias (Quarta: a genealogia na cebola; Quinta: "Um Endereço Só"; Cuide da Cabeça: os ouvidos, o vírus e a trave; Jejum: como o autor chegou a ele; Domingo: *Vita contemplativa* na Camada 7); (4) três fichas extras novas: "Quero Ser Como Meus Filhos" (05c), "A Lousa da Família" (06c) e "Mudança" (07c), sem pedra própria, com a ponte do dia no fim de cada uma | Pedido do autor em 11/12, 16:17 ("ficou bom ajustar os textos com base nas revisões") | Aplicado no repositório local, sem commit. Marcadores novos na tabela "O que depende do autor depois de 11/12". Quarta e Sexta ainda sem ficha extra |
 | — | Onde estavam e estão o Heitor e o Samuel | Parecer 1, trava 1 | **Em aberto (há [PREENCHER] na Quinta e na Conclusão)** |
 | — | Por que "sorte" e o que fez você continuar (Prólogo); o que você pensou na conversa com a diretora (Quinta) | Ditado de 07/12 | **Em aberto (há [PREENCHER] no Prólogo e na Quinta)** |
 | — | Uma lembrança real do seu pai (o Domingo inteiro é andaime) | Pergunta do autor em 02/12 | **Em aberto** |
@@ -390,3 +391,73 @@ Coisas que o autor disse durante a leitura das pontas e que pertencem a outro di
 | Conclusão | O resumo da semana é atualizado a cada dia revisado. O livro sobre genes entra em "Aceitar o que você é" depois que o autor ler | Conclusão (leitura) |
 | Prólogo | Confirmar o versículo "sobre ciência"; alinhar os números (três anos de anotações, cinco anos na bancada) | Prólogo (leitura) |
 | Domingo, Quinta e Jejum | Ditado "Quero ser como meus filhos" (08/12, 13:20), com o plano aceito pelo autor ("do resto seguir"): cada parte entra quando ele ler o dia dela. Os comentários dos filhos entram no Domingo (a correção que vem de baixo, espelho do pai que ensina sem falar), a alfinetada do jejum entra na ficha do jejum, e o apartamento com a saída do bairro entra na Quinta, no lugar de "O Chef de Dois Endereços" | `revisao/transcricoes-autor/05-ditado-quero-ser-como-meus-filhos.txt` |
+
+### Notas do autor de 11/12/2026: onde cada ponto entra
+
+O autor mandou uma lista de pontos e pediu para verificar onde se enquadram. O texto original está em `revisao/transcricoes-autor/06-notas-do-autor-11-12.txt` (fora do git). Em 11/12, às 16:17, o autor pediu para ajustar os textos, e os pontos foram aplicados (ver "Aplicado em 11/12/2026", no fim desta seção). Os pontos que citam emprego, empresa e política aguardam decisão do autor e não estão descritos aqui.
+
+| Onde entra | Ponto |
+|---|---|
+| Prólogo, seção da Resistência | O livro veio de observar as pessoas ao redor, começando pela autoanálise |
+| Sobre o Autor | Cidade de nascimento e formação recente (resolve o [PREENCHER] e a dúvida da cidade) |
+| Introdução, seção 2 e parágrafo da carreira | A origem do método: o que o autor aprendia no trabalho e testava em casa; a passagem de desenvolvedor a agilista |
+| Segunda | A cena da origem: a rotina da família organizada num quadro, em casa |
+| Quarta, seção 6, e Apêndice 1 | A "cebola" das notas é a que o livro já tem (os Três Círculos): as pessoas ao redor do autor são a camada do meio, a da influência. Correção de 11/12: o revisor tinha proposto usar a cebola na Terça sem ver que ela já é a metodologia da Quarta |
+| Terça, seção 1 | Uma fala real da Daiana sobre o autor agir como uma equipe (ajuda no item 30 da conferência) |
+| Domingo | A genealogia: as conversas com tios, pais e avós |
+| Quinta e ficha nova "Mudança" | Sair do ambiente confortável; os três valores da escola dos filhos. Proposta: "Mudança" como ficha extra da Terça, a última antes da Conclusão |
+| Cuide da Cabeça (Quinta) | Aprender a ouvir (a ficha passaria a olhos, ouvidos e boca); o mal que se espalha pela boca e pelo contato; a trave no olho (Mateus 7:3-5, a conferir na ARA) |
+| Ficha do Jejum (Sábado) | Ansiedade e alimentação |
+| Domingo, "Camada 7: O Descanso", e ritual do Apêndice 5 | A habilidade de esperar e a leitura de *Vita contemplativa ou sobre a inatividade*, de Byung-Chul Han (Vozes, 2023). O capítulo já ensina a esperar os quinze minutos e diz que descanso não é rolar o feed. O Jejum pode fazer eco |
+| Pós-Conclusão | O vocabulário de IA que o autor estudou, explicado sem jargão |
+| Conclusão, fecho | O pedido de perdão pela soberba, como oração |
+
+**Decisões do autor em 11/12/2026**
+
+| Ponto | Decisão | Situação |
+|---|---|---|
+| O tombo da Introdução | O autor disse o que foi (registro na nota interna). O nome da empresa não entra, porque ele não autorizou. | Aplicado em 11/12 na Introdução, com [CONFIRMAR]: a frase expõe a busca de vaga, e a ordem dos fatos (busca em 2026, livro já em andamento) precisa da conferência do autor |
+| Parágrafo sobre o presidente e a escola | Sai o presidente e sai a frase sobre outros povos. Ficam os três valores (hierarquia, disciplina, respeito) e o motivo da escolha da escola. | Aplicado em 11/12 na ficha "Mudança" (07c): só as três palavras, com [CONFIRMAR] para o tipo e o nome da escola |
+| "Pastor, advogado e político" | É o jeito de começar o livro: pastor para expor a crença e o padrão buscado, advogado para defender a causa. A função do político ficou em aberto. | Proposta do revisor: anunciar os três chapéus no começo do Prólogo e, depois, vestir o avental; o político entra para fazer as promessas que o livro cumpre. Aplicado em 11/12 no primeiro parágrafo do Prólogo, com [CONFIRMAR] na função do político |
+| *Vita contemplativa* | O autor quer explorar o livro no texto. | Aplicado em 11/12 no Domingo, "Camada 7: O Descanso": uma frase sobre a tese do livro e um [PREENCHER] para as ideias que o autor marcou |
+| Ordem dos apêndices | As sete fichas do dia ficam onde estão. Fichas extras: Cuide da Cabeça (Quinta), Jejum (Sábado) e, proposta, Mudança (Terça). | Aprovado ("ficou bom"); "Mudança" escrita em 11/12 |
+| Fichas extras para os dias que não têm | O autor quer uma ficha técnica extra para o que falta. Proposta do revisor, só com material que o autor já contou: Quarta, "De Onde Eu Vim" (a genealogia); Sexta, "Cuide do Corpo" (a escada); Domingo, "Quero Ser Como Meus Filhos"; Segunda, "A Lousa da Família" (a origem do método, na pandemia); Terça, "Mudança". Alternativa para a Sexta: dinheiro. Fichas extras não têm pedra. | Aprovado ("ficou bom"). Escritas em 11/12: Domingo, Segunda e Terça. Quarta e Sexta esperam o relato do autor |
+
+**Aplicado em 11/12/2026**
+
+| Arquivo | O que mudou |
+|---|---|
+| `07-terca-hamburguer.md` e `07b` | Conferência, itens 27 a 39 (ver `revisao/rodada-05-terca/VOLTA.md`): abertura consertada, a fala da Daiana, "Sim, Chef!" no alinhamento, os dois usos do Quadro da Brigada, a moldura comercial fora, os três cuidados antes do fogo, epígrafe na ficha, pontes para "O Caminho" |
+| `07c-apendice-mudanca.md` (novo) | Ficha extra da Terça: a migração (levar, deixar, refazer), a Lista de Três Colunas, a retrospectiva de um mês; os três valores; a ponte da Terça no fim |
+| `05c-apendice-quero-ser-como-meus-filhos.md` (novo) | Ficha extra do Domingo: a correção que vem de baixo, o Caderno Filhorístico, a pergunta do domingo; a ponte do Domingo no fim |
+| `06c-apendice-lousa-da-familia.md` (novo) | Ficha extra da Segunda: o discovery, a Lousa da Família, a rodada em pé; a ponte da Segunda no fim |
+| `05b` e `06b` | Ponte curta para a ficha extra |
+| `00-prologo-e-introducao.md` | Os três chapéus; observar as pessoas; agile master e alta gestão; o tombo; a lousa na seção 2; a IAí Chef em "hoje" e "quando estiver pronta"; tabela e parágrafo das fichas extras |
+| `01-quarta-tutu.md` | A genealogia na seção 6 (a cebola) |
+| `02-quinta-bauru.md` | "A Situação Agora: Um Endereço Só", com a casa, o apartamento e os quatro pratos |
+| `02c-apendice-cuide-da-cabeca.md` | Os ouvidos como terceira porta, o vírus, Mateus 7:3 |
+| `04c-apendice-jejum.md` | Como o autor chegou ao jejum (as falas dos filhos, a ansiedade e a alimentação), sem promessa de saúde |
+| `05-domingo-lasanha.md` | *Vita contemplativa* na Camada 7 |
+| `08-conclusao-e-finais.md` | A oração pela soberba no fim de "A Sua Cozinha"; Jaú e a pós em "Sobre o Autor"; listas |
+| `08c-pos-conclusao-iai-chef.md` | LLM e RAG no vocabulário |
+| `00-cardapio.md`, `README.md`, `docs/formato-e-estrutura.md`, `docs/instrucoes-do-projeto-colar.txt`, `revisao/montar-pacote.py` | As três fichas novas na estrutura, na regra de nomes e nos pacotes |
+
+**O que depende do autor depois de 11/12**
+
+| Onde | O que falta |
+|---|---|
+| Prólogo | [CONFIRMAR] a função do político nos três chapéus |
+| Introdução | [CONFIRMAR] a frase do tombo: publicar ou não a busca de vaga, e a ordem dos fatos |
+| Terça, seção 1 | [CONFIRMAR] se a fala da Daiana é elogio, aviso ou os dois |
+| Terça, seção 5 | [PREENCHER] uma vez em que vocês cozinharam dividindo as tarefas (item 30 da conferência) |
+| Terça, receita | Teste de cozinha (itens 1, 2 e 35) |
+| Mudança (07c) | [PREENCHER] o motivo da mudança na sua frase e como os quatro decidiram; [CONFIRMAR] a escola |
+| Quero Ser Como Meus Filhos (05c) | [PREENCHER] a verdade e a resposta à fala do autoboicote; uma das piadas; decidir se a frase sobre a pressão de demissão fica |
+| A Lousa da Família (06c) | [PREENCHER] o que estava na primeira lousa e o que deu errado |
+| Quinta | [CONFIRMAR] "escritório" na casa de São Carlos; [PREENCHER] com quem estavam os meninos |
+| Domingo, Camada 7 | [PREENCHER] as ideias que você marcou em *Vita contemplativa* |
+| Sobre o Autor | [CONFIRMAR] o nome do curso de pós |
+| Cuide da Cabeça | Tiago 1:19 está em paráfrase; conferir na ARA se quiser citar. A frase da máscara e da bolha ficou de fora |
+| Sexta (Apêndice 3), Sábado e Segunda | Ainda falam no presente dos dois endereços; ajuste na leitura de cada dia |
+| Quarta e Sexta | Fichas extras "De Onde Eu Vim" e "Cuide do Corpo": esperam o seu relato |
+| Projeto no claude.ai | Colar de novo `docs/instrucoes-do-projeto-colar.txt` (mudou o item 6: agora são cinco fichas extras) |

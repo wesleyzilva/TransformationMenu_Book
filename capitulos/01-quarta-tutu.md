@@ -12,6 +12,7 @@ RECONSTRUÇÃO de 15/11/2026, aplicando o parecer-de-leitura.md e o publico-alvo
 8. Apêndice 1 (IAágua) mantido, com o nome decodificado no subtítulo e a seção do app reescrita para não assumir o app. "IAí Chef" grafado "IAí Chef" (decisão reversível; ver guia-do-autor, seção 11).
 Notas anteriores que continuam valendo: português unificado; "bacon" virou "linguiça" na receita; a piada sobre a esposa foi trocada; Tiago 1:19 e João 4:14 na Almeida Revista e Atualizada.
 PREPARO PARA A RODADA 06 (06/12/2026): a seção 9 ganhou o parágrafo que nomeia a metodologia (os Três Círculos da seção 6) e a ferramenta (o Cardápio da Coragem, da própria seção 9), e leva a pedra do caminho do Apêndice 1 ("Bebe água. Começa com o que tem."). A pedra tem raiz na seção 4 ("Cozinhar com o Que Tem") e se explica no apêndice. O fecho aponta para o apêndice.
+AJUSTE DE 11/12/2026 (notas do autor de 11/12): a seção 6 ganhou um parágrafo com a genealogia. VEM DO AUTOR: a busca da genealogia em aplicativos, as conversas com tios, pais e avós, as anotações, a história deles "periférica" à dele, "olhando como metáfora da cebola", e a lista avós, pais, irmão, amigos, vizinhos, relações do trabalho. SUGESTÃO MINHA: "fui descascando de fora para dentro". PREENCHER opcional com uma descoberta dessas conversas.
 -->
 
 # Capítulo 1
@@ -150,6 +151,8 @@ O que você não controla, mas pode dar um "empurrãozinho": o humor da casa, o 
 O que está fora do seu alcance: a economia, o clima, o trânsito, a decisão da chefia, os grandes acontecimentos. Aqui o segredo é a **aceitação inteligente.** Você se adapta e reage com sabedoria, mas não altera pela própria força. A chave é não deixar o que você não controla roubar o seu sabor.
 
 Imagine-se no centro da cebola. Quanto mais perto do miolo, mais controle. Quanto mais para fora, mais você é influenciado. **Seu trabalho é gastar a energia no miolo e na camada do meio, e aceitar a casca.** A maior parte das pessoas faz o contrário: passa o dia brigando com a casca e esquece o miolo.
+
+A minha cebola eu fui descascando de fora para dentro. Comecei procurando a genealogia da família num aplicativo, e a busca me fez conversar com tios, pais e avós, anotando o que importava na história de cada um. A história deles ficava em volta da minha, como as camadas em volta do miolo. Depois vieram as outras camadas: meu irmão, meus amigos, meus vizinhos, as pessoas do trabalho. [PREENCHER, se quiser: uma coisa que você descobriu nessas conversas.]
 
 ---
 

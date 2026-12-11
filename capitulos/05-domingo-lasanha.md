@@ -17,6 +17,7 @@ REESTRUTURAÇÃO de 02/12/2026: o Apêndice 5 e a ponte saíram deste arquivo e 
 MANTRA (06/12/2026): a nota em itálico depois das três frases citava o "Mantra Final", que deixou de ser seção e entrou no fim da Conclusão ("A Sua Cozinha"). Ela virou uma linha para o leitor: "Guarde as três. Elas voltam na última página do livro."
 RECONSTRUÇÃO de 15/11/2026: corrigida a frase do sétimo dia (o sétimo dia bíblico é o sábado); a seção do app virou "no caderno ou com a IAí Chef", sem badge.
 PREPARO PARA A RODADA 03 (06/12/2026): o parágrafo de método antes de "Sua Vez de Cozinhar" nomeia o Bom Obreiro (metodologia) e a Regra do De Novo (ferramenta). O Caderno de Camadas passa a usar os nomes dos movimentos (aprender, praticar, oferecer, receber correção), na ordem das camadas. A pedra "De novo, só que melhor." vem da pergunta de abertura, em "Duas Palavras" (linha 51). O fecho aponta para o Apêndice 5.
+AJUSTE DE 11/12/2026: a Camada 7 ganhou um parágrafo sobre *Vita contemplativa ou sobre a inatividade*, de Byung-Chul Han (Vozes, 2023), que o autor quer explorar ("Vita contemplativa" e "hability of waiting" nas notas de 11/12, lido como a habilidade de esperar). A frase sobre o livro resume a apresentação da editora (a inatividade vista como falta, quando é uma capacidade); não é citação. PREENCHER com as ideias que você marcou na leitura: eu não li as suas marcações e não escolhi por você. O livro entrou na Lista de Livros e em "Pensadores citados".
 -->
 
 # Capítulo 5
@@ -197,6 +198,8 @@ Até Deus, que não tinha lasanha para cortar, descansou no sétimo dia. A gente
 É no descanso que a alma silencia e os ouvidos afinam. Só então você ouve o que a repetição ensinou durante a semana, e que o barulho da pressa não deixava ouvir.
 
 Um aviso, porque o século mudou: descanso não é rolar o feed. Rolar o feed é abrir a porta do forno a cada cinco minutos com o dedão. A cabeça não descansa, só troca de barulho. Descanso é pano por cima, mãos livres e ninguém pedindo nada de você.
+
+Tem um filósofo que escreveu um livro inteiro sobre esses quinze minutos, sem nunca ter visto a minha lasanha. Byung-Chul Han, em *Vita contemplativa ou sobre a inatividade*, diz que a gente passou a tratar o não fazer como defeito, um buraco na agenda, quando ele é uma capacidade, e que nós estamos perdendo. [PREENCHER: o que você marcou no livro, com as suas palavras. Duas ou três ideias bastam.] Na cozinha, o nome dessa capacidade é saber esperar.
 
 *(Quinze minutos. Aqui o capítulo faz uma pausa. Eu espero com você.)*
 
