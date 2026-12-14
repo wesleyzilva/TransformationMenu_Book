@@ -250,7 +250,8 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 │   └── mapa-agil-e-humanidade.md   A tese: ágil, equipe, humanidade e a pessoa, dia a dia
 ├── roadmap/
 │   ├── README.md                   Resumo do roadmap: travas, datas de 2027, fontes de dinheiro, próximos passos
-│   └── painelRoadmap.html          Painel em abas: agenda, editais, projeto de IA, OKRs, fases, orçamento (abrir no navegador)
+│   ├── painelRoadmap.html          Painel em abas: agenda, editais, projeto de IA, OKRs, fases, orçamento
+│   └── publicar.sh                 Publica o painel no GitHub Pages (ramo gh-pages, só o painel)
 ├── audiobook/
 │   └── 01-quarta-tutu-roteiro.md   Roteiro de gravação da Quarta (takes numerados, folha de notas)
 ├── revisao/                        Revisão cruzada, um dia por vez

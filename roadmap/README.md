@@ -2,7 +2,7 @@
 
 Atualizado em 14/12/2026 · versão 1 · documento vivo
 
-O painel completo está em [`painelRoadmap.html`](painelRoadmap.html): baixe o arquivo e abra no navegador. Este LEIA-ME é o resumo.
+O painel completo está em [`painelRoadmap.html`](painelRoadmap.html) e, como página, em <https://wesleyzilva.github.io/TransformationMenu_Book/>. Este LEIA-ME é o resumo.
 
 ## Para que serve
 
@@ -78,6 +78,14 @@ Resolver antes de escolher edital.
 6. Decidir até 15/02 se vai à Smart City Expo Curitiba.
 7. Conversar no Sesc e no Departamento de Cultura de Pato Branco em fevereiro.
 8. Marcar o piloto gratuito.
+
+## Página publicada (GitHub Pages)
+
+- **Endereço:** <https://wesleyzilva.github.io/TransformationMenu_Book/>
+- **O que vai ao ar:** só o painel. O ramo `gh-pages` guarda uma cópia de `painelRoadmap.html` com o nome `index.html`. O manuscrito não entra na página.
+- **Quem vê:** qualquer pessoa com o endereço. A página pede aos buscadores para não ser indexada.
+- **Para atualizar** depois de mudar o painel: `sh roadmap/publicar.sh`, na raiz do repositório, com o `main` já enviado.
+- **Se a página não abrir:** no GitHub, em Settings, Pages, escolher "Deploy from a branch", ramo `gh-pages`, pasta `/ (root)`, e salvar.
 
 ## Como atualizar
 
