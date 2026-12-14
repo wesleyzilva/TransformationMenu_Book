@@ -12,7 +12,7 @@
 
 **Para trabalhar com qualquer IA:** comece por [AGENTS.md](AGENTS.md), siga o [processo único](revisao/LEIA-ME.md) e retome o [estado atual](revisao/ESTADO.json). Para colar em outra ferramenta, use [INICIAR-AQUI.txt](revisao/INICIAR-AQUI.txt).
 
-> Este repositório guarda o manuscrito de *Menu da Transformação*. Os capítulos e apêndices ficam em [`capitulos/`](capitulos/), em ordem de leitura; os roteiros de gravação do audiobook, em [`audiobook/`](audiobook/); os pareceres e guias de trabalho, em [`docs/`](docs/); a revisão cruzada, dia a dia, em [`revisao/`](revisao/). O rascunho original, intocado, está em [`manuscrito/rascunho-original.md`](manuscrito/rascunho-original.md).
+> Este repositório guarda o manuscrito de *Menu da Transformação*. Os capítulos e apêndices ficam em [`capitulos/`](capitulos/), em ordem de leitura; os roteiros de gravação do audiobook, em [`audiobook/`](audiobook/); os pareceres e guias de trabalho, em [`docs/`](docs/); a revisão cruzada, dia a dia, em [`revisao/`](revisao/); o roadmap de eventos, editais e do projeto de oficina de IA, em [`roadmap/`](roadmap/). O rascunho original, intocado, está em [`manuscrito/rascunho-original.md`](manuscrito/rascunho-original.md).
 
 ---
 
@@ -248,6 +248,9 @@ Estimativas feitas a partir da contagem real de palavras (detalhes em [`docs/for
 │   ├── publico-alvo.md             Os focos de leitor, sub-segmentos, personas, canais
 │   ├── guia-do-autor.md            Ofício, revisão, estilo, direitos, publicação e o registro de decisões
 │   └── mapa-agil-e-humanidade.md   A tese: ágil, equipe, humanidade e a pessoa, dia a dia
+├── roadmap/
+│   ├── README.md                   Resumo do roadmap: travas, datas de 2027, fontes de dinheiro, próximos passos
+│   └── painelRoadmap.html          Painel em abas: agenda, editais, projeto de IA, OKRs, fases, orçamento (abrir no navegador)
 ├── audiobook/
 │   └── 01-quarta-tutu-roteiro.md   Roteiro de gravação da Quarta (takes numerados, folha de notas)
 ├── revisao/                        Revisão cruzada, um dia por vez

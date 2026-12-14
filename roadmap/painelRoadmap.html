@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu da Transformação: Painel do Roadmap</title>
+<style>
+:root{
+  --p:#9A3F1B;--plt:#FBEFE7;--pdk:#5E230C;
+  --info:#086AB1;--infolt:#ECF1F6;
+  --g:#168A62;--glt:#E8F6F0;
+  --a:#C85C00;--alt:#FFF3E0;
+  --r:#CE3849;--rlt:#FBEEEF;
+  --ln:#E6EAEE;--bg:#F7F5F2;--pn:#fff;
+  --tx:#212121;--mu:#646769;--rd:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:"Segoe UI",system-ui,sans-serif}
+body{background:var(--bg);color:var(--tx);line-height:1.5}
+a{color:var(--info)}
+header{background:linear-gradient(120deg,var(--p),var(--pdk));padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+header h1{color:#fff;font-size:17px;font-weight:700}
+header .meta{color:rgba(255,255,255,.8);font-size:11px;margin-top:2px}
+.badge{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:7px 13px;color:#fff;text-align:right}
+.badge .bl{font-size:10px;opacity:.75;text-transform:uppercase;letter-spacing:.5px}
+.badge .bv{font-size:13px;font-weight:700}
+.toolbar{display:flex;gap:8px;padding:10px 20px;background:var(--pn);border-bottom:1px solid var(--ln);flex-wrap:wrap;align-items:center}
+.toolbar button{background:var(--p);border:1px solid var(--p);border-radius:6px;padding:6px 14px;font-size:12px;cursor:pointer;color:#fff}
+.toolbar span{font-size:11px;color:var(--mu)}
+.tabbar{display:flex;padding:0 20px;background:var(--pn);border-bottom:1px solid var(--ln);overflow-x:auto;white-space:nowrap}
+.tabbtn{background:transparent;border:none;border-bottom:3px solid transparent;padding:11px 14px;margin-bottom:-1px;font-size:13px;font-weight:600;color:var(--mu);cursor:pointer;flex-shrink:0}
+.tabbtn.active{color:var(--p);border-color:var(--p)}
+.tabpanel{display:none}
+.tabpanel.active{display:block}
+main{padding:20px 20px 50px;max-width:1100px;margin:0 auto}
+.st{font-size:12px;font-weight:700;color:var(--mu);text-transform:uppercase;letter-spacing:.5px;margin:6px 0 14px;padding-bottom:4px;border-bottom:1px solid var(--ln)}
+.og{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+.oc{background:var(--pn);border:1px solid var(--ln);border-radius:var(--rd);padding:14px}
+.ophase{font-size:10px;font-weight:700;padding:2px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:.4px;display:inline-block;margin-bottom:8px}
+.oo{font-size:13px;font-weight:700;margin-bottom:10px;padding-left:8px;border-left:3px solid var(--p)}
+.kr{display:flex;align-items:flex-start;gap:7px;margin-bottom:6px;font-size:12px}
+.kd{width:6px;height:6px;border-radius:50%;flex-shrink:0;margin-top:6px;background:var(--p)}
+.pb{background:var(--plt);color:var(--pdk)}
+.pg{background:var(--glt);color:var(--g)}
+.pa{background:var(--alt);color:var(--a)}
+.pr{background:var(--rlt);color:var(--r)}
+.pi{background:var(--infolt);color:var(--info)}
+.nb{padding:10px 14px;font-size:12px;margin-bottom:14px;border-left:4px solid}
+.nb.np{background:var(--plt);border-color:var(--p);color:var(--pdk)}
+.nb.ng{background:var(--glt);border-color:var(--g);color:#0e4a3a}
+.nb.na{background:var(--alt);border-color:var(--a);color:#6b3400}
+.nb.nr{background:var(--rlt);border-color:var(--r);color:#7a1f2a}
+table{width:100%;border-collapse:collapse;background:var(--pn);border-radius:var(--rd);overflow:hidden;font-size:13px;border:1px solid var(--ln);margin-bottom:24px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--ln);vertical-align:top}
+th{background:var(--bg);color:var(--mu);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.4px}
+tr:last-child td{border-bottom:none}
+tr.anchor td{background:var(--plt)}
+.nsgrid{display:grid;grid-template-columns:1fr;gap:0;margin-bottom:22px;border:1px solid var(--ln);border-radius:var(--rd);overflow:hidden}
+.nsrow{display:grid;grid-template-columns:3fr 1.2fr 1fr;gap:0;border-bottom:1px solid var(--ln);background:var(--pn)}
+.nsrow:last-child{border-bottom:none}
+.nsrow:nth-child(even){background:var(--bg)}
+.nscell{padding:9px 12px;font-size:12px}
+.nscell.head{font-size:11px;font-weight:700;color:var(--mu);text-transform:uppercase;letter-spacing:.4px}
+.nstag{font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;display:inline-block}
+.wrap{overflow-x:auto;margin-bottom:24px}
+.wrap table{margin-bottom:0}
+.events{min-width:1060px}
+.events td:first-child{white-space:nowrap;font-weight:700}
+.events td:nth-child(2){min-width:160px}
+.events td:nth-child(5){min-width:230px}
+.events td:nth-child(7){min-width:200px}
+.wide{min-width:1000px}
+.wide td:first-child{font-weight:700;min-width:140px}
+.status-chip{font-size:10px;font-weight:700;padding:3px 8px;border-radius:20px;display:inline-block;white-space:nowrap}
+.status-critical{background:var(--rlt);color:var(--r)}
+.status-attention{background:#FFF7D6;color:#805D00}
+.status-ok{background:var(--glt);color:var(--g)}
+.status-next{background:var(--infolt);color:var(--info)}
+.status-legend{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 14px}
+.status-legend span{font-size:11px}
+.notes{font-size:11px;color:var(--mu);margin-top:-12px;margin-bottom:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}
+.card{background:var(--pn);border:1px solid var(--ln);border-radius:var(--rd);padding:14px;font-size:12px}
+.card h3{font-size:13px;margin-bottom:6px}
+.card p{color:var(--mu);margin-top:4px}
+.card ul{padding-left:17px;margin-top:6px;color:var(--mu)}
+.card.lock{border-top:4px solid var(--r)}
+.card.go{border-top:4px solid var(--p)}
+.budget-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.budget-card{background:var(--pn);border:1px solid var(--ln);border-top:4px solid var(--p);border-radius:var(--rd);padding:16px}
+.budget-card h3{font-size:11px;color:var(--mu);text-transform:uppercase;letter-spacing:.4px}
+.budget-amount{font-size:22px;font-weight:700;color:var(--pdk);margin:5px 0}
+.budget-card p{font-size:11px;color:var(--mu)}
+.callout{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.budget-note{background:var(--plt);border:1px solid #EBD5C3;border-radius:var(--rd);padding:14px;font-size:12px;color:var(--pdk)}
+.timeline td:first-child{white-space:nowrap;font-weight:700}
+.src{font-size:12px;color:var(--mu);columns:2;column-gap:28px;padding-left:18px;margin-bottom:24px}
+.src li{margin-bottom:4px;break-inside:avoid}
+footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:1px solid var(--ln);margin-top:20px}
+@media(max-width:860px){header{flex-direction:column;align-items:flex-start}.badge{text-align:left}.og,.grid3,.budget-summary,.callout{grid-template-columns:1fr}.src{columns:1}.nsrow{grid-template-columns:1fr}.nsrow.head{display:none}}
+@media print{.toolbar,.tabbar{display:none}.tabpanel{display:block!important}body{background:#fff}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{overflow:visible}.events,.wide{min-width:0}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Menu da Transformação: Painel do Roadmap</h1>
+    <div class="meta">Autor: Wesley Gomes da Silva &nbsp;&bull;&nbsp; Lançamento: 08/08/2027 (Dia dos Pais) &nbsp;&bull;&nbsp; Atualizado em 14/12/2026</div>
+  </div>
+  <div class="badge">
+    <div class="bl">Fase atual</div>
+    <div class="bv">Fase 0 do plano: fechar o livro (G1 em 05/02/2027)</div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <button onclick="window.print()">Imprimir / Salvar em PDF</button>
+  <span>Este painel cuida de três perguntas: onde aparecer, quem pode pagar a tiragem e como o livro vira oficina de IA. O dia a dia do lançamento continua no plano de lançamento.</span>
+</div>
+
+<div class="tabbar">
+  <button class="tabbtn active" onclick="showT('eventos',this)">Agenda e eventos</button>
+  <button class="tabbtn" onclick="showT('editais',this)">Editais e financiamento</button>
+  <button class="tabbtn" onclick="showT('projeto',this)">Projeto IA com o livro</button>
+  <button class="tabbtn" onclick="showT('okrs',this)">OKRs</button>
+  <button class="tabbtn" onclick="showT('fases',this)">Fases</button>
+  <button class="tabbtn" onclick="showT('orcamento',this)">Orçamento</button>
+  <button class="tabbtn" onclick="showT('passos',this)">Próximos passos</button>
+</div>
+
+<main>
+
+<!-- ABA 1: AGENDA E EVENTOS -->
+<div id="tab-eventos" class="tabpanel active">
+  <div class="nb na"><strong>Leia antes:</strong> o que está marcado como "a confirmar" é estimativa pela edição de 2026, porque a data de 2027 ainda não foi anunciada. Confira no site oficial antes de comprar passagem ou reservar hotel. Nenhum custo foi cotado: a coluna diz o que cotar.</div>
+  <div class="status-legend">
+    <span><span class="status-chip status-critical">CRÍTICO</span> data ou prazo que decide o resto</span>
+    <span><span class="status-chip status-attention">A CONFIRMAR</span> data de 2027 não anunciada</span>
+    <span><span class="status-chip status-ok">CONFIRMADO</span> data anunciada</span>
+    <span><span class="status-chip status-next">ACOMPANHAR</span> sem ação agora</span>
+  </div>
+  <div class="st">Agenda de 2027</div>
+  <div class="wrap">
+  <table class="events">
+    <tr><th>Data</th><th>Evento e cidade</th><th>Site ou fonte</th><th>Situação</th><th>Para que serve</th><th>O que cotar</th><th>Próxima ação</th></tr>
+    <tr>
+      <td>17 a 19/03</td>
+      <td>Smart City Expo Curitiba<br>Arena da Baixada, Curitiba</td>
+      <td><a href="https://www.smartcityexpocuritiba.com/" target="_blank" rel="noopener noreferrer">Site do evento</a></td>
+      <td><span class="status-chip status-ok">CONFIRMADO</span></td>
+      <td>Prefeitos, secretários e empresas de tecnologia no mesmo lugar. É a melhor porta do ano para o projeto de IA em prefeituras.</td>
+      <td>Ingresso, ida e volta de Pato Branco, 2 diárias</td>
+      <td>Decidir até 15/02. Ir como visitante, com a página do projeto impressa. Meta: 10 contatos de prefeituras do Sudoeste.</td>
+    </tr>
+    <tr>
+      <td>Abril<br>(a confirmar)</td>
+      <td>FLAP, festa literária promovida pela OAB Paraná<br>Museu Oscar Niemeyer, Curitiba</td>
+      <td><a href="https://www.parana.pr.gov.br/aen/Noticia/Estado-leva-cultura-e-turismo-primeira-edicao-da-Festa-Literaria-do-Parana" target="_blank" rel="noopener noreferrer">Agência Estadual de Notícias</a></td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>A 1ª edição foi em 25 e 26/04/2026, com mais de vinte autores e dezenas de editoras. Serve para ver como um autor independente do interior entra numa feira da capital.</td>
+      <td>Viagem a Curitiba</td>
+      <td>Acompanhar o anúncio da 2ª edição.</td>
+    </tr>
+    <tr>
+      <td>4 a 7/05</td>
+      <td>Bett Brasil<br>Expo Center Norte, São Paulo</td>
+      <td><a href="https://brasil.bettshow.com/" target="_blank" rel="noopener noreferrer">Site do evento</a></td>
+      <td><span class="status-chip status-ok">CONFIRMADO</span></td>
+      <td>Feira de educação e tecnologia, com redes de ensino e secretarias de educação. Só interessa se a oficina for para professores.</td>
+      <td>Viagem a São Paulo, 2 diárias. Em 2026 a entrada de visitante foi gratuita.</td>
+      <td>Opcional. Decidir depois do piloto.</td>
+    </tr>
+    <tr>
+      <td>Maio<br>(a confirmar)</td>
+      <td>Marcha a Brasília em Defesa dos Municípios (CNM)<br>Brasília</td>
+      <td><a href="https://www.cnm.org.br/" target="_blank" rel="noopener noreferrer">CNM</a></td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Em 2026 foi de 18 a 21/05, com milhares de gestores municipais. Grande e caro demais para a primeira viagem.</td>
+      <td>Nada agora</td>
+      <td>Não ir em 2027. Começar pelas associações de municípios do Paraná.</td>
+    </tr>
+    <tr>
+      <td>Julho<br>(a confirmar)</td>
+      <td>Flip<br>Paraty (RJ)</td>
+      <td><a href="https://www.flip.org.br/" target="_blank" rel="noopener noreferrer">Site da Flip</a></td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Em 2026 foi de 22 a 26/07 e o Paraná teve a Casa Paraná, montada por edital da Secretaria da Cultura (Paraná Literário). Se o edital voltar, é a via de entrada.</td>
+      <td>Nada agora</td>
+      <td>Acompanhar a consulta pública do edital. Em 2026 ela saiu em abril.</td>
+    </tr>
+    <tr>
+      <td>Agosto<br>(a confirmar)</td>
+      <td>Congresso Paranaense de Cidades Digitais e Inteligentes<br>São José dos Pinhais</td>
+      <td><a href="https://www.bemparana.com.br/noticias/parana/11o-congresso-paranaense-reune-mais-de-100-prefeituras-do-estado/" target="_blank" rel="noopener noreferrer">Bem Paraná</a></td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Em 2026 foi em 5 e 6/08, com mais de 100 prefeituras do estado e inteligência artificial entre os temas. Se repetir a data, cai na semana do lançamento.</td>
+      <td>Viagem a Curitiba, 1 diária</td>
+      <td>Perguntar à Rede Cidade Digital como se propõe palestra ou apresentação de caso. Ir só se não colidir com 08/08.</td>
+    </tr>
+    <tr class="anchor">
+      <td>08/08</td>
+      <td>Lançamento do livro<br>Dia dos Pais</td>
+      <td>Plano de lançamento</td>
+      <td><span class="status-chip status-critical">CRÍTICO</span></td>
+      <td>Data-âncora. Tudo neste painel se organiza em volta dela.</td>
+      <td>Ver a aba Orçamento</td>
+      <td>Nenhuma pré-venda antes do G4 (31/05), como manda o plano.</td>
+    </tr>
+    <tr>
+      <td>Agosto<br>(a confirmar)</td>
+      <td>Semana Literária Sesc Paraná e Feira do Livro<br>27 cidades em 2026, Pato Branco entre elas</td>
+      <td><a href="https://www.sescpr.com.br/" target="_blank" rel="noopener noreferrer">Sesc Paraná</a></td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td><strong>Prioridade.</strong> Em 2026 foi de 12 a 16/08. Se repetir, cai dias depois do lançamento: é o lançamento presencial em casa.</td>
+      <td>Exemplares impressos para a feira</td>
+      <td>Em fevereiro, ir à unidade do Sesc em Pato Branco e perguntar como um autor da cidade entra na programação e na feira.</td>
+    </tr>
+    <tr>
+      <td>3 a 12/09</td>
+      <td>Bienal do Livro Rio<br>Riocentro, Rio de Janeiro</td>
+      <td><a href="https://www.bienaldolivro.com.br/" target="_blank" rel="noopener noreferrer">Site da Bienal</a></td>
+      <td><span class="status-chip status-ok">CONFIRMADO</span></td>
+      <td>A maior vitrine de leitores do ano. Na pesquisa, a área de expositores já aparecia esgotada: a via é ir como visitante ou em estande coletivo de independentes, se houver.</td>
+      <td>Passagem, 2 a 3 diárias, exemplares</td>
+      <td>Decidir até junho, com os números da pré-venda na mão.</td>
+    </tr>
+    <tr>
+      <td>Novembro<br>(a confirmar)</td>
+      <td>Expo Cristã<br>São Paulo ou Rio de Janeiro</td>
+      <td><a href="https://www.sympla.com.br/produtor/expocrista" target="_blank" rel="noopener noreferrer">Página da organização</a></td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Em 2026 foi em São Paulo, de 12 a 15/11, com espaço de literatura. A organização informa edições alternadas entre as duas cidades.</td>
+      <td>Viagem</td>
+      <td>Só faz sentido com o livro impresso e um parceiro de estande.</td>
+    </tr>
+    <tr>
+      <td>Dezembro<br>(a confirmar)</td>
+      <td>Flibi, festa literária da Biblioteca Pública do Paraná<br>Curitiba</td>
+      <td><a href="https://www.parana.pr.gov.br/aen/Noticia/Programacao-gratuita-Biblioteca-Publica-do-Parana-promove-9a-Flibi-de-7-12-de-dezembro" target="_blank" rel="noopener noreferrer">Agência Estadual de Notícias</a></td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Em 2026 foi de 7 a 12/12. Vitrine da literatura feita no Paraná.</td>
+      <td>Nada agora</td>
+      <td>Acompanhar os editais da Biblioteca Pública.</td>
+    </tr>
+    <tr>
+      <td>Sem data</td>
+      <td>Inventum<br>Pato Branco</td>
+      <td><a href="https://patobranco.pr.gov.br/" target="_blank" rel="noopener noreferrer">Prefeitura de Pato Branco</a></td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Feira de ciência e tecnologia da cidade. Em 2026 a prefeitura contratou atrações por inexigibilidade. É o lugar natural para a palestra de IA em casa.</td>
+      <td>Nada</td>
+      <td>Perguntar à organização o calendário de 2027 e como propor atividade.</td>
+    </tr>
+  </table>
+  </div>
+  <p class="notes">Ficaram de fora: Bienal do Livro do Ceará (2 a 11/04/2027), pela distância; FEFICC, em São Paulo, porque é feira de ficção e o livro não é; Feira do Livro da Editora UFPR (4 a 7/08 em 2026), que vale acompanhar se você estiver em Curitiba.</p>
+
+  <div class="st">Fontes para monitorar</div>
+  <div class="grid3">
+    <div class="card"><strong>Secretaria da Cultura do Paraná</strong><p>PNAB e Profice. É onde saem os editais estaduais. <a href="https://www.cultura.pr.gov.br/pnab" target="_blank" rel="noopener noreferrer">cultura.pr.gov.br/pnab</a></p></div>
+    <div class="card"><strong>SIC.Cultura</strong><p>Sistema de inscrição dos editais do Paraná. Pede cadastro de agente cultural antes de qualquer projeto.</p></div>
+    <div class="card"><strong>Sesc Paraná, unidade Pato Branco</strong><p>Semana Literária, programação cultural e educação. A conversa é presencial.</p></div>
+    <div class="card"><strong>Prefeitura de Pato Branco</strong><p>Editais municipais de cultura e a organização do Inventum. <a href="https://patobranco.pr.gov.br/" target="_blank" rel="noopener noreferrer">patobranco.pr.gov.br</a></p></div>
+    <div class="card"><strong>AMSOP e AMP</strong><p>Associações de municípios do Sudoeste e do Paraná. Agenda de encontros de prefeitos e secretários.</p></div>
+    <div class="card"><strong>Rede Cidade Digital</strong><p>Organiza o Congresso Paranaense de Cidades Digitais e encontros regionais.</p></div>
+    <div class="card"><strong>Biblioteca Pública do Paraná</strong><p>Flibi, editais de publicação e a presença do Paraná em feiras nacionais.</p></div>
+    <div class="card"><strong>CBL</strong><p>ISBN e Prêmio Jabuti. <a href="https://www.premiojabuti.com.br/" target="_blank" rel="noopener noreferrer">premiojabuti.com.br</a></p></div>
+    <div class="card"><strong>PublishNews</strong><p>Agenda do mercado do livro: feiras, prêmios e editais de literatura.</p></div>
+  </div>
+
+  <div class="st">Como usar cada tipo de evento</div>
+  <div class="grid3">
+    <div class="card go"><h3>Feira de livro</h3><p>Levar exemplares, um trecho para ler em voz alta e o QR da lista de e-mails.</p><p><strong>Meta:</strong> e-mails, não vendas.</p></div>
+    <div class="card go"><h3>Evento de prefeituras</h3><p>Levar a página do projeto, o caso do piloto e uma proposta com carga horária.</p><p><strong>Meta:</strong> uma reunião marcada.</p></div>
+    <div class="card go"><h3>Em casa</h3><p>Sesc, biblioteca, escolas, igrejas e Inventum. Começar aqui: não tem custo de viagem e gera o primeiro caso.</p><p><strong>Meta:</strong> o piloto.</p></div>
+  </div>
+</div>
+
+<!-- ABA 2: EDITAIS E FINANCIAMENTO -->
+<div id="tab-editais" class="tabpanel">
+  <div class="nb nr"><strong>Três travas decidem quase tudo nesta aba.</strong> Resolva as três antes de escolher edital.</div>
+  <div class="grid3">
+    <div class="card lock"><h3>1. Tempo de moradia</h3><p>O edital da PNAB de Pato Branco em 2024 pediu residência no município há pelo menos 6 meses. O da Lei Paulo Gustavo pediu 1 ano. O Profice pede domicílio no Paraná há pelo menos 2 anos.</p><p><strong>[CONFIRMAR]</strong> a data em que você passou a morar em Pato Branco e o documento que comprova.</p></div>
+    <div class="card lock"><h3>2. Pessoa física, MEI ou empresa</h3><p>A Lei Rouanet aceita pessoa física, MEI ou empresa. O Sebrae/PR credencia só empresa. Prefeitura paga com nota fiscal.</p><p>O MEI aceita a ocupação de instrutor de cursos gerenciais, e o teto anual sobe de R$ 81 mil para R$ 110 mil em 2027. Levar ao contador na consulta de fevereiro.</p></div>
+    <div class="card lock"><h3>3. O uso de IA no livro</h3><p>O livro foi revisado com apoio de IA. Isso pesa em prêmio (o Jabuti não aceita IA em tarefas autorais) e pode pesar em edital.</p><p>Escrever um parágrafo dizendo o que é seu e o que foi apoio. O mesmo parágrafo serve de abertura para a oficina.</p></div>
+  </div>
+
+  <div class="st">Onde pode vir o dinheiro</div>
+  <div class="wrap">
+  <table class="wide">
+    <tr><th>Fonte</th><th>O que pode pagar</th><th>Janela</th><th>Quem pode</th><th>Atenção</th><th>Situação</th><th>Próxima ação</th></tr>
+    <tr>
+      <td>Financiamento coletivo<br>(<a href="https://www.catarse.me/" target="_blank" rel="noopener noreferrer">Catarse</a>)</td>
+      <td>A tiragem impressa, com recompensas: livro autografado, vaga na roda, caderno de bônus.</td>
+      <td>Quando você quiser. Casa com a pré-venda (01/07 a 07/08).</td>
+      <td>Qualquer pessoa</td>
+      <td>A plataforma fica com 13% do arrecadado. No "tudo ou nada", se a meta não bate, o dinheiro volta para quem apoiou. Sem lista de leitores, a campanha não anda.</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Decidir no G4 (31/05): Catarse, KDP ou os dois.</td>
+    </tr>
+    <tr>
+      <td>Patrocínio direto de empresas da região</td>
+      <td>Cota da tiragem em troca da marca na página de apoio, ou compra antecipada de exemplares para a equipe.</td>
+      <td>A qualquer momento. Melhor entre maio e julho, com a prova impressa na mão.</td>
+      <td>Você, com contrato simples e nota</td>
+      <td>Não depende de lei de incentivo. Depende de conversa. A marca apoia, não edita o texto.</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Listar 5 empresas do Sudoeste em abril.</td>
+    </tr>
+    <tr>
+      <td>Editais de Pato Branco<br>(PNAB e outros)</td>
+      <td>Projetos culturais da cidade. O edital de fomento de 2024 previa selecionar até 36 projetos.</td>
+      <td>2027 não anunciado</td>
+      <td>Morador há pelo menos 6 meses (PNAB 2024) ou 1 ano (Lei Paulo Gustavo)</td>
+      <td>É a porta mais próxima e a de menor concorrência.</td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Em fevereiro, perguntar ao Departamento de Cultura o calendário de 2027.</td>
+    </tr>
+    <tr>
+      <td>PNAB Paraná<br>(Secretaria da Cultura)</td>
+      <td>Projetos de literatura, formação, oficinas e encontros.</td>
+      <td>Em 2026: Fomento Multiartes até 27/04, Qualifica Paraná até 22/06, Viva Cultura de 25/05 a 24/06. 2027 não anunciado.</td>
+      <td>Agentes culturais que moram ou têm sede no Paraná, com cadastro no SIC.Cultura</td>
+      <td>Mandato estadual novo em janeiro de 2027: o calendário pode mudar.</td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Fazer já o cadastro de agente cultural. Olhar a página da PNAB a partir de março.</td>
+    </tr>
+    <tr>
+      <td>Profice<br>(Paraná, incentivo por ICMS)</td>
+      <td>Projeto cultural pago por empresa que abate o valor do ICMS.</td>
+      <td>A 5ª edição foi lançada em 27/11/2025, com inscrições até 11/01/2026. O programa passou a ser anual.</td>
+      <td>Quem tem domicílio no Paraná há pelo menos 2 anos</td>
+      <td>A trava é o tempo de moradia. E ainda é preciso achar a empresa que patrocina.</td>
+      <td><span class="status-chip status-critical">CRÍTICO</span></td>
+      <td>Conferir se você fecha os 2 anos na data do próximo edital. Se não fechar, fica para a edição seguinte.</td>
+    </tr>
+    <tr>
+      <td>Lei Rouanet<br>(federal, incentivo por IR)</td>
+      <td>Edição, tiragem, circulação e oficinas, pagas por empresa que abate do Imposto de Renda.</td>
+      <td>Propostas de 1º/02 a 31/10 de cada ano, no Salic (IN MinC 29/2026).</td>
+      <td>Pessoa física, MEI ou empresa</td>
+      <td>Aprovar o projeto não é receber: é preciso achar a empresa patrocinadora, e poucos projetos de livro conseguem (PublishNews, 04/02/2026).</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Só inscrever se já houver empresa disposta a patrocinar. Decidir em outubro se vale para 2028.</td>
+    </tr>
+    <tr>
+      <td>Sesc Paraná</td>
+      <td>Cachê por atividade: conversa com o autor, oficina.</td>
+      <td>Programação anual. Semana Literária em agosto.</td>
+      <td>Autor convidado</td>
+      <td>O projeto Arte da Palavra escolhe os autores por curadoria interna, sem inscrição aberta. O Prêmio Sesc é só para romance, conto e poesia inéditos.</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Conversa na unidade de Pato Branco em fevereiro.</td>
+    </tr>
+    <tr>
+      <td>Sesi Cultura Paraná</td>
+      <td>Contratação de projetos culturais para escolas, indústrias e comunidade.</td>
+      <td>Em 2026 o credenciamento abriu em abril.</td>
+      <td>Artistas, grupos e empresas</td>
+      <td>Forma um banco de prestadores. Estar no banco não garante contratação.</td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Ler o edital de 2026 e ver se conversa com autor e oficina de leitura entram.</td>
+    </tr>
+    <tr>
+      <td>Prêmio Jabuti 2028<br>(CBL)</td>
+      <td>Visibilidade. Em 2026 o prêmio por categoria foi de R$ 5 mil.</td>
+      <td>Em 2026 as inscrições foram de 31/03 a 19/05, para livros do ano anterior. O seu, de agosto de 2027, entra na edição de 2028.</td>
+      <td>Ver o regulamento de 2028</td>
+      <td><strong>O regulamento não aceita obra que usou ferramentas de IA em tarefas autorais</strong>, a não ser quando o uso é objeto de análise ou estudo.</td>
+      <td><span class="status-chip status-critical">CRÍTICO</span></td>
+      <td>Guardar o histórico das versões. Ler o regulamento de 2028 antes de pagar a inscrição.</td>
+    </tr>
+    <tr>
+      <td>Prêmio Areté<br>(livros cristãos, ASEC)</td>
+      <td>Reconhecimento no meio cristão.</td>
+      <td>Não anunciada</td>
+      <td>O regulamento de 2023 abriu para autores independentes</td>
+      <td>Regras atuais não confirmadas.</td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Procurar o regulamento vigente depois do lançamento.</td>
+    </tr>
+  </table>
+  </div>
+
+  <div class="st">Regras para vigiar</div>
+  <div class="wrap">
+  <table class="timeline wide">
+    <tr><th>Tema</th><th>Como está em 14/12/2026</th><th>O que muda para você</th><th>Resposta</th></tr>
+    <tr>
+      <td>Marco Legal da IA<br>(PL 2338/2023)</td>
+      <td>Aprovado no Senado em dezembro de 2024. Em análise na Câmara. O governo dizia querer votar ainda em 2026.</td>
+      <td>Se virar lei, a oficina para órgão público precisa de um bloco sobre o que a lei pede. E os prêmios podem rever a regra de IA.</td>
+      <td>Conferir em janeiro se foi votado.</td>
+    </tr>
+    <tr>
+      <td>IA nos prêmios</td>
+      <td>Jabuti e Jabuti Acadêmico vetam IA em tarefas autorais. Em 2024, a CBL ligou o veto à falta de regulamentação nacional.</td>
+      <td>Um livro revisado com IA fica em zona cinzenta.</td>
+      <td>O parágrafo da trava 3 e o histórico das versões.</td>
+    </tr>
+    <tr>
+      <td>Dispensa de licitação<br>(Lei 14.133, art. 75, II)</td>
+      <td>Teto de R$ 65.492,11 para serviços em 2026. O valor de 2027 sai por decreto.</td>
+      <td>Uma oficina abaixo do teto pode ser contratada pela prefeitura sem licitação.</td>
+      <td>Conferir o decreto de 2027 antes de mandar proposta.</td>
+    </tr>
+    <tr>
+      <td>Teto do MEI</td>
+      <td>R$ 81 mil em 2026. R$ 110 mil em 2027 (Lei Complementar 238/2026). Há leitura de que o aumento depende de previsão no orçamento.</td>
+      <td>Define se o MEI dá conta de livro, rodas e oficinas somados.</td>
+      <td>Pergunta para o contador.</td>
+    </tr>
+    <tr>
+      <td>Calendário político</td>
+      <td>Prefeitos estão no meio do mandato (2025 a 2028). Estado e União começam mandato em janeiro de 2027.</td>
+      <td>2027 é o ano bom para fechar oficina com prefeitura: 2028 é ano de eleição municipal. Editais estaduais e federais podem atrasar no primeiro semestre.</td>
+      <td>Mandar propostas a prefeituras em outubro, quando se fecha o orçamento de 2028.</td>
+    </tr>
+  </table>
+  </div>
+
+  <div class="st">Fontes consultadas em 14/12/2026</div>
+  <ul class="src">
+    <li><a href="https://www.parana.pr.gov.br/aen/Noticia/Estado-lanca-novo-Profice-com-investimento-de-R-20-milhoes-para-projetos-culturais" target="_blank" rel="noopener noreferrer">Profice, 5ª edição (AEN Paraná)</a></li>
+    <li><a href="https://www.cultura.pr.gov.br/PROFICE/Pagina/Profice-5a-Edicao" target="_blank" rel="noopener noreferrer">Página do Profice (Secretaria da Cultura)</a></li>
+    <li><a href="https://www.parana.pr.gov.br/aen/Noticia/Estado-abre-inscricoes-para-edital-Viva-Cultura-com-investimento-de-R-45-milhoes" target="_blank" rel="noopener noreferrer">Edital Viva Cultura 006/2026 (AEN Paraná)</a></li>
+    <li><a href="https://www.parana.pr.gov.br/aen/Noticia/Secretaria-estadual-da-Cultura-abre-inscricoes-para-o-Edital-Qualifica-Parana" target="_blank" rel="noopener noreferrer">Edital Qualifica Paraná 005/2026 (AEN Paraná)</a></li>
+    <li><a href="https://patobranco.pr.gov.br/wp-content/uploads/2024/11/Edital-de-Chamamento-002-2024-RETIFICADO-Aldir-Blanc-PNAB-Fomento.pdf" target="_blank" rel="noopener noreferrer">Pato Branco, edital PNAB 002/2024</a></li>
+    <li><a href="https://patobranco.pr.gov.br/wp-content/uploads/2024/11/Edital-de-Chamamento-05-2024-Lei-Paulo-Gustavo-Demais-Areas.pdf" target="_blank" rel="noopener noreferrer">Pato Branco, edital Lei Paulo Gustavo 05/2024</a></li>
+    <li><a href="https://salic.cultura.gov.br/" target="_blank" rel="noopener noreferrer">Salic, sistema da Lei Rouanet</a></li>
+    <li><a href="https://www.remessaonline.com.br/blog/catarse-conheca-a-plataforma-de-crowdfunding-para-o-seu-negocio/" target="_blank" rel="noopener noreferrer">Taxa e modalidades do Catarse</a></li>
+    <li><a href="https://istoe.com.br/premio-jabuti-2026-abre-inscricoes-com-nova-categoria-voltada-a-cultura-digital" target="_blank" rel="noopener noreferrer">Jabuti 2026: datas e regra de IA (IstoÉ)</a></li>
+    <li><a href="https://www.cblservicos.org.br/servicos/premio-jabuti/inscricao/regulamento-premio-jabuti.pdf" target="_blank" rel="noopener noreferrer">Regulamento do 67º Prêmio Jabuti (CBL)</a></li>
+    <li><a href="https://www.bemparana.com.br/cultura/sesi-cultura-parana-abre-edital-para-projetos-culturais/" target="_blank" rel="noopener noreferrer">Credenciamento do Sesi Cultura Paraná</a></li>
+    <li><a href="https://www.sebraepr.com.br/credenciamento/edital/" target="_blank" rel="noopener noreferrer">Edital de credenciamento do Sebrae/PR</a></li>
+    <li><a href="https://www.gov.br/memp/pt-br/teto-do-mei" target="_blank" rel="noopener noreferrer">Teto do MEI (Ministério do Empreendedorismo)</a></li>
+    <li><a href="https://www.congressonacional.leg.br/web/atividade/materias/-/materia/157233" target="_blank" rel="noopener noreferrer">PL 2338/2023 (Congresso Nacional)</a></li>
+    <li><a href="https://timesbrasil.com.br/economia/governo-quer-aprovar-regras-para-ia-e-big-techs-ainda-em-2026/" target="_blank" rel="noopener noreferrer">Votação do marco da IA (Times Brasil)</a></li>
+    <li><a href="https://www.parana.pr.gov.br/Audio/Estado-abre-consulta-publica-para-Edital-Parana-Literario-24a-Festa-Literaria-Internacional" target="_blank" rel="noopener noreferrer">Edital Paraná Literário, Flip 2026 (Governo do Paraná)</a></li>
+  </ul>
+  <p class="notes">Onde a linha traz só o nome da fonte, sem link, o dado veio da pesquisa de 14/12/2026 e deve ser conferido na página oficial antes de virar decisão. Isto é levantamento, não parecer jurídico nem contábil.</p>
+</div>
+
+<!-- ABA 3: PROJETO IA COM O LIVRO -->
+<div id="tab-projeto" class="tabpanel">
+  <div class="nb ng"><strong>É hipótese para testar, não produto pronto.</strong> A ideia: usar o livro como material para ensinar servidores, professores e trabalhadores do comércio a usar IA no trabalho, com método e com juízo. A cozinha entra como linguagem. Os exercícios da IAí Chef, que o livro já traz, entram como prática.</div>
+
+  <div class="st">O que já existe de graça, e onde está a diferença</div>
+  <div class="grid3">
+    <div class="card"><h3>Governo federal</h3><p>A Enap e a Escola Virtual Gov oferecem cursos gratuitos de IA para servidores, e há programa voltado a municípios. O Serpro também tem curso aberto. Tudo online. <a href="https://www.escolavirtual.gov.br/" target="_blank" rel="noopener noreferrer">escolavirtual.gov.br</a></p></div>
+    <div class="card"><h3>Capitais</h3><p>Curitiba (pós-graduação em IA pelo Imap) e Porto Alegre (curso "IA para Organizações Curiosas") já formam os próprios servidores.</p></div>
+    <div class="card go"><h3>A diferença do seu projeto</h3><p>Presencial, na cidade pequena, com a tarefa real da pessoa na mesa. Ensina a pensar antes de pedir, não a apertar botão. E deixa o livro como material de continuação.</p></div>
+  </div>
+
+  <div class="st">Três formatos para testar (sugestão minha)</div>
+  <div class="grid3">
+    <div class="card go"><h3>Palestra, 1h a 1h30</h3><p>Porta de entrada. Cabe em semana pedagógica, semana do servidor (o dia é 28/10), programação do Sesc e Inventum.</p></div>
+    <div class="card go"><h3>Oficina, 4 horas, até 25 pessoas</h3><p>Cada pessoa sai com uma receita escrita para uma tarefa do próprio setor: o pedido para a IA, o que conferir e o que nunca colocar ali.</p></div>
+    <div class="card go"><h3>Trilha, 4 encontros</h3><p>Um por semana. O método do livro (uma pergunta por dia) junto com a prática. É o formato que justifica comprar o livro para a turma.</p></div>
+  </div>
+  <p class="notes"><strong>[A DEFINIR]</strong> nome do projeto e preço. Referência pública de valor, de escopo desconhecido: uma prefeitura de Santa Catarina (Ipumirim) contratou curso de IA por R$ 20.610, por inexigibilidade.</p>
+
+  <div class="st">Canais</div>
+  <div class="wrap">
+  <table class="wide">
+    <tr><th>Canal</th><th>Como contrata</th><th>O que pede</th><th>Situação</th><th>Próxima ação</th></tr>
+    <tr>
+      <td>Prefeituras e câmaras<br>(Pato Branco e Sudoeste)</td>
+      <td>Dispensa por valor (até R$ 65.492,11 em 2026) ou inexigibilidade para treinamento de pessoal com profissional de notória especialização (Lei 14.133, art. 74, III).</td>
+      <td>CNPJ, nota fiscal, certidões, proposta com conteúdo e carga horária, currículo que comprove a experiência.</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Fazer um piloto gratuito com uma secretaria até abril. Com o caso na mão, mandar proposta em outubro.</td>
+    </tr>
+    <tr>
+      <td>Secretarias de educação<br>(semana pedagógica)</td>
+      <td>Como prefeitura. Curitiba mantém credenciamento de pessoas físicas e jurídicas para ações formativas da rede.</td>
+      <td>Proposta ligada ao trabalho do professor.</td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Ver se Pato Branco e as cidades vizinhas têm credenciamento parecido.</td>
+    </tr>
+    <tr>
+      <td>Sesc Paraná</td>
+      <td>Contratação por atividade. Em outros estados há credenciamento de oficineiros. No Paraná não encontrei edital aberto.</td>
+      <td>A confirmar na unidade.</td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Mesma conversa de fevereiro sobre a Semana Literária.</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.sebraepr.com.br/credenciamento/edital/" target="_blank" rel="noopener noreferrer">Sebrae/PR</a></td>
+      <td>Edital de credenciamento para consultoria, conteúdo, instrutoria, orientação e tutoria (atualizado em 08/12/2026).</td>
+      <td>Só pessoa jurídica.</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Ler o edital: ver se MEI entra e em que área de conhecimento a IA se encaixa.</td>
+    </tr>
+    <tr>
+      <td>Sesi e Senai Paraná</td>
+      <td>O Sesi Cultura credencia projetos culturais. Formação profissional não foi pesquisada.</td>
+      <td>A pesquisar.</td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Pesquisar em março.</td>
+    </tr>
+    <tr>
+      <td>Associações de municípios<br>(AMSOP e AMP)</td>
+      <td>Palestra em assembleia ou encontro de secretários. Abre porta para várias prefeituras de uma vez.</td>
+      <td>Relacionamento e um caso para mostrar.</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Pedir uma conversa depois do piloto.</td>
+    </tr>
+    <tr>
+      <td>Escolas de governo<br>(Paraná e Enap)</td>
+      <td>Credenciamento de instrutor ou conteudista. Não pesquisado.</td>
+      <td>A pesquisar.</td>
+      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
+      <td>Pesquisar em março.</td>
+    </tr>
+    <tr>
+      <td>Igrejas e empresas</td>
+      <td>Roda, palestra e leitura em equipe, como o plano de lançamento já prevê para setembro e outubro.</td>
+      <td>Convite.</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Usar como segundo piloto, se a prefeitura demorar.</td>
+    </tr>
+  </table>
+  </div>
+
+  <div class="st">Antes de vender a primeira oficina</div>
+  <div class="grid3">
+    <div class="card lock"><h3>Nota fiscal</h3><p>Sem CNPJ não há contrato com prefeitura, Sesc ou Sebrae. É a trava 2 da aba de editais.</p></div>
+    <div class="card lock"><h3>Atividade paralela</h3><p>Se houver vínculo de emprego, ler o contrato e a política de conduta antes de vender. Ver o guia do autor, seção 6.4.</p></div>
+    <div class="card lock"><h3>Dados das pessoas</h3><p>Em oficina com órgão público, nenhum dado de cidadão entra em ferramenta de IA. Vale como regra da casa e como conteúdo da aula.</p></div>
+  </div>
+</div>
+
+<!-- ABA 4: OKRS -->
+<div id="tab-okrs" class="tabpanel">
+  <div class="nb np">Metas de teste, não promessa. Seguem o mesmo espírito da seção 8 do plano de lançamento e não substituem os números de lá (lista de e-mails, pré-vendas, vendas).</div>
+  <div class="og">
+    <div class="oc">
+      <span class="ophase pr">Até 05/02/2027</span>
+      <div class="oo">Saber em que portas você pode bater</div>
+      <div class="kr"><span class="kd"></span><span>Data de moradia em Pato Branco confirmada, com o comprovante separado</span></div>
+      <div class="kr"><span class="kd"></span><span>Cadastro de agente cultural feito no SIC.Cultura</span></div>
+      <div class="kr"><span class="kd"></span><span>Pauta do contador escrita: pessoa física, MEI ou empresa</span></div>
+      <div class="kr"><span class="kd"></span><span>Parágrafo sobre o uso de IA no livro escrito e aprovado por você</span></div>
+    </div>
+    <div class="oc">
+      <span class="ophase pa">Fevereiro a abril</span>
+      <div class="oo">Testar o projeto de IA uma vez, de graça</div>
+      <div class="kr"><span class="kd"></span><span>Uma página do projeto pronta</span></div>
+      <div class="kr"><span class="kd"></span><span>Três conversas feitas: Sesc de Pato Branco, Departamento de Cultura e AMSOP</span></div>
+      <div class="kr"><span class="kd"></span><span>Um piloto com pelo menos 15 pessoas, com depoimentos autorizados</span></div>
+      <div class="kr"><span class="kd"></span><span>Dez contatos de prefeituras, se você for à Smart City Expo</span></div>
+    </div>
+    <div class="oc">
+      <span class="ophase pb">Maio a julho</span>
+      <div class="oo">Pagar a tiragem sem tirar do bolso</div>
+      <div class="kr"><span class="kd"></span><span>Três orçamentos de gráfica e a tiragem escolhida</span></div>
+      <div class="kr"><span class="kd"></span><span>Decisão tomada no G4: Catarse, KDP ou os dois</span></div>
+      <div class="kr"><span class="kd"></span><span>Cinco empresas da região abordadas, uma cota fechada</span></div>
+      <div class="kr"><span class="kd"></span><span>Um edital municipal ou estadual inscrito, se abrir e a trava de moradia deixar</span></div>
+    </div>
+    <div class="oc">
+      <span class="ophase pg">Agosto a dezembro</span>
+      <div class="oo">Lançar em casa e vender a primeira oficina</div>
+      <div class="kr"><span class="kd"></span><span>Lançamento presencial em Pato Branco, na Semana Literária do Sesc se houver espaço</span></div>
+      <div class="kr"><span class="kd"></span><span>Uma oficina paga realizada</span></div>
+      <div class="kr"><span class="kd"></span><span>Duas propostas enviadas a prefeituras em outubro</span></div>
+      <div class="kr"><span class="kd"></span><span>Decisões de 2028 tomadas: Rouanet, Profice e Jabuti</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABA 5: FASES -->
+<div id="tab-fases" class="tabpanel">
+  <div class="nb np">As fases daqui andam ao lado das fases do plano de lançamento. Os gates (G0 a G5) continuam sendo os do plano: este painel não cria gate novo.</div>
+  <div class="grid3">
+    <div class="card go"><h3>A. Destravar</h3><p>Dezembro a fevereiro</p><ul><li>As três travas resolvidas</li><li>Cadastro no SIC.Cultura</li><li>Consulta com o contador</li></ul></div>
+    <div class="card go"><h3>B. Testar</h3><p>Fevereiro a abril</p><ul><li>Conversas em Pato Branco</li><li>Piloto gratuito da oficina</li><li>Smart City Expo Curitiba</li></ul></div>
+    <div class="card go"><h3>C. Captar</h3><p>Maio a julho</p><ul><li>Orçamentos de gráfica</li><li>Cotas de empresas da região</li><li>Campanha junto com a pré-venda</li></ul></div>
+    <div class="card go"><h3>D. Lançar e circular</h3><p>Agosto e setembro</p><ul><li>Lançamento em 08/08</li><li>Semana Literária do Sesc</li><li>Bienal do Livro Rio, se os números pedirem</li></ul></div>
+    <div class="card go"><h3>E. Vender e preparar 2028</h3><p>Outubro a dezembro</p><ul><li>Primeira oficina paga</li><li>Propostas a prefeituras</li><li>Rouanet, Profice e Jabuti de 2028</li></ul></div>
+    <div class="card"><h3>Regra de corte</h3><p>O livro vem primeiro. Se um gate do plano de lançamento atrasar, o que sai da agenda é evento e edital, nunca a revisão.</p></div>
+  </div>
+
+  <div class="st">Linha do tempo de 12 meses</div>
+  <div class="wrap">
+  <table class="timeline wide">
+    <tr><th>Período</th><th>Foco deste painel</th><th>Marco do plano de lançamento</th><th>Evento ou janela</th><th>Quem</th></tr>
+    <tr><td>Dez/2026</td><td>Travas e cadastro</td><td>Fase 0 em curso. Pausa de 21/12 a 03/01.</td><td>Nenhum</td><td>Wesley</td></tr>
+    <tr><td>Jan/2027</td><td>Parágrafo sobre IA e página do projeto</td><td>G0 em 15/01</td><td>Começam os mandatos estadual e federal</td><td>Wesley, com rascunho do Claude</td></tr>
+    <tr><td>Fev/2027</td><td>Conversas no Sesc e na Cultura de Pato Branco</td><td>G1 em 05/02. ISBN em 15/02. Contador de 15 a 26/02.</td><td>Abre a janela da Lei Rouanet (1º/02)</td><td>Wesley e contador</td></tr>
+    <tr><td>Mar/2027</td><td>Piloto da oficina</td><td>G2 em 12/03</td><td>Smart City Expo Curitiba, 17 a 19/03</td><td>Wesley</td></tr>
+    <tr><td>Abr/2027</td><td>Editais estaduais e lista de empresas</td><td>G3 em 09/04</td><td>FLAP (a confirmar). Em 2026 o Fomento Multiartes fechou em 27/04.</td><td>Wesley</td></tr>
+    <tr><td>Mai/2027</td><td>Decisão sobre como pagar a tiragem</td><td>G4 em 31/05</td><td>Bett Brasil, 4 a 7/05. Marcha a Brasília (a confirmar).</td><td>Wesley</td></tr>
+    <tr><td>Jun/2027</td><td>Cotas de empresas e montagem da campanha</td><td>Cadastro no KDP de 01 a 14/06</td><td>Em 2026 o Qualifica Paraná e o Viva Cultura fecharam em 22 e 24/06.</td><td>Wesley</td></tr>
+    <tr><td>Jul/2027</td><td>Campanha no ar</td><td>G5 em 01/07: pré-venda aberta</td><td>Flip (a confirmar)</td><td>Wesley</td></tr>
+    <tr><td>Ago/2027</td><td>Lançamento em casa</td><td>Lançamento em 08/08</td><td>Cidades Digitais e Semana Literária do Sesc (a confirmar)</td><td>Wesley</td></tr>
+    <tr><td>Set/2027</td><td>Primeira oficina paga</td><td>Primeira palestra piloto e primeira roda paga</td><td>Bienal do Livro Rio, 3 a 12/09</td><td>Wesley</td></tr>
+    <tr><td>Out/2027</td><td>Propostas a prefeituras</td><td>Primeira palestra paga</td><td>Fecha a janela da Lei Rouanet (31/10). Dia do Servidor em 28/10.</td><td>Wesley</td></tr>
+    <tr><td>Nov e dez/2027</td><td>Decisões de 2028</td><td>Decisão do próximo produto</td><td>Profice e Expo Cristã (a confirmar). Flibi em dezembro (a confirmar).</td><td>Wesley</td></tr>
+  </table>
+  </div>
+</div>
+
+<!-- ABA 6: ORÇAMENTO -->
+<div id="tab-orcamento" class="tabpanel">
+  <div class="nb na"><strong>Nenhum preço foi cotado.</strong> Esta aba traz os números oficiais que já existem, o que cotar e a conta a fazer. Ela completa a seção 10 do plano de lançamento (revisão, capa, diagramação, ISBN), que não se repete aqui.</div>
+  <div class="budget-summary">
+    <div class="budget-card"><h3>Taxa do Catarse</h3><div class="budget-amount">13%</div><p>Sobre o total arrecadado, cobrada só se a campanha for financiada.</p></div>
+    <div class="budget-card"><h3>Teto do MEI em 2027</h3><div class="budget-amount">R$ 110 mil</div><p>Por ano. Em 2026 é R$ 81 mil. Confirmar com o contador.</p></div>
+    <div class="budget-card"><h3>Dispensa de licitação</h3><div class="budget-amount">R$ 65.492,11</div><p>Teto para serviços em 2026. O de 2027 sai por decreto.</p></div>
+    <div class="budget-card"><h3>Tiragem impressa</h3><div class="budget-amount">A cotar</div><p>Três gráficas, com o miolo fechado (G3, 09/04).</p></div>
+  </div>
+
+  <div class="st">O que cotar</div>
+  <div class="wrap">
+  <table class="wide">
+    <tr><th>Item</th><th>Para quê</th><th>Como estimar</th><th>Quando</th><th>Situação</th></tr>
+    <tr><td>Tiragem impressa</td><td>Lançamento, feiras, cotas de empresas e recompensas.</td><td>Pedir preço para três tamanhos de tiragem em três gráficas.</td><td>Abril</td><td><span class="status-chip status-attention">A COTAR</span></td></tr>
+    <tr><td>Frete das recompensas</td><td>Financiamento coletivo.</td><td>Peso do livro na tabela dos Correios, por região.</td><td>Maio</td><td><span class="status-chip status-attention">A COTAR</span></td></tr>
+    <tr><td>MEI ou empresa, e contador</td><td>Emitir nota para prefeitura, Sesc e Sebrae.</td><td>Consulta que o plano já prevê.</td><td>Fevereiro</td><td><span class="status-chip status-attention">A COTAR</span></td></tr>
+    <tr><td>Viagem a Curitiba</td><td>Smart City Expo, 3 dias.</td><td>Ingresso, ida e volta, 2 diárias.</td><td>Até 15/02</td><td><span class="status-chip status-attention">A COTAR</span></td></tr>
+    <tr><td>Material do piloto</td><td>Oficina gratuita.</td><td>Impressos e exemplares de prova para a turma.</td><td>Março</td><td><span class="status-chip status-attention">A COTAR</span></td></tr>
+    <tr><td>Viagem ao Rio</td><td>Bienal do Livro.</td><td>Passagem, 2 a 3 diárias, exemplares.</td><td>Até junho</td><td><span class="status-chip status-next">DECIDIR</span></td></tr>
+    <tr><td>Viagem a São Paulo</td><td>Bett Brasil.</td><td>Passagem e 2 diárias.</td><td>Depois do piloto</td><td><span class="status-chip status-next">OPCIONAL</span></td></tr>
+    <tr><td>Inscrição no Jabuti</td><td>Edição de 2028.</td><td>O regulamento de 2025 traz R$ 565 para não associado.</td><td>2028</td><td><span class="status-chip status-next">DECIDIR</span></td></tr>
+  </table>
+  </div>
+
+  <div class="callout">
+    <div class="budget-note"><strong>A conta da campanha.</strong> Meta = (gráfica + frete + recompensas + reserva para imprevisto) ÷ 0,87. O divisor existe porque a plataforma fica com 13% do que entra.</div>
+    <div class="budget-note"><strong>De onde pode vir.</strong> Cotas de empresas da região, pré-venda, financiamento coletivo, edital e oficinas. Registrar a receita por fonte, como o plano de lançamento já pede.</div>
+  </div>
+</div>
+
+<!-- ABA 7: PRÓXIMOS PASSOS -->
+<div id="tab-passos" class="tabpanel">
+  <div class="st">O que fazer, em ordem</div>
+  <div class="nsgrid">
+    <div class="nsrow head"><div class="nscell head">Ação</div><div class="nscell head">Quem</div><div class="nscell head">Situação</div></div>
+    <div class="nsrow"><div class="nscell">Confirmar a data em que você passou a morar em Pato Branco e separar um comprovante</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pr">Trava</span></div></div>
+    <div class="nsrow"><div class="nscell">Fazer o cadastro de agente cultural no SIC.Cultura</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pa">Dezembro ou janeiro</span></div></div>
+    <div class="nsrow"><div class="nscell">Escrever o parágrafo sobre como a IA foi usada no livro</div><div class="nscell">Claude rascunha, Wesley decide</div><div class="nscell"><span class="nstag pa">Janeiro</span></div></div>
+    <div class="nsrow"><div class="nscell">Escrever a página do projeto de IA: para quem é, o que a pessoa leva, quanto dura, o que precisa</div><div class="nscell">Claude rascunha, Wesley decide</div><div class="nscell"><span class="nstag pa">Janeiro</span></div></div>
+    <div class="nsrow"><div class="nscell">Levar ao contador: pessoa física, MEI ou empresa, nota para prefeitura e teto do MEI</div><div class="nscell">Wesley e contador</div><div class="nscell"><span class="nstag pb">15 a 26/02</span></div></div>
+    <div class="nsrow"><div class="nscell">Decidir se vai à Smart City Expo Curitiba (17 a 19/03)</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pb">Até 15/02</span></div></div>
+    <div class="nsrow"><div class="nscell">Conversa no Sesc de Pato Branco: Semana Literária de 2027 e oficinas</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pb">Fevereiro</span></div></div>
+    <div class="nsrow"><div class="nscell">Conversa no Departamento de Cultura de Pato Branco: calendário de editais de 2027</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pb">Fevereiro</span></div></div>
+    <div class="nsrow"><div class="nscell">Escolher onde será o piloto gratuito (uma secretaria, uma escola ou uma igreja) e marcar a data</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pb">Março</span></div></div>
+    <div class="nsrow"><div class="nscell">Pesquisar o que ficou sem resposta: Sesi e Senai, escolas de governo, Prêmio Areté, datas de 2027 a confirmar</div><div class="nscell">Claude, a pedido</div><div class="nscell"><span class="nstag pi">Março</span></div></div>
+    <div class="nsrow"><div class="nscell">Listar 5 empresas do Sudoeste para a cota de tiragem</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pi">Abril</span></div></div>
+    <div class="nsrow"><div class="nscell">Decidir no G4 como a tiragem será paga: Catarse, KDP ou os dois</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pi">31/05</span></div></div>
+    <div class="nsrow"><div class="nscell">Atualizar este painel junto com o painel mensal do plano de lançamento</div><div class="nscell">Claude, a pedido</div><div class="nscell"><span class="nstag pg">Todo mês</span></div></div>
+  </div>
+  <div class="nb np">Fora deste painel, mas ligado a ele: o plano de lançamento ainda usa o nome antigo do narrador e fala do aplicativo. Vale corrigir na próxima revisão do plano, para os dois documentos dizerem a mesma coisa.</div>
+</div>
+
+</main>
+
+<footer>
+  Menu da Transformação: Painel do Roadmap &nbsp;&bull;&nbsp; v1 &nbsp;&bull;&nbsp; Documento vivo &nbsp;&bull;&nbsp; Dezembro de 2026<br>
+  Datas e regras pesquisadas em 14/12/2026. Confira na fonte oficial antes de decidir.
+</footer>
+
+<script>
+function showT(id,btn){
+  document.querySelectorAll('.tabpanel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tabbtn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
