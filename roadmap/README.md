@@ -1,6 +1,6 @@
 # Roadmap · Menu da Transformação
 
-Atualizado em 14/12/2026 · versão 1 · documento vivo
+Atualizado em 14/12/2026 · versão 1.1 · documento vivo
 
 O painel completo está em [`painelRoadmap.html`](painelRoadmap.html) e, como página, em <https://wesleyzilva.github.io/TransformationMenu_Book/>. Este LEIA-ME é o resumo.
 
@@ -18,7 +18,7 @@ O dia a dia do lançamento (gates G0 a G5, podcast, rodas, pré-venda) continua 
 
 Resolver antes de escolher edital.
 
-1. **Tempo de moradia.** O edital da PNAB de Pato Branco em 2024 pediu 6 meses de residência; o da Lei Paulo Gustavo, 1 ano; o Profice pede 2 anos de domicílio no Paraná. **[CONFIRMAR]** a data em que o autor passou a morar em Pato Branco.
+1. **Tempo de moradia.** Os editais da PNAB de Pato Branco pediram 6 meses de residência, em 2024 e em 2026; o da Lei Paulo Gustavo, 1 ano; o Profice pede 2 anos de domicílio no Paraná. **[CONFIRMAR]** a data em que o autor passou a morar em Pato Branco.
 2. **Pessoa física, MEI ou empresa.** A Lei Rouanet aceita os três; o Sebrae/PR credencia só empresa; prefeitura paga com nota fiscal. O teto do MEI sobe para R$ 110 mil em 2027. Assunto para a consulta com o contador (15 a 26/02/2027).
 3. **O uso de IA no livro.** O Prêmio Jabuti não aceita obra que usou IA em tarefas autorais. Escrever um parágrafo dizendo o que é do autor e o que foi apoio, e guardar o histórico das versões.
 
@@ -52,11 +52,43 @@ Resolver antes de escolher edital.
 |---|---|
 | Financiamento coletivo (Catarse) | A plataforma fica com 13% do arrecadado; precisa de lista de leitores |
 | Empresas da região | Cota da tiragem ou compra antecipada; depende de conversa, não de lei |
-| Editais de Pato Branco | Porta mais próxima; calendário de 2027 não anunciado |
+| Editais de Pato Branco | Em 2026: R$ 5.500 por oficina e R$ 15.187,50 por publicação; inscrições de 07/08 a 05/09; um projeto por pessoa |
 | PNAB Paraná | Pede cadastro de agente cultural no SIC.Cultura |
 | Profice (ICMS) | Trava dos 2 anos de domicílio no Paraná |
-| Lei Rouanet (IR) | Aprovar não é receber: é preciso achar a empresa patrocinadora |
-| Sesc e Sesi | Cachê por atividade ou credenciamento; conversa na unidade |
+| Lei Rouanet (IR) | Aprovar não é receber: é preciso achar o patrocinador. Primeiro projeto de até R$ 200 mil dispensa portfólio |
+| Sesc | Cachê por atividade; conversa na unidade |
+| Sesi Cultura | Só contrata empresa, para apresentação de palco: não serve para o livro |
+
+## O que faz sentido agora
+
+Aprofundamento de 14/12 em cinco fontes. Os detalhes estão na aba "Editais e financiamento" do painel.
+
+| Fonte | Faz sentido? | O que decide |
+|---|---|---|
+| Editais de Pato Branco | Sim, é a primeira a tentar | Seis meses de moradia e um projeto bem escrito |
+| Lei Rouanet | Só com patrocinador na mão | Achar quem paga |
+| Prêmio Areté | Sim, em 2028 | Dá reconhecimento, não dinheiro |
+| Profice | Ainda não | Dois anos no Paraná e empresa que paga ICMS |
+| Sesi Cultura | Não | Só contrata empresa, para apresentação de palco |
+
+Vale para todas: a trajetória é pontuada (guardar fotos, listas de presença e convites das rodas, do podcast e do piloto); edital público veda conteúdo sectário (apresentar o livro como literatura e formação de leitores); e a papelada é a mesma (comprovante de residência, certidões negativas e conta bancária).
+
+## Renda com o governo
+
+O governo quase não compra livro. Ele paga por três coisas que o livro pode virar: **formação** (palestra, oficina, trilha), **material** (cartilha, exemplares para a turma) e **projeto cultural** (edital). O livro é a matriz.
+
+| Caminho | Você recebe? | Serve para o livro? |
+|---|---|---|
+| Depósito legal e doação a bibliotecas | Não | Sim, no lançamento |
+| PNLD (compra federal) | Sim | Não agora: só empresa inscreve, e compra livro para escola |
+| Compra direta por prefeitura | Sim | Sim, em pequena escala |
+| Oficina com o livro incluído | Sim | É o melhor caminho |
+| Enap, como professor | Sim, por hora-aula | Como renda e credencial; não vende o livro |
+| Escola Virtual Gov | Não | Não aceita pessoa física |
+
+- **A cartilha:** boa ideia como material da oficina. Pode ser laica e apontar para o livro. Escrever antes, como obra do autor, porque a cartilha encomendada pela prefeitura em regra exige cessão de direitos (art. 93 da Lei 14.133; conferir com advogado).
+- **Para vender:** CNPJ com atividade de edição de livros, nota fiscal, certidões, ISBN, ficha catalográfica, tiragem própria, preço público e declaração de exclusividade.
+- **Decisão pendente:** que problema do governo o livro resolve. Candidatos: IA no trabalho do servidor (recomendado para começar), família e rotina, equipe e método. Os dois últimos são hipótese, sem pesquisa de demanda.
 
 ## Projeto de IA com o livro
 
@@ -78,6 +110,9 @@ Resolver antes de escolher edital.
 6. Decidir até 15/02 se vai à Smart City Expo Curitiba.
 7. Conversar no Sesc e no Departamento de Cultura de Pato Branco em fevereiro.
 8. Marcar o piloto gratuito.
+9. Escolher o problema do governo que o livro resolve e, depois, escrever a cartilha.
+10. Fazer os dois cursos gratuitos da Escola Virtual e acompanhar enap.gov.br/vagas.
+11. No lançamento: depósito legal e doação a bibliotecas.
 
 ## Página publicada (GitHub Pages)
 

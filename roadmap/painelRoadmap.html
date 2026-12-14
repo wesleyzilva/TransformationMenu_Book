@@ -121,6 +121,7 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
 <div class="tabbar">
   <button class="tabbtn active" onclick="showT('eventos',this)">Agenda e eventos</button>
   <button class="tabbtn" onclick="showT('editais',this)">Editais e financiamento</button>
+  <button class="tabbtn" onclick="showT('governo',this)">Renda com o governo</button>
   <button class="tabbtn" onclick="showT('projeto',this)">Projeto IA com o livro</button>
   <button class="tabbtn" onclick="showT('okrs',this)">OKRs</button>
   <button class="tabbtn" onclick="showT('fases',this)">Fases</button>
@@ -280,9 +281,26 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
 <div id="tab-editais" class="tabpanel">
   <div class="nb nr"><strong>Três travas decidem quase tudo nesta aba.</strong> Resolva as três antes de escolher edital.</div>
   <div class="grid3">
-    <div class="card lock"><h3>1. Tempo de moradia</h3><p>O edital da PNAB de Pato Branco em 2024 pediu residência no município há pelo menos 6 meses. O da Lei Paulo Gustavo pediu 1 ano. O Profice pede domicílio no Paraná há pelo menos 2 anos.</p><p><strong>[CONFIRMAR]</strong> a data em que você passou a morar em Pato Branco e o documento que comprova.</p></div>
+    <div class="card lock"><h3>1. Tempo de moradia</h3><p>Os editais da PNAB de Pato Branco pediram residência no município há pelo menos 6 meses, em 2024 e em 2026. O da Lei Paulo Gustavo pediu 1 ano. O Profice pede domicílio no Paraná há pelo menos 2 anos.</p><p><strong>[CONFIRMAR]</strong> a data em que você passou a morar em Pato Branco e o documento que comprova.</p></div>
     <div class="card lock"><h3>2. Pessoa física, MEI ou empresa</h3><p>A Lei Rouanet aceita pessoa física, MEI ou empresa. O Sebrae/PR credencia só empresa. Prefeitura paga com nota fiscal.</p><p>O MEI aceita a ocupação de instrutor de cursos gerenciais, e o teto anual sobe de R$ 81 mil para R$ 110 mil em 2027. Levar ao contador na consulta de fevereiro.</p></div>
     <div class="card lock"><h3>3. O uso de IA no livro</h3><p>O livro foi revisado com apoio de IA. Isso pesa em prêmio (o Jabuti não aceita IA em tarefas autorais) e pode pesar em edital.</p><p>Escrever um parágrafo dizendo o que é seu e o que foi apoio. O mesmo parágrafo serve de abertura para a oficina.</p></div>
+  </div>
+
+  <div class="st">O que faz sentido agora (aprofundamento de 14/12)</div>
+  <div class="wrap">
+  <table class="wide">
+    <tr><th>Fonte</th><th>Faz sentido?</th><th>O que decide</th><th>O que você precisa</th></tr>
+    <tr><td>Editais de Pato Branco</td><td><span class="status-chip status-ok">SIM, PRIMEIRO</span></td><td>Seis meses de moradia e um projeto bem escrito.</td><td>Comprovante de residência, formulário com o projeto, portfólio, certidões negativas, conta bancária no seu nome e uma ação gratuita para a comunidade.</td></tr>
+    <tr><td>Lei Rouanet</td><td><span class="status-chip status-attention">SÓ COM PATROCINADOR</span></td><td>Achar quem paga: empresa do lucro real ou pessoa física que declara no modelo completo.</td><td>Cadastro no Salic e projeto. O primeiro projeto de até R$ 200 mil dispensa portfólio.</td></tr>
+    <tr><td>Prêmio Areté</td><td><span class="status-chip status-next">EM 2028</span></td><td>Dá reconhecimento no meio cristão, não dinheiro.</td><td>Livro impresso com ISBN, taxa por título e o regulamento do ano, que não foi confirmado.</td></tr>
+    <tr><td>Profice</td><td><span class="status-chip status-next">AINDA NÃO</span></td><td>Dois anos de domicílio no Paraná e empresa que paga ICMS.</td><td>Cadastro no SIC.Cultura, projeto na faixa de até R$ 200 mil, nota 70 de 100 e 70% do valor captado antes de começar.</td></tr>
+    <tr><td>Sesi Cultura</td><td><span class="status-chip status-critical">NÃO</span></td><td>Só contrata empresa, para apresentação de palco.</td><td>Não se aplica ao livro.</td></tr>
+  </table>
+  </div>
+  <div class="grid3">
+    <div class="card"><h3>Trajetória</h3><p>É pontuada nos editais, e autor estreante tem pouca. Rodas, podcast e o piloto da oficina viram portfólio se você guardar fotos, listas de presença e convites.</p></div>
+    <div class="card"><h3>Conteúdo de fé</h3><p>O Profice veda conteúdo sectário. Apresentar o livro como literatura e formação de leitores, e perguntar antes de inscrever.</p></div>
+    <div class="card"><h3>Papelada</h3><p>Comprovante de residência, certidões negativas (federal, estadual e municipal) e conta bancária.</p></div>
   </div>
 
   <div class="st">Onde pode vir o dinheiro</div>
@@ -309,12 +327,12 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
     </tr>
     <tr>
       <td>Editais de Pato Branco<br>(PNAB e outros)</td>
-      <td>Projetos culturais da cidade. O edital de fomento de 2024 previa selecionar até 36 projetos.</td>
-      <td>2027 não anunciado</td>
-      <td>Morador há pelo menos 6 meses (PNAB 2024) ou 1 ano (Lei Paulo Gustavo)</td>
-      <td>É a porta mais próxima e a de menor concorrência.</td>
+      <td>Em 2026, R$ 160 mil para 15 projetos: formação (oficina, palestra) a R$ 5.500 e fomento (publicação, literatura) a R$ 15.187,50.</td>
+      <td>Em 2026, inscrições de 07/08 a 05/09, por e-mail. 2027 não anunciado.</td>
+      <td>Morador há pelo menos 6 meses. Um projeto por pessoa: tiragem ou oficina.</td>
+      <td>Se o calendário se repetir, o dinheiro chega depois do lançamento: serve para segunda tiragem ou para levar o livro às escolas. A trajetória vale 20 dos 100 pontos e a nota mínima é 60. A oficina tem de ser de formação cultural (leitura, escrita).</td>
       <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
-      <td>Em fevereiro, perguntar ao Departamento de Cultura o calendário de 2027.</td>
+      <td>Em fevereiro, perguntar ao Departamento de Cultura o calendário de 2027. Começar já a juntar o portfólio.</td>
     </tr>
     <tr>
       <td>PNAB Paraná<br>(Secretaria da Cultura)</td>
@@ -327,21 +345,21 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
     </tr>
     <tr>
       <td>Profice<br>(Paraná, incentivo por ICMS)</td>
-      <td>Projeto cultural pago por empresa que abate o valor do ICMS.</td>
+      <td>Projeto cultural pago por empresa que abate o valor do ICMS. Na 5ª edição, o eixo de produção tinha faixas de até R$ 200 mil, R$ 400 mil e R$ 600 mil.</td>
       <td>A 5ª edição foi lançada em 27/11/2025, com inscrições até 11/01/2026. O programa passou a ser anual.</td>
-      <td>Quem tem domicílio no Paraná há pelo menos 2 anos</td>
-      <td>A trava é o tempo de moradia. E ainda é preciso achar a empresa que patrocina.</td>
-      <td><span class="status-chip status-critical">CRÍTICO</span></td>
-      <td>Conferir se você fecha os 2 anos na data do próximo edital. Se não fechar, fica para a edição seguinte.</td>
+      <td>Quem tem domicílio no Paraná há pelo menos 2 anos, conferidos pelo endereço do cadastro no SIC.Cultura</td>
+      <td>Nota mínima de 70 em 100. A execução só começa com 70% do valor captado. O autor não recebe pela própria função no projeto. Um quinto da tiragem fica com a Secretaria.</td>
+      <td><span class="status-chip status-next">AINDA NÃO</span></td>
+      <td>Guardar para 2028 ou depois, como projeto de circulação no Sudoeste com uma empresa da região.</td>
     </tr>
     <tr>
       <td>Lei Rouanet<br>(federal, incentivo por IR)</td>
-      <td>Edição, tiragem, circulação e oficinas, pagas por empresa que abate do Imposto de Renda.</td>
+      <td>Edição, tiragem (até 3.000 exemplares), circulação e oficinas, pagas por quem abate do Imposto de Renda. Você pode ficar com até 30% do que captar.</td>
       <td>Propostas de 1º/02 a 31/10 de cada ano, no Salic (IN MinC 29/2026).</td>
-      <td>Pessoa física, MEI ou empresa</td>
-      <td>Aprovar o projeto não é receber: é preciso achar a empresa patrocinadora, e poucos projetos de livro conseguem (PublishNews, 04/02/2026).</td>
-      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
-      <td>Só inscrever se já houver empresa disposta a patrocinar. Decidir em outubro se vale para 2028.</td>
+      <td>Pessoa física (até 2 projetos e R$ 500 mil), MEI ou empresa. O primeiro projeto de até R$ 200 mil dispensa portfólio.</td>
+      <td>Aprovar o projeto não é receber: é preciso achar o patrocinador, e poucos projetos de livro conseguem (PublishNews, 04/02/2026). O dinheiro só pode ser usado com 20% captado; abaixo de 10%, o projeto é arquivado. Pelo menos 10% dos exemplares saem de graça e 20% custam até R$ 50.</td>
+      <td><span class="status-chip status-attention">SÓ COM PATROCINADOR</span></td>
+      <td>Só inscrever se uma empresa já tiver dito sim. Decidir em outubro se vale para 2028.</td>
     </tr>
     <tr>
       <td>Sesc Paraná</td>
@@ -354,12 +372,12 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
     </tr>
     <tr>
       <td>Sesi Cultura Paraná</td>
-      <td>Contratação de projetos culturais para escolas, indústrias e comunidade.</td>
-      <td>Em 2026 o credenciamento abriu em abril.</td>
-      <td>Artistas, grupos e empresas</td>
-      <td>Forma um banco de prestadores. Estar no banco não garante contratação.</td>
-      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
-      <td>Ler o edital de 2026 e ver se conversa com autor e oficina de leitura entram.</td>
+      <td>Contratação de apresentações de palco (teatro, stand-up, mágica, música) para escolas, indústrias e comunidade.</td>
+      <td>Em 2026 a primeira chamada foi até 30/04.</td>
+      <td>Só empresa. Pessoa física não entra.</td>
+      <td>Forma um banco de prestadores. Estar no banco não garante contratação, o deslocamento é por conta de quem se apresenta e o pagamento vem depois.</td>
+      <td><span class="status-chip status-critical">NÃO SERVE</span></td>
+      <td>Tirar da lista. Não é fonte de dinheiro para o livro.</td>
     </tr>
     <tr>
       <td>Prêmio Jabuti 2028<br>(CBL)</td>
@@ -372,12 +390,12 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
     </tr>
     <tr>
       <td>Prêmio Areté<br>(livros cristãos, ASEC)</td>
-      <td>Reconhecimento no meio cristão.</td>
-      <td>Não anunciada</td>
-      <td>O regulamento de 2023 abriu para autores independentes</td>
-      <td>Regras atuais não confirmadas.</td>
-      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
-      <td>Procurar o regulamento vigente depois do lançamento.</td>
+      <td>Reconhecimento no meio cristão. Não dá dinheiro. A edição de 2026 premiou 21 categorias.</td>
+      <td>Cada edição julga os livros do ano anterior: o seu, de 2027, concorreria em 2028.</td>
+      <td>O regulamento de 2023 abriu para autores independentes, com taxa por título</td>
+      <td>Regras atuais não confirmadas. Entre as categorias já apareceram família e desenvolvimento humano.</td>
+      <td><span class="status-chip status-next">EM 2028</span></td>
+      <td>Procurar o regulamento vigente depois do lançamento. Precisa do livro impresso, com ISBN.</td>
     </tr>
   </table>
   </div>
@@ -437,8 +455,76 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
     <li><a href="https://www.congressonacional.leg.br/web/atividade/materias/-/materia/157233" target="_blank" rel="noopener noreferrer">PL 2338/2023 (Congresso Nacional)</a></li>
     <li><a href="https://timesbrasil.com.br/economia/governo-quer-aprovar-regras-para-ia-e-big-techs-ainda-em-2026/" target="_blank" rel="noopener noreferrer">Votação do marco da IA (Times Brasil)</a></li>
     <li><a href="https://www.parana.pr.gov.br/Audio/Estado-abre-consulta-publica-para-Edital-Parana-Literario-24a-Festa-Literaria-Internacional" target="_blank" rel="noopener noreferrer">Edital Paraná Literário, Flip 2026 (Governo do Paraná)</a></li>
+    <li><a href="https://patobranco.pr.gov.br/wp-content/uploads/2026/07/EDITAL-DE-CHAMAMENTO-PUBLICO-01-2026-PNAB.pdf" target="_blank" rel="noopener noreferrer">Pato Branco, edital PNAB 01/2026</a></li>
+    <li><a href="https://www.gov.br/cultura/pt-br/acesso-a-informacao/legislacao-e-normativas/instrucao-normativa-minc-no-29-de-29-de-janeiro-de-2026" target="_blank" rel="noopener noreferrer">Instrução Normativa MinC 29/2026 (Lei Rouanet)</a></li>
+    <li><a href="https://www.cultura.pr.gov.br/PROFICE/Pagina/Edital-Acessivel-EIXO-I-PRODUCAO-E-DIFUSAO-CULTURAL" target="_blank" rel="noopener noreferrer">Profice, edital 001/2025, Eixo 1</a></li>
+    <li><a href="https://docs.google.com/document/d/1DnyvuX1jYLu6WBuCpMH8aCInDvgsoFOOiokMWUNNJdI/export?format=pdf" target="_blank" rel="noopener noreferrer">Regulamento do Prêmio Areté 2023 (ASEC)</a></li>
+    <li><a href="https://gospelmais.com/noticias/33-premio-arete-2026-destaques-literatura-crista-143762" target="_blank" rel="noopener noreferrer">33º Prêmio Areté, 2026 (Gospel Mais)</a></li>
   </ul>
   <p class="notes">Onde a linha traz só o nome da fonte, sem link, o dado veio da pesquisa de 14/12/2026 e deve ser conferido na página oficial antes de virar decisão. Isto é levantamento, não parecer jurídico nem contábil.</p>
+</div>
+
+<!-- ABA: RENDA COM O GOVERNO -->
+<div id="tab-governo" class="tabpanel">
+  <div class="nb np"><strong>A ideia em uma linha:</strong> o governo quase não compra livro. Ele paga por formação, material e projeto cultural. O livro é a matriz, e a renda vem do que sai dele.</div>
+
+  <div class="st">O que o governo paga</div>
+  <div class="wrap">
+  <table class="wide">
+    <tr><th>O quê</th><th>Como contrata</th><th>Tamanho que já vimos</th><th>O que o livro vira</th></tr>
+    <tr><td>Formação</td><td>Dispensa ou inexigibilidade, com nota fiscal.</td><td>A Enap pagou R$ 299,05 por hora de aula presencial num contrato de 2026.</td><td>Palestra, oficina e trilha de encontros.</td></tr>
+    <tr><td>Material</td><td>Compra direta ou dentro do pacote da formação.</td><td>O teto da dispensa em 2026 era de R$ 65.492,11 por órgão.</td><td>Cartilha e exemplares para a turma.</td></tr>
+    <tr><td>Projeto cultural</td><td>Inscrição e seleção em edital.</td><td>Uma oficina aprovada no edital de Pato Branco valia R$ 5.500 em 2026.</td><td>Tiragem, circulação em escolas e oficinas de leitura.</td></tr>
+  </table>
+  </div>
+
+  <div class="st">Os caminhos, um a um</div>
+  <div class="wrap">
+  <table class="wide">
+    <tr><th>Caminho</th><th>Você recebe?</th><th>Serve para o livro?</th><th>Como funciona</th></tr>
+    <tr><td>Depósito legal e doação</td><td>Não</td><td><span class="status-chip status-ok">SIM, NO LANÇAMENTO</span></td><td>A lei do depósito legal (Lei 10.994/2004) manda enviar exemplar à Biblioteca Nacional. Na Biblioteca Pública do Paraná e na biblioteca de Pato Branco, a entrada normal é doação. Não encontrei programa de compra de autor independente.</td></tr>
+    <tr><td>PNLD (compra federal)</td><td>Sim</td><td><span class="status-chip status-critical">NÃO AGORA</span></td><td>Só empresa dona dos direitos inscreve obra, e um edital leva perto de dois anos. O programa compra livro didático e literário para escola, e é dele que vem o acervo federal das bibliotecas públicas.</td></tr>
+    <tr><td>Compra direta por prefeitura</td><td>Sim</td><td><span class="status-chip status-attention">EM PEQUENA ESCALA</span></td><td>Por dispensa, quando o valor é baixo, ou por inexigibilidade, porque só você fornece aquele título. Leva meses.</td></tr>
+    <tr><td>Oficina com o livro incluído</td><td>Sim</td><td><span class="status-chip status-ok">MELHOR CAMINHO</span></td><td>A prefeitura contrata a formação e os exemplares entram como material da turma, num contrato e numa nota só. Sugestão minha.</td></tr>
+    <tr><td>Enap, como professor</td><td>Sim, por hora-aula</td><td><span class="status-chip status-next">RENDA E CREDENCIAL</span></td><td>Uma chamada por curso, em enap.gov.br/vagas, com 15 vagas. Gente de fora do serviço público pode concorrer. Pede dois cursos gratuitos da Escola Virtual (40 e 10 horas). Estar no banco não garante ser chamado. Você daria o curso deles, não venderia o livro.</td></tr>
+    <tr><td>Escola Virtual Gov</td><td>Não</td><td><span class="status-chip status-critical">NÃO</span></td><td>Só recebe curso de instituição parceira, com termo de adesão. Pessoa física não propõe curso.</td></tr>
+  </table>
+  </div>
+  <p class="notes">Também vale acompanhar: o edital Outras Palavras, da Secretaria da Cultura do Paraná, rendeu 157 títulos de autores do estado. Se voltar, é via de publicação, não de venda.</p>
+
+  <div class="st">A cartilha</div>
+  <div class="grid3">
+    <div class="card go"><h3>Por que é boa ideia</h3><p>O governo entende o formato: curta, prática, com o brasão da cidade. Pode ser laica e apontar para o livro, onde a fé continua inteira. Um capítulo vira 16 a 24 páginas de método e exercício.</p></div>
+    <div class="card"><h3>O limite</h3><p>Sozinha, rende pouco e uma vez só. Vale mais como material da oficina: a prefeitura contrata a formação e leva a cartilha para cada servidor.</p></div>
+    <div class="card lock"><h3>Cuidado com os direitos</h3><p>Se a prefeitura encomendar a cartilha, a lei de licitações (art. 93 da Lei 14.133) em regra pede a cessão dos direitos sobre o que foi encomendado. Escrever antes, como obra sua, e vender exemplares ou licença de uso. Conferir com advogado.</p></div>
+  </div>
+
+  <div class="st">Decisão pendente: que problema do governo o livro resolve</div>
+  <div class="grid3">
+    <div class="card go"><h3>1. IA no trabalho do servidor</h3><p>É a ideia original e a área do autor. O tema já foi pauta do congresso paranaense de prefeituras em 2026.</p><p><strong>Quem compra:</strong> administração, câmara, escola de governo.</p><p><strong>Recomendado para começar.</strong></p></div>
+    <div class="card"><h3>2. Família e rotina</h3><p>É o coração do livro: o almoço de domingo, a lousa da família.</p><p><strong>Quem compraria:</strong> assistência social e educação, em escola de pais. Hipótese: a demanda não foi pesquisada.</p></div>
+    <div class="card"><h3>3. Equipe e método</h3><p>Quadro, retrospectiva e reunião em pé para equipes da prefeitura.</p><p><strong>Quem compraria:</strong> administração e RH. Hipótese: a demanda não foi pesquisada.</p></div>
+  </div>
+
+  <div class="st">O que é preciso ter para vender</div>
+  <div class="grid3">
+    <div class="card"><h3>Empresa</h3><p>CNPJ, nota fiscal e certidões em dia. Um MEI só resolve se nascer com a atividade de edição de livros (CNAE 5811-5/00), e ainda assim a fonte trata isso como "em tese". Pergunta para o contador.</p></div>
+    <div class="card"><h3>Livro</h3><p>ISBN, ficha catalográfica, tiragem própria e preço público definido. Órgão público compra de quem emite nota e entrega: só a impressão sob demanda não resolve.</p></div>
+    <div class="card"><h3>Papéis da venda</h3><p>Declaração de que só você fornece o título e proposta com o mesmo preço que você cobra do leitor. Para ver quem compra, procurar "aquisição de livros" no PNCP e filtrar por Paraná.</p></div>
+  </div>
+  <div class="nb na"><strong>Ressalva.</strong> O governo é bom caminho para a oficina, não para o livro. É lento, exige CNPJ e paga depois da entrega. O livro continua sendo vendido a leitores.</div>
+
+  <div class="st">Fontes consultadas em 14/12/2026</div>
+  <ul class="src">
+    <li><a href="https://blog.clubedeautores.com.br/2026/12/como-vender-livro-para-escolas.html" target="_blank" rel="noopener noreferrer">Como vender livro para escolas, bibliotecas e prefeituras (Clube de Autores)</a></li>
+    <li><a href="https://www.gov.br/pt-br/servicos/realizar-inscricao-de-fornecedores-de-livros-ao-pnld" target="_blank" rel="noopener noreferrer">Inscrição de fornecedores de livros no PNLD (gov.br)</a></li>
+    <li><a href="https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/programas-do-livro/consultas-editais/distribuicao-bibliotecas-publicas/distribuicao-bibliotecas-publicas-comunitarias" target="_blank" rel="noopener noreferrer">Distribuição do PNLD a bibliotecas públicas (FNDE)</a></li>
+    <li><a href="https://enap.gov.br/servicosenap/formacao-de-pessoas-professoras-facilitadoras/" target="_blank" rel="noopener noreferrer">Formação de professores-facilitadores e Banco de Colaboradores (Enap)</a></li>
+    <li><a href="https://www.enap.gov.br/docs/726/SEI_1021668_Condicoes_Gerais_de_Prestacao_de_Servicos.pdf" target="_blank" rel="noopener noreferrer">Contrato de colaborador eventual, 2026 (Enap)</a></li>
+    <li><a href="https://www.gov.br/pt-br/servicos/solicitar-desenvolvimento-de-curso-para-a-escola-virtual-de-governo200b-e-v-g" target="_blank" rel="noopener noreferrer">Desenvolvimento de curso para a Escola Virtual de Governo (gov.br)</a></li>
+    <li><a href="https://www.parana.pr.gov.br/aen/Noticia/Biblioteca-Publica-do-Parana-lanca-81-livros-de-autores-paranaenses-na-Flip" target="_blank" rel="noopener noreferrer">Edital Outras Palavras (AEN Paraná)</a></li>
+  </ul>
+  <p class="notes">Isto é levantamento, não parecer jurídico nem contábil.</p>
 </div>
 
 <!-- ABA 3: PROJETO IA COM O LIVRO -->
@@ -494,7 +580,7 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
     </tr>
     <tr>
       <td>Sesi e Senai Paraná</td>
-      <td>O Sesi Cultura credencia projetos culturais. Formação profissional não foi pesquisada.</td>
+      <td>O Sesi Cultura só credencia empresa, para apresentação de palco. A formação profissional do Senai não foi pesquisada.</td>
       <td>A pesquisar.</td>
       <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
       <td>Pesquisar em março.</td>
@@ -508,10 +594,10 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
     </tr>
     <tr>
       <td>Escolas de governo<br>(Paraná e Enap)</td>
-      <td>Credenciamento de instrutor ou conteudista. Não pesquisado.</td>
-      <td>A pesquisar.</td>
-      <td><span class="status-chip status-attention">A CONFIRMAR</span></td>
-      <td>Pesquisar em março.</td>
+      <td>A Enap seleciona professores por chamada pública, curso a curso, e paga por hora-aula. A Escola de Gestão do Paraná não foi pesquisada.</td>
+      <td>Experiência comprovada no tema e dois cursos gratuitos da Escola Virtual.</td>
+      <td><span class="status-chip status-next">ACOMPANHAR</span></td>
+      <td>Fazer os dois cursos e acompanhar enap.gov.br/vagas. Detalhes na aba Renda com o governo.</td>
     </tr>
     <tr>
       <td>Igrejas e empresas</td>
@@ -639,17 +725,21 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
   <div class="nsgrid">
     <div class="nsrow head"><div class="nscell head">Ação</div><div class="nscell head">Quem</div><div class="nscell head">Situação</div></div>
     <div class="nsrow"><div class="nscell">Confirmar a data em que você passou a morar em Pato Branco e separar um comprovante</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pr">Trava</span></div></div>
+    <div class="nsrow"><div class="nscell">Escolher o problema do governo que o livro resolve: IA no trabalho do servidor, família e rotina, ou equipe e método</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pr">Decisão</span></div></div>
     <div class="nsrow"><div class="nscell">Fazer o cadastro de agente cultural no SIC.Cultura</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pa">Dezembro ou janeiro</span></div></div>
     <div class="nsrow"><div class="nscell">Escrever o parágrafo sobre como a IA foi usada no livro</div><div class="nscell">Claude rascunha, Wesley decide</div><div class="nscell"><span class="nstag pa">Janeiro</span></div></div>
     <div class="nsrow"><div class="nscell">Escrever a página do projeto de IA: para quem é, o que a pessoa leva, quanto dura, o que precisa</div><div class="nscell">Claude rascunha, Wesley decide</div><div class="nscell"><span class="nstag pa">Janeiro</span></div></div>
+    <div class="nsrow"><div class="nscell">Escrever a cartilha como obra própria, depois de escolhido o problema: sumário de uma página primeiro</div><div class="nscell">Claude rascunha, Wesley decide</div><div class="nscell"><span class="nstag pa">Janeiro e fevereiro</span></div></div>
+    <div class="nsrow"><div class="nscell">Fazer os dois cursos gratuitos da Escola Virtual (40 e 10 horas) e acompanhar enap.gov.br/vagas</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pa">Janeiro</span></div></div>
     <div class="nsrow"><div class="nscell">Levar ao contador: pessoa física, MEI ou empresa, nota para prefeitura e teto do MEI</div><div class="nscell">Wesley e contador</div><div class="nscell"><span class="nstag pb">15 a 26/02</span></div></div>
     <div class="nsrow"><div class="nscell">Decidir se vai à Smart City Expo Curitiba (17 a 19/03)</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pb">Até 15/02</span></div></div>
     <div class="nsrow"><div class="nscell">Conversa no Sesc de Pato Branco: Semana Literária de 2027 e oficinas</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pb">Fevereiro</span></div></div>
     <div class="nsrow"><div class="nscell">Conversa no Departamento de Cultura de Pato Branco: calendário de editais de 2027</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pb">Fevereiro</span></div></div>
     <div class="nsrow"><div class="nscell">Escolher onde será o piloto gratuito (uma secretaria, uma escola ou uma igreja) e marcar a data</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pb">Março</span></div></div>
-    <div class="nsrow"><div class="nscell">Pesquisar o que ficou sem resposta: Sesi e Senai, escolas de governo, Prêmio Areté, datas de 2027 a confirmar</div><div class="nscell">Claude, a pedido</div><div class="nscell"><span class="nstag pi">Março</span></div></div>
+    <div class="nsrow"><div class="nscell">Pesquisar o que ficou sem resposta: o edital do Eixo 3 do Profice (publicações), o regulamento atual do Areté, Senai, a Escola de Gestão do Paraná e as datas de 2027 a confirmar</div><div class="nscell">Claude, a pedido</div><div class="nscell"><span class="nstag pi">Março</span></div></div>
     <div class="nsrow"><div class="nscell">Listar 5 empresas do Sudoeste para a cota de tiragem</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pi">Abril</span></div></div>
     <div class="nsrow"><div class="nscell">Decidir no G4 como a tiragem será paga: Catarse, KDP ou os dois</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pi">31/05</span></div></div>
+    <div class="nsrow"><div class="nscell">No lançamento: depósito legal na Biblioteca Nacional e doação à Biblioteca Pública do Paraná e à biblioteca de Pato Branco</div><div class="nscell">Wesley</div><div class="nscell"><span class="nstag pg">Agosto</span></div></div>
     <div class="nsrow"><div class="nscell">Atualizar este painel junto com o painel mensal do plano de lançamento</div><div class="nscell">Claude, a pedido</div><div class="nscell"><span class="nstag pg">Todo mês</span></div></div>
   </div>
   <div class="nb np">Fora deste painel, mas ligado a ele: o plano de lançamento ainda usa o nome antigo do narrador e fala do aplicativo. Vale corrigir na próxima revisão do plano, para os dois documentos dizerem a mesma coisa.</div>
@@ -658,7 +748,7 @@ footer{text-align:center;color:var(--mu);font-size:11px;padding:16px;border-top:
 </main>
 
 <footer>
-  Menu da Transformação: Painel do Roadmap &nbsp;&bull;&nbsp; v1 &nbsp;&bull;&nbsp; Documento vivo &nbsp;&bull;&nbsp; Dezembro de 2026<br>
+  Menu da Transformação: Painel do Roadmap &nbsp;&bull;&nbsp; v1.1 &nbsp;&bull;&nbsp; Documento vivo &nbsp;&bull;&nbsp; Dezembro de 2026<br>
   Datas e regras pesquisadas em 14/12/2026. Confira na fonte oficial antes de decidir.
 </footer>
 
