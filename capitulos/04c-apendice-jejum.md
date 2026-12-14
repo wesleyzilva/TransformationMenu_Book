@@ -13,6 +13,7 @@ FICHA TÉCNICA (06/12/2026; PREPARO DA RODADA 02): a linha "nem ferramenta, nem 
 ANDAIME: a lasanha montada na véspera é sugestão de cozinha (funciona; confirme se é coisa da sua casa).
 TAMANHO: ~2.000 palavras, mais que os outros apêndices (930 a 1.350). Deixei assim porque ele carrega quatro coisas que você pediu (alma, corpo, Palavra, propósito) e o aviso de saúde; a rodada 02 da revisão cruzada (Sábado) tem o item "corte" para decidir.
 AJUSTE DE 11/12/2026. VEM DO AUTOR (ditado de 08/12 e notas de 11/12): a fala dos filhos ("Nossa, pai, você come demais"), o jejum como saída, a fala do autoboicote com desculpinhas, o ano de ansiedade, as crises alérgicas inexplicáveis e o estudo da própria ansiedade e da alimentação. CUIDADO MEU: o texto não diz que jejum trata ansiedade nem alergia, e repete o aviso de saúde. O motivo da ansiedade (o trabalho) não aparece aqui. O PREENCHER da primeira lembrança de jejum continua, agora opcional.
+ORAÇÃO DE DOMINGO À NOITE (14/12/2026). VEM DO AUTOR: a oração, recebida de um amigo de trabalho e mentor, o Odair, que autorizou o uso; a origem é desconhecida; a frase de apresentação ("veio de um amigo de trabalho, um mentor [...] depois de muito tempo de conversa e amizade [...] compartilho [...] para que coloque em suas agendas online e espero que ajude"). O autor pediu que ela fosse analisada antes de usar. O QUE MUDEI NO TEXTO DA ORAÇÃO, para aprovar ou desfazer (o original está guardado na pasta interna, 08-oracao-do-mentor-14-12.txt): (1) "Jesus, Pai da Terra" virou "Senhor Jesus"; (2) "o Rei da Terra" virou "Rei de toda a terra", como no Salmo 47:7 da ARA (conferido em bible.com, versão 1608); (3) o tratamento ficou todo em "tu" (caminha, leva, guia, livra), porque o original misturava "tu" e "você"; (4) "entender os sinais" virou "discernir a tua vontade"; (5) "ir somente aonde sua graça possa proteger as pessoas que amo" virou "guia os meus passos e guarda quem eu amo, aonde eu for"; (6) "o pão necessário para a vida, luz do mundo, luz da boa vida, luz do caminho" virou "o pão de cada dia, nem a tua luz no caminho"; (7) "feche os olhos do mal para a minha casa" virou "livra a minha casa do mal"; (8) "amigos próximos" e "distantes" viraram "de perto" e "de longe"; "más vontades" virou "má vontade". SUGESTÕES MINHAS: o lugar (o fim do ritual; você tinha pedido uma oração para o domingo à noite na leitura em voz alta), a frase "Quem escreveu primeiro, ninguém sabe dizer", a frase "eu só acertei algumas palavras" e o cuidado sobre o médico. SEM NOME DE EMPRESA. Vale a leitura do pastor.
 -->
 
 # Apêndice Extra do Sábado
@@ -125,6 +126,24 @@ E, para todo mundo: a água não sai. Se passar mal, quebre o jejum. Ninguém ga
 ### O ritual: a Palavra no domingo à noite
 
 O prato principal desta receita é servido no fim, no domingo à noite: a Palavra, no culto, na missa ou na sala de casa, com a Bíblia aberta e o celular na gaveta. O ritual não é a abstinência. É a escuta. O jejum abre o espaço, e a Palavra é o que entra nele.
+
+Depois da Palavra, uma oração para fechar a noite. Ela veio de um amigo de trabalho, o Odair, um mentor que me passou estas palavras depois de muito tempo de conversa e amizade. Quem escreveu primeiro, ninguém sabe dizer. Eu só acertei algumas palavras, para ela falar a mesma língua da Bíblia que este livro usa. Compartilho com você para que a coloque na sua agenda online, no domingo à noite, e espero que ajude.
+
+> *Senhor Jesus, caminha pela minha casa e leva embora as minhas preocupações, as minhas doenças e os meus vícios.*
+>
+> *E, por favor, vigia e cura os meus filhos, vigia e cura a minha esposa, vigia e cura os meus amigos de perto, vigia e cura os meus amigos de longe, me vigia e me cura também.*
+>
+> *Me ajuda a entender o que é certo fazer e a discernir a tua vontade. Me ajuda a ser melhor e a perdoar de coração. Me ajuda a ser útil e a trabalhar bem.*
+>
+> *Guia os meus passos e guarda quem eu amo, aonde eu for.*
+>
+> *Que em minha casa não falte o pão de cada dia, nem a tua luz no caminho. Que o respeito, a ordem, a fé e a alegria andem sempre conosco.*
+>
+> *Livra a minha casa do mal, dos maus pensamentos e da má vontade.*
+>
+> *Em teu nome, Jesus, Rei de toda a terra. Amém.*
+
+Um cuidado, o mesmo do aviso desta ficha: pedir a cura não dispensa o médico. Doença e vício se enfrentam orando e se tratando.
 
 ---
 

@@ -23,6 +23,7 @@ O MANTRA E O PLÁGIO (sua pergunta): busquei na internet, em 08/12, a primeira e
 NÃO MEXI: o resumo da semana no Sábado, no Domingo e na Quinta (você ainda não leu ou não revisou esses dias). REGRA NOVA, sua: esse resumo é atualizado a cada dia revisado. A história da mudança de casa (a casa grande, o apartamento, os quatro pratos) e o tema essencialismo e minimalismo ficaram guardados para as próximas revisões, como você pediu. O livro sobre genes (para "Aceitar o que você é") entra quando você tiver lido.
 LISTAS: entraram o Salmo 139:6 [CONFIRMAR], "Dois ouvidos, uma boca", "Sim, Chef!", Drummond e o livro do Rodrigo Bibo.
 AJUSTE DE 11/12/2026 ("ajustar os textos com base nas revisões"). VEM DO AUTOR (notas de 11/12): nasceu em Jaú, porque Barra Bonita ainda não tinha maternidade; a pós em engenharia de IA; o pedido de perdão pela soberba ("que o Senhor Jesus me perdoe se por estas palavras eu tenha levantado um sentimento de soberba"), "a minha pregação tem que seguir a crucificação de Cristo, não os prazeres da vida física", as analogias "não para sermos sábios" e "espero estar tirando a trave dos meus olhos". SUGESTÃO MINHA: pôr o pedido como oração curta no fim de "A Sua Cozinha", antes de "Chef do que der", e apoiar em 1 Coríntios 2:2 (ARA, conferido em 11/12 em bible.com). Se preferir sem o versículo, tire a frase de Paulo. A HISTÓRIA DA MUDANÇA DE CASA, que estava guardada, entrou na Quinta ("Um Endereço Só") e na ficha extra "Mudança"; o tema essencialismo e minimalismo continua guardado. LISTAS: entraram Mateus 7:3, Mateus 18:3, Habacuque 2:2, Hebreus 11:8, 1 Coríntios 2:2 e Byung-Chul Han; "Sim, Chef!" agora cita a Terça. "Sobre o Autor" não prometia memória da IAí Chef nesta versão; o item 34 ficou só na Introdução.
+FECHO DO LIVRO, nota do autor de 14/12/2026 ("para finalizar o livro"). VEM DO AUTOR: terminar dizendo que quer, conscientemente, estar combatendo o bom combate, com a citação de Paulo; antes disso, "conheço que o Senhor é justo" e a preparação para o tempo de 2 Timóteo 4:3-4; "que este livro sirva de reflexão para o único rei da terra, o Senhor Jesus". VERSÃO: você ditou na redação da Corrigida (comichão, doutores, concupiscências); o livro usa a ARA, que diz coceira, mestres e cobiças. Citei a ARA, conferida em 14/12: 2 Timóteo 4:3-4 (bibliaonline.com.br, ARA) e 4:7 (bible.com, versão 1608). Se preferir a Corrigida só neste trecho, me diga. LEITURAS MINHAS, A CONFIRMAR: (1) "conheço que o Senhor é justo se eu me preparar" virou "Eu sei que o Senhor é justo. A minha parte é me preparar", para a justiça de Deus não parecer depender do nosso preparo; vale a leitura do pastor. (2) "reflexão para o único Rei" ficou com as suas palavras; se a ideia é "apontar para" ou "dar glória a", troque. SUGESTÕES MINHAS: a frase "Mestre para coçar ouvido é o que não falta [...] feche o livro e abra a Bíblia"; "Eu ainda não posso dizer isso no passado. Ainda estou na ponte", que liga o fecho ao título da Conclusão. ORDEM: para o livro terminar no bom combate, a oração pela soberba desceu dois parágrafos e agora vem depois de "Eu só emprestei as panelas"; o texto dela não mudou.
 -->
 
 # Conclusão
@@ -182,15 +183,26 @@ Se eu tivesse que caber tudo isso no bolso do avental, seria o mantra de três f
 
 Elas dizem de dentro o que as pedras dizem de fora: a constância é o caminho; o papel é a volta. E um coração ensinável não é um coração que sabe. É um coração que aceita o "de novo". Leia uma frase por dia, se quiser. Ou as três de uma vez, numa quarta-feira, antes de acender o fogo.
 
+Chef do que der. Chef do que tem. Chef de si mesmo. Era isso que eu queria dizer desde a primeira página.
+
+A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
+
 Antes de tirar o avental, uma oração curta. Este livro usou analogia de ciência, de filosofia e de agilidade, usou framework, metodologia e ferramenta. Não foi para a gente parecer sábio. Se há uma pregação nestas páginas, ela tem de seguir o Cristo crucificado, e não os prazeres da vida física. Paulo, que tinha estudo de sobra, escreveu aos coríntios: *"decidi nada saber entre vós, senão a Jesus Cristo e este crucificado"* (1 Coríntios 2:2).
 
 > *Senhor Jesus, me perdoa se por estas palavras eu levantei um sentimento de soberba.*
 
 Com estas palavras, espero estar tirando a trave do meu olho.
 
-Chef do que der. Chef do que tem. Chef de si mesmo. Era isso que eu queria dizer desde a primeira página.
+Eu sei que o Senhor é justo. A minha parte é me preparar, porque Paulo avisou Timóteo de um tempo que se parece muito com o nosso:
 
-A cozinha é sua. Os ingredientes são os seus. Eu só emprestei as panelas.
+> *"Pois haverá tempo em que não suportarão a sã doutrina; pelo contrário, cercar-se-ão de mestres segundo as suas próprias cobiças, como que sentindo coceira nos ouvidos; e se recusarão a dar ouvidos à verdade, entregando-se às fábulas."*
+> — 2 Timóteo 4:3-4
+
+Mestre para coçar ouvido é o que não falta, e um livro cheio de método pode virar mais um. Se este aqui coçar o seu ouvido em vez de apontar para a verdade, feche o livro e abra a Bíblia.
+
+Que este livro sirva de reflexão para o único Rei da terra, o Senhor Jesus.
+
+Poucas linhas depois, Paulo olha para trás e escreve: *"Combati o bom combate, completei a carreira, guardei a fé"* (2 Timóteo 4:7). Eu ainda não posso dizer isso no passado. Ainda estou na ponte. O que eu quero é estar, conscientemente, combatendo o bom combate.
 
 ---
 
@@ -254,6 +266,7 @@ Com os amigos Fabio Peixe e Aziz Nanico Indiano, constrói a IAí Chef, uma inte
 - **Provérbios 24:16** (Conclusão): sete vezes cairá o justo e se levantará.
 - **Tiago 1:22** (Conclusão): praticantes da palavra, e não somente ouvintes.
 - **1 Coríntios 2:2** (Conclusão): nada saber, senão a Jesus Cristo e este crucificado.
+- **2 Timóteo 4:3-4** e **2 Timóteo 4:7** (Conclusão): o tempo da coceira nos ouvidos; combati o bom combate.
 
 *Versão: Almeida Revista e Atualizada [CONFIRMAR; Mateus 6:34 está em outra redação].*
 
