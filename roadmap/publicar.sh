@@ -5,7 +5,7 @@
 set -e
 raiz=$(git rev-parse --show-toplevel)
 tmp=$(mktemp -d)
-git -C "$raiz" fetch -q origin gh-pages 2>/dev/null || true
+git -C "$raiz" fetch -q origin "+refs/heads/gh-pages:refs/remotes/origin/gh-pages" 2>/dev/null || true
 if git -C "$raiz" rev-parse -q --verify origin/gh-pages >/dev/null; then
   git -C "$raiz" worktree add -q -B gh-pages "$tmp" origin/gh-pages
 else
